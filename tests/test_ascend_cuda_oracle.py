@@ -19,6 +19,10 @@ class GcfCudaConventionTest(unittest.TestCase):
         shutil.which("c++"), "C++ compiler required for upstream oracle"
     )
     def test_all_products_gain_self_scale_and_layout(self):
+        self.compare()
+
+    @staticmethod
+    def compare(capture_arrays=None):
         source = (ROOT / "tests/gpu/imager_regression.cu").read_text()
         case = source[
             source.index("struct Point") : source.index(
@@ -34,37 +38,37 @@ class GcfCudaConventionTest(unittest.TestCase):
         # C++ DFT oracle is extracted without rewriting any of its arithmetic.
         program = (
             """
-#include <vector>
-#include <complex>
-#include <string>
-#include <cmath>
-#include <cstdio>
-using C = std::complex<double>;
-struct float3 { float x,y,z; };
-struct float4 { float x,y,z,w; };
-struct CNib { float re,im; };
-struct CNib2 { CNib X,Y; };
-"""
+        #include <vector>
+        #include <complex>
+        #include <string>
+        #include <cmath>
+        #include <cstdio>
+        using C = std::complex<double>;
+        struct float3 { float x,y,z; };
+        struct float4 { float x,y,z,w; };
+        struct CNib { float re,im; };
+        struct CNib2 { CNib X,Y; };
+        """
             + case
             + dft
             + """
-int main() {
-    Case t{"aperture",64,3,2,true,0,1,16};
-    std::vector<float3> pos(16);
-    std::vector<float> kernel(16*9);
-    std::vector<float4> gains(16);
-    std::vector<CNib2> voltage(2*16);
-    if (std::fread(pos.data(), sizeof(float3), 16, stdin)!=16 ||
-        std::fread(kernel.data(), 4, 16*9, stdin)!=16*9 ||
-        std::fread(gains.data(), sizeof(float4), 16, stdin)!=16 ||
-        std::fread(voltage.data(), sizeof(CNib2), 32, stdin)!=32) return 2;
-    for(bool remove : {false,true}) {
-        t.remove_auto = remove;
-        auto result = reference(t,voltage,pos,gains,kernel);
-        std::fwrite(result.data(),sizeof(double),64*64*4,stdout);
-    }
-}
-"""
+        int main() {
+            Case t{"aperture",64,3,2,true,0,1,16};
+            std::vector<float3> pos(16);
+            std::vector<float> kernel(16*9);
+            std::vector<float4> gains(16);
+            std::vector<CNib2> voltage(2*16);
+            if (std::fread(pos.data(), sizeof(float3), 16, stdin)!=16 ||
+                std::fread(kernel.data(), 4, 16*9, stdin)!=16*9 ||
+                std::fread(gains.data(), sizeof(float4), 16, stdin)!=16 ||
+                std::fread(voltage.data(), sizeof(CNib2), 32, stdin)!=32) return 2;
+            for(bool remove : {false,true}) {
+                t.remove_auto = remove;
+                auto result = reference(t,voltage,pos,gains,kernel);
+                std::fwrite(result.data(),sizeof(double),64*64*4,stdout);
+            }
+        }
+        """
         )
         size, spacing, hz, support, oversample = 64, 0.5, 159375000.0, 3, 2
         rng = np.random.default_rng(9362)
@@ -128,6 +132,22 @@ int main() {
                 * (size * oversample) ** 4
             )
             expected = legacy[i] * raw_correction[:, :, None]
+            if capture_arrays is not None:
+                capture_arrays(
+                    enu,
+                    hz,
+                    spacing,
+                    support,
+                    dim,
+                    oversample,
+                    x,
+                    y,
+                    remove,
+                    ours,
+                    predicted,
+                    expected,
+                    raw_correction,
+                )
             relative = np.max(abs(predicted - expected), axis=(0, 1)) / np.max(
                 abs(expected), axis=(0, 1)
             )

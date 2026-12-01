@@ -1,0 +1,93 @@
+{
+  "ata_cov_voltage": {
+    "relative_l2": 3.955569662415687e-08,
+    "max_abs_adu2": 0.06108656448548982
+  },
+  "ata_cov_tracked": {
+    "relative_l2": 3.917061346306428e-08,
+    "max_abs_adu2": 0.06108656448548982
+  },
+  "ata_physical_components": {
+    "flat_minus_3d_over_3d_l2": 0.013080380486729408,
+    "bilinear_minus_flat_over_3d_l2": 0.7998420750651952,
+    "bilinear_vs_3d_center_l2": 0.0,
+    "max_baseline_w_phase_rad": 0.032835917743475135
+  },
+  "ata_image_fx_3d": {
+    "relative_l2": 2.158280808978181e-07,
+    "max_abs_adu2": 0.06488644314231351
+  },
+  "ata_image_epic_bilinear": {
+    "relative_l2": 1.8958335221305871e-07,
+    "max_abs_adu2": 0.06664428545627743
+  },
+  "ata_image_epic_vs_fx": {
+    "relative_l2": 0.799834668636322,
+    "max_abs_adu2": 249865.34375
+  },
+  "rdv_cov_all": {
+    "raw_covariance_l2": 4.703291557905645e-08,
+    "normalized_rho_l2": 1.307167300903681e-09,
+    "relative_l2": 1.307167300903681e-09,
+    "max_abs": 2.302085174313103e-09,
+    "device_vs_difx_cross_rho_l2": 0.2276546360902783,
+    "valid_complex_cross_bins": 384,
+    "closure_cpu_npu_max_abs_deg": 0.0010868237991950634
+  },
+  "rdv_X_w0": {
+    "unweighted_median_abs_closure_vs_difx_deg": 16.368183046142157,
+    "unweighted_p90_abs_closure_vs_difx_deg": 59.698626084503054,
+    "baseline_order": [
+      "KK-NY",
+      "NY-ON",
+      "ON-KK"
+    ],
+    "complex_spectral_mean_phase_npu_difx_deg": [
+      15.568786835549012,
+      3.633084745838326,
+      -21.84926536187814
+    ]
+  },
+  "rdv_S_w0": {
+    "unweighted_median_abs_closure_vs_difx_deg": 4.090825470287712,
+    "unweighted_p90_abs_closure_vs_difx_deg": 11.26848169737681,
+    "baseline_order": [
+      "KK-NY",
+      "NY-ON",
+      "ON-KK"
+    ],
+    "complex_spectral_mean_phase_npu_difx_deg": [
+      3.812625732220126,
+      0.8516491113224314,
+      -5.701766148071406
+    ]
+  },
+  "rdv_X_w1": {
+    "unweighted_median_abs_closure_vs_difx_deg": 18.144080032728407,
+    "unweighted_p90_abs_closure_vs_difx_deg": 53.69497909260289,
+    "baseline_order": [
+      "KK-NY",
+      "NY-ON",
+      "ON-KK"
+    ],
+    "complex_spectral_mean_phase_npu_difx_deg": [
+      16.75833266390883,
+      4.292323237304417,
+      -22.28982442530155
+    ]
+  },
+  "rdv_S_w1": {
+    "unweighted_median_abs_closure_vs_difx_deg": 4.540865749276598,
+    "unweighted_p90_abs_closure_vs_difx_deg": 11.311923755871351,
+    "baseline_order": [
+      "KK-NY",
+      "NY-ON",
+      "ON-KK"
+    ],
+    "complex_spectral_mean_phase_npu_difx_deg": [
+      4.328882763964593,
+      0.8997367927901856,
+      -6.119384812558515
+    ]
+  }
+}

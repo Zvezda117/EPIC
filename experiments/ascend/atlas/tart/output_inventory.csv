@@ -1,0 +1,69 @@
+case,output,shape,dtype
+all_513,moff,"(513, 64, 64, 4)",float32
+all_513,fx_3d,"(513, 64, 64, 4)",float32
+all_513,fx_matched,"(513, 64, 64, 4)",float32
+all_513,power_correction,"(513, 64, 64)",float64
+all_513,R_pre_mask_XX_YY_XY,"(513, 3, 24, 24)",complex64
+all_513,direction_cosine_axis,"(64,)",float64
+all_513,valid_sky,"(64, 64)",bool
+all_513,freq_hz,"(513,)",float64
+all_513,aperture,(),<U4
+all_513,compact_grid,(),bool
+all_513,spacing_lambda,(),float64
+all_513,remove_auto,(),bool
+all_513,products,"(4,)",<U4
+current_bilinear,moff,"(1, 64, 64, 4)",float32
+current_bilinear,fx_3d,"(1, 64, 64, 4)",float32
+current_bilinear,fx_matched,"(1, 64, 64, 4)",float32
+current_bilinear,R_pre_mask_XX_YY_XY,"(1, 3, 24, 24)",complex64
+current_bilinear,direction_cosine_axis,"(64,)",float64
+current_bilinear,valid_sky,"(64, 64)",bool
+current_bilinear,freq_hz,"(1,)",float64
+current_bilinear,aperture,(),<U8
+current_bilinear,spacing_lambda,(),float64
+current_bilinear,remove_auto,(),bool
+current_bilinear,products,"(4,)",<U4
+previous_bilinear,moff,"(1, 64, 64, 4)",float32
+previous_bilinear,fx_matched,"(1, 64, 64, 4)",float32
+previous_bilinear,fx_3d,"(1, 64, 64, 4)",float32
+previous_bilinear,R_pre_mask_XX_YY_XY,"(1, 3, 24, 24)",complex64
+previous_bilinear,direction_cosine_axis,"(64,)",float64
+previous_bilinear,valid_sky,"(64, 64)",bool
+previous_bilinear,freq_hz,"(1,)",float64
+previous_bilinear,spacing_lambda,(),float64
+previous_bilinear,remove_auto,(),bool
+previous_bilinear,products,"(4,)",<U4
+initial_bilinear,moff,"(1, 64, 64, 4)",float32
+initial_bilinear,fx_3d,"(1, 64, 64, 4)",float32
+initial_bilinear,fx_matched,"(1, 64, 64, 4)",float32
+initial_bilinear,R_pre_mask_XX_YY_XY,"(1, 3, 24, 24)",complex64
+initial_bilinear,direction_cosine_axis,"(64,)",float64
+initial_bilinear,valid_sky,"(64, 64)",bool
+initial_bilinear,freq_hz,"(1,)",float64
+initial_bilinear,spacing_lambda,(),float64
+initial_bilinear,remove_auto,(),bool
+initial_bilinear,products,"(4,)",<U4
+npu_epic,moff,"(1, 64, 64, 4)",float32
+npu_epic,fx_3d,"(1, 64, 64, 4)",float32
+npu_epic,fx_matched,"(1, 64, 64, 4)",float32
+npu_epic,power_correction,"(1, 64, 64)",float64
+npu_epic,R_pre_mask_XX_YY_XY,"(1, 3, 24, 24)",complex64
+npu_epic,direction_cosine_axis,"(64,)",float64
+npu_epic,valid_sky,"(64, 64)",bool
+npu_epic,freq_hz,"(1,)",float64
+npu_epic,aperture,(),<U4
+npu_epic,spacing_lambda,(),float64
+npu_epic,remove_auto,(),bool
+npu_epic,products,"(4,)",<U4
+cpu_epic,moff,"(1, 64, 64, 4)",float32
+cpu_epic,fx_3d,"(1, 64, 64, 4)",float32
+cpu_epic,fx_matched,"(1, 64, 64, 4)",float32
+cpu_epic,power_correction,"(1, 64, 64)",float64
+cpu_epic,R_pre_mask_XX_YY_XY,"(1, 3, 24, 24)",complex64
+cpu_epic,direction_cosine_axis,"(64,)",float64
+cpu_epic,valid_sky,"(64, 64)",bool
+cpu_epic,freq_hz,"(1,)",float64
+cpu_epic,aperture,(),<U4
+cpu_epic,spacing_lambda,(),float64
+cpu_epic,remove_auto,(),bool
+cpu_epic,products,"(4,)",<U4

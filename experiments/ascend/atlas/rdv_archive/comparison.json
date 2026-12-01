@@ -1,0 +1,212 @@
+{
+  "reference_cells": 59136,
+  "cross_cells": 42240,
+  "auto_cells": 16896,
+  "closure_cells": 56320,
+  "first_window_fft_range": [
+    244718,
+    247976
+  ],
+  "full_window_fft_count": 500000,
+  "all": {
+    "all": {
+      "cross_complex_relative_l2": 0.16775003277228062,
+      "cross_amplitude_relative_l2": 0.045808466707015404,
+      "auto_shape_relative_l2": 0.00017476338688744928,
+      "cross_phase_abs_percentiles_deg": [
+        6.6046005432126496,
+        29.644745983349246,
+        55.34684288602625
+      ],
+      "closure_phase_abs_percentiles_deg": [
+        3.6874694134732104,
+        20.602592747503312,
+        78.56007973159772
+      ],
+      "highest_decile_difx_triple_amplitude_threshold": 3.620560655985045e-07,
+      "highest_decile_closure_abs_percentiles_deg": [
+        0.5991953383319406,
+        5.498332460792338,
+        13.092203904797593
+      ]
+    },
+    "X": {
+      "cross_complex_relative_l2": 0.1915090502696633,
+      "cross_amplitude_relative_l2": 0.05213478701331187,
+      "auto_shape_relative_l2": 0.00017385600960945837,
+      "cross_phase_abs_percentiles_deg": [
+        13.273216920435218,
+        35.95719687870596,
+        69.49723985114838
+      ],
+      "closure_phase_abs_percentiles_deg": [
+        6.792253782448462,
+        29.929007652114752,
+        102.63073446462306
+      ],
+      "highest_decile_difx_triple_amplitude_threshold": 5.004397267422051e-07,
+      "highest_decile_closure_abs_percentiles_deg": [
+        0.3686925893731148,
+        4.416678297943684,
+        10.709189629680886
+      ]
+    },
+    "S": {
+      "cross_complex_relative_l2": 0.06932208608847992,
+      "cross_amplitude_relative_l2": 0.020112514746385014,
+      "auto_shape_relative_l2": 0.00017566413310636807,
+      "cross_phase_abs_percentiles_deg": [
+        3.539300440030268,
+        10.191848848456058,
+        20.26829633384736
+      ],
+      "closure_phase_abs_percentiles_deg": [
+        2.1651477584380148,
+        9.54039761707435,
+        29.155142731085366
+      ],
+      "highest_decile_difx_triple_amplitude_threshold": 1.8105852127086956e-07,
+      "highest_decile_closure_abs_percentiles_deg": [
+        0.20243062345084015,
+        1.315492259135783,
+        3.4644594802366497
+      ]
+    }
+  },
+  "partial": {
+    "all": {
+      "cross_complex_relative_l2": 0.1884890782928338,
+      "cross_amplitude_relative_l2": 0.055303556240808294,
+      "auto_shape_relative_l2": 0.00017441306303305601,
+      "cross_phase_abs_percentiles_deg": [
+        6.488806936103463,
+        31.13530857814678,
+        60.55387112854467
+      ],
+      "closure_phase_abs_percentiles_deg": [
+        4.3721202509154775,
+        22.505102846253706,
+        103.88469390026906
+      ],
+      "highest_decile_difx_triple_amplitude_threshold": 4.04111110464319e-07,
+      "highest_decile_closure_abs_percentiles_deg": [
+        1.0173393635327899,
+        8.04480633960749,
+        17.14112234258424
+      ]
+    },
+    "X": {
+      "cross_complex_relative_l2": 0.21704235722543333,
+      "cross_amplitude_relative_l2": 0.06319567440796592,
+      "auto_shape_relative_l2": 0.0001732897022327307,
+      "cross_phase_abs_percentiles_deg": [
+        13.363231200766153,
+        38.191307984609814,
+        75.2731278990236
+      ],
+      "closure_phase_abs_percentiles_deg": [
+        8.414805609660894,
+        33.15561305223676,
+        141.1749429334371
+      ],
+      "highest_decile_difx_triple_amplitude_threshold": 5.679408847629157e-07,
+      "highest_decile_closure_abs_percentiles_deg": [
+        0.5531795970880105,
+        6.304388947278067,
+        13.308335763045632
+      ]
+    },
+    "S": {
+      "cross_complex_relative_l2": 0.07811813867480366,
+      "cross_amplitude_relative_l2": 0.026112985442950463,
+      "auto_shape_relative_l2": 0.00017552681071804566,
+      "cross_phase_abs_percentiles_deg": [
+        3.609611637512369,
+        10.796001230554806,
+        20.415436619523643
+      ],
+      "closure_phase_abs_percentiles_deg": [
+        2.559418898027012,
+        10.646583261344254,
+        29.384006205310808
+      ],
+      "highest_decile_difx_triple_amplitude_threshold": 2.0862346265273887e-07,
+      "highest_decile_closure_abs_percentiles_deg": [
+        0.27240542191565437,
+        1.9884041089430882,
+        5.297738686345039
+      ]
+    }
+  },
+  "full": {
+    "all": {
+      "cross_complex_relative_l2": 0.1653252181821085,
+      "cross_amplitude_relative_l2": 0.044648216265094375,
+      "auto_shape_relative_l2": 0.00017479837975587826,
+      "cross_phase_abs_percentiles_deg": [
+        6.6193831819403055,
+        29.537143602330445,
+        54.547170958850664
+      ],
+      "closure_phase_abs_percentiles_deg": [
+        3.6241729335392607,
+        20.344919813293973,
+        75.83445039858532
+      ],
+      "highest_decile_difx_triple_amplitude_threshold": 3.5737095542537645e-07,
+      "highest_decile_closure_abs_percentiles_deg": [
+        0.556643125877911,
+        5.2137714077386255,
+        12.524145742358138
+      ]
+    },
+    "X": {
+      "cross_complex_relative_l2": 0.18857479707899638,
+      "cross_amplitude_relative_l2": 0.05080997898402384,
+      "auto_shape_relative_l2": 0.00017391253686861106,
+      "cross_phase_abs_percentiles_deg": [
+        13.266360804558111,
+        35.699769446829706,
+        68.73926524503554
+      ],
+      "closure_phase_abs_percentiles_deg": [
+        6.65430621472289,
+        29.659157818242967,
+        97.49743619823842
+      ],
+      "highest_decile_difx_triple_amplitude_threshold": 4.947509571377129e-07,
+      "highest_decile_closure_abs_percentiles_deg": [
+        0.3618522186473536,
+        4.058658925666735,
+        9.9976755359572
+      ]
+    },
+    "S": {
+      "cross_complex_relative_l2": 0.06822885476529145,
+      "cross_amplitude_relative_l2": 0.019296413300931795,
+      "auto_shape_relative_l2": 0.0001756778592332588,
+      "cross_phase_abs_percentiles_deg": [
+        3.5295880281219025,
+        10.148075172190532,
+        20.19418689282679
+      ],
+      "closure_phase_abs_percentiles_deg": [
+        2.130671352194396,
+        9.440525459510496,
+        29.00989352431953
+      ],
+      "highest_decile_difx_triple_amplitude_threshold": 1.7686355906646543e-07,
+      "highest_decile_closure_abs_percentiles_deg": [
+        0.190217321298091,
+        1.2319015325776812,
+        3.1010765312475566
+      ]
+    }
+  },
+  "independent_overlap": {
+    "hermitian_cells": 1152,
+    "packed_unique_cells": 768,
+    "maximum_per_baseline_cross_relative_l2": 6.094382524657143e-08,
+    "maximum_per_auto_relative_l2": 1.1479221203472309e-10
+  }
+}

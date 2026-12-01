@@ -1,0 +1,81 @@
+page,fixture,figure
+1,aavs2-full_native_order-epic-t64,Images and models
+2,aavs2-full_native_order-epic-t64,All available device methods
+3,aavs2-full_native_order-epic-t64,All arithmetic residuals
+4,aavs2-full_native_order-epic-t64,Complex covariance
+5,aavs2-full_native_order-epic-t8,Images and models
+6,aavs2-full_native_order-epic-t8,All available device methods
+7,aavs2-full_native_order-epic-t8,All arithmetic residuals
+8,aavs2-full_native_order-epic-t8,Complex covariance
+9,aavs2-full_permuted-bilinear-t64,Images and models
+10,aavs2-full_permuted-bilinear-t64,All available device methods
+11,aavs2-full_permuted-bilinear-t64,All arithmetic residuals
+12,aavs2-full_permuted-bilinear-t64,Complex covariance
+13,aavs2-full_permuted-bilinear-t8,Images and models
+14,aavs2-full_permuted-bilinear-t8,All available device methods
+15,aavs2-full_permuted-bilinear-t8,All arithmetic residuals
+16,aavs2-full_permuted-bilinear-t8,Complex covariance
+17,aavs2-full_permuted-epic-t64,Images and models
+18,aavs2-full_permuted-epic-t64,All available device methods
+19,aavs2-full_permuted-epic-t64,All arithmetic residuals
+20,aavs2-full_permuted-epic-t64,Complex covariance
+21,aavs2-full_permuted-epic-t8,Images and models
+22,aavs2-full_permuted-epic-t8,All available device methods
+23,aavs2-full_permuted-epic-t8,All arithmetic residuals
+24,aavs2-full_permuted-epic-t8,Complex covariance
+25,aavs2-subarray8-bilinear-t64,Images and models
+26,aavs2-subarray8-bilinear-t64,All available device methods
+27,aavs2-subarray8-bilinear-t64,All arithmetic residuals
+28,aavs2-subarray8-bilinear-t64,Complex covariance
+29,aavs2-subarray8-bilinear-t8,Images and models
+30,aavs2-subarray8-bilinear-t8,All available device methods
+31,aavs2-subarray8-bilinear-t8,All arithmetic residuals
+32,aavs2-subarray8-bilinear-t8,Complex covariance
+33,aavs2-subarray8-epic-t64,Images and models
+34,aavs2-subarray8-epic-t64,All available device methods
+35,aavs2-subarray8-epic-t64,All arithmetic residuals
+36,aavs2-subarray8-epic-t64,Complex covariance
+37,aavs2-subarray8-epic-t8,Images and models
+38,aavs2-subarray8-epic-t8,All available device methods
+39,aavs2-subarray8-epic-t8,All arithmetic residuals
+40,aavs2-subarray8-epic-t8,Complex covariance
+41,tart-full_native_order-epic-t64,Images and models
+42,tart-full_native_order-epic-t64,All available device methods
+43,tart-full_native_order-epic-t64,All arithmetic residuals
+44,tart-full_native_order-epic-t64,Complex covariance
+45,tart-full_native_order-epic-t8,Images and models
+46,tart-full_native_order-epic-t8,All available device methods
+47,tart-full_native_order-epic-t8,All arithmetic residuals
+48,tart-full_native_order-epic-t8,Complex covariance
+49,tart-full_permuted-bilinear-t64,Images and models
+50,tart-full_permuted-bilinear-t64,All available device methods
+51,tart-full_permuted-bilinear-t64,All arithmetic residuals
+52,tart-full_permuted-bilinear-t64,Complex covariance
+53,tart-full_permuted-bilinear-t8,Images and models
+54,tart-full_permuted-bilinear-t8,All available device methods
+55,tart-full_permuted-bilinear-t8,All arithmetic residuals
+56,tart-full_permuted-bilinear-t8,Complex covariance
+57,tart-full_permuted-epic-t64,Images and models
+58,tart-full_permuted-epic-t64,All available device methods
+59,tart-full_permuted-epic-t64,All arithmetic residuals
+60,tart-full_permuted-epic-t64,Complex covariance
+61,tart-full_permuted-epic-t8,Images and models
+62,tart-full_permuted-epic-t8,All available device methods
+63,tart-full_permuted-epic-t8,All arithmetic residuals
+64,tart-full_permuted-epic-t8,Complex covariance
+65,tart-subarray8-bilinear-t64,Images and models
+66,tart-subarray8-bilinear-t64,All available device methods
+67,tart-subarray8-bilinear-t64,All arithmetic residuals
+68,tart-subarray8-bilinear-t64,Complex covariance
+69,tart-subarray8-bilinear-t8,Images and models
+70,tart-subarray8-bilinear-t8,All available device methods
+71,tart-subarray8-bilinear-t8,All arithmetic residuals
+72,tart-subarray8-bilinear-t8,Complex covariance
+73,tart-subarray8-epic-t64,Images and models
+74,tart-subarray8-epic-t64,All available device methods
+75,tart-subarray8-epic-t64,All arithmetic residuals
+76,tart-subarray8-epic-t64,Complex covariance
+77,tart-subarray8-epic-t8,Images and models
+78,tart-subarray8-epic-t8,All available device methods
+79,tart-subarray8-epic-t8,All arithmetic residuals
+80,tart-subarray8-epic-t8,Complex covariance

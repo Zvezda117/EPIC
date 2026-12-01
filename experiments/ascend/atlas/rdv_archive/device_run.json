@@ -1,0 +1,48 @@
+{
+  "device": "npu:1",
+  "device_index": 1,
+  "device_name": "Ascend910_9362",
+  "torch_version": "2.10.0+cpu",
+  "torch_npu_version": "2.10.0.post4",
+  "machine": "aarch64",
+  "python_version": "3.12.9",
+  "hf32": false,
+  "block": 5000,
+  "member_sha256": {
+    "KK": "2698272cd9fe9ad27e1a5005f7d6100f5d33a7d4222b92ab58266592178f3c54",
+    "KP": "9f9a8c47e00fa278e7f00a871eacb70a44e84f48cea47c132075ce18ccb6c179",
+    "LA": "dafbd40b0b698c64d2a7cc1299bb40e50ff493f8bcbab4f7b8f478e575570bda",
+    "NL": "4f10ddce14c597879995cd73b75ec22179d2e97828ebf767484cebb92bf8cb89",
+    "NY": "f23d97eb43e805ee82c96c3a7e255aa85f4b477ec2f2bdc92f3a915cda5c62f2",
+    "ON": "b80ce8006a40b7b6246ca9b273471f47b92722ae624791a0df3ebf5098daa2f7"
+  },
+  "frames_per_window": 500000,
+  "device_operations": "four FP32 batched Gram matrix multiplications plus FP32 mask Gram, addition and subtraction",
+  "host_operations": "source-verified CPU unpack, delay, FFT, float32 cast, FP64 sum of device blocks, normalization",
+  "centers_sod": [
+    75015,
+    75017,
+    75019,
+    75021,
+    75023,
+    75025,
+    75027,
+    75029,
+    75031,
+    75033,
+    75035
+  ],
+  "outputs": [
+    "npu_75015.npz",
+    "npu_75017.npz",
+    "npu_75019.npz",
+    "npu_75021.npz",
+    "npu_75023.npz",
+    "npu_75025.npz",
+    "npu_75027.npz",
+    "npu_75029.npz",
+    "npu_75031.npz",
+    "npu_75033.npz",
+    "npu_75035.npz"
+  ]
+}

@@ -46,7 +46,10 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("coordinates", type=Path)
     parser.add_argument("--device", required=True)
+    parser.add_argument("--atlas-dir", type=Path)
     args = parser.parse_args()
+    if args.atlas_dir is not None:
+        from atlas.validation_cases import save_case
     import torch_npu
 
     torch_npu.npu.set_device(args.device)
@@ -129,6 +132,30 @@ def main():
             for method, output in models.items():
                 data = output.cpu().numpy().astype(float)
                 intensity = data[:, :, :2].sum(axis=2)
+                if args.atlas_dir is not None:
+                    products = (
+                        gold[:, :, None] / 1.25 * np.array([1.0, 0.25, 0.0, -0.5])
+                    )
+                    keep10 = np.hypot(l, m) <= np.sin(np.deg2rad(10.0))
+                    keep25 = np.hypot(l, m) <= np.sin(np.deg2rad(25.0))
+                    save_case(
+                        args.atlas_dir / "layout",
+                        f"{layout}-{case}-{method}",
+                        data,
+                        products,
+                        axis,
+                        keep25,
+                        valid_10deg=keep10,
+                        valid_25deg=keep25,
+                        intensity_I=intensity,
+                        reference_I=gold,
+                        diff_I=intensity - gold,
+                        rf_hz=hz,
+                        enu_m=xyz,
+                        selected_stations=slots,
+                        source_xy_bins=[4, -3],
+                        comparison="physical exact 3D point dirty beam",
+                    )
                 bias = float(intensity[target] / expected_peak - 1)
                 fields = []
                 for radius in (10.0, 25.0):

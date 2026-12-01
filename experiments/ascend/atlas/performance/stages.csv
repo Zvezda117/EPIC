@@ -1,0 +1,337 @@
+station,aperture,N,T,process,stage,ms
+TART,bilinear,8,8,0,setup_grid_ms,8.496357
+TART,bilinear,8,8,0,setup_direction_ms,1.218341
+TART,bilinear,8,8,0,geometry_h2d_ms,0.6859729999999999
+TART,bilinear,8,8,0,input_h2d_ms,0.128854
+TART,bilinear,8,8,0,output_d2h_ms,0.152195
+TART,bilinear,8,8,0,covariance_ms,0.548299
+TART,bilinear,8,8,0,fx_imaging_ms,0.60859
+TART,bilinear,8,8,1,setup_grid_ms,8.865819
+TART,bilinear,8,8,1,setup_direction_ms,1.212021
+TART,bilinear,8,8,1,geometry_h2d_ms,0.626471
+TART,bilinear,8,8,1,input_h2d_ms,0.12631399999999998
+TART,bilinear,8,8,1,output_d2h_ms,0.154145
+TART,bilinear,8,8,1,covariance_ms,0.547939
+TART,bilinear,8,8,1,fx_imaging_ms,0.58672
+TART,bilinear,8,8,2,setup_grid_ms,9.212651
+TART,bilinear,8,8,2,setup_direction_ms,1.1886299999999999
+TART,bilinear,8,8,2,geometry_h2d_ms,0.661952
+TART,bilinear,8,8,2,input_h2d_ms,0.127665
+TART,bilinear,8,8,2,output_d2h_ms,0.161455
+TART,bilinear,8,8,2,covariance_ms,0.535068
+TART,bilinear,8,8,2,fx_imaging_ms,0.60971
+TART,bilinear,8,64,0,setup_grid_ms,8.496357
+TART,bilinear,8,64,0,setup_direction_ms,1.218341
+TART,bilinear,8,64,0,geometry_h2d_ms,0.6859729999999999
+TART,bilinear,8,64,0,input_h2d_ms,0.166516
+TART,bilinear,8,64,0,output_d2h_ms,0.11333399999999999
+TART,bilinear,8,64,0,covariance_ms,0.46644599999999997
+TART,bilinear,8,64,0,fx_imaging_ms,0.675012
+TART,bilinear,8,64,1,setup_grid_ms,8.865819
+TART,bilinear,8,64,1,setup_direction_ms,1.212021
+TART,bilinear,8,64,1,geometry_h2d_ms,0.626471
+TART,bilinear,8,64,1,input_h2d_ms,0.165375
+TART,bilinear,8,64,1,output_d2h_ms,0.101614
+TART,bilinear,8,64,1,covariance_ms,0.438104
+TART,bilinear,8,64,1,fx_imaging_ms,0.57833
+TART,bilinear,8,64,2,setup_grid_ms,9.212651
+TART,bilinear,8,64,2,setup_direction_ms,1.1886299999999999
+TART,bilinear,8,64,2,geometry_h2d_ms,0.661952
+TART,bilinear,8,64,2,input_h2d_ms,0.159966
+TART,bilinear,8,64,2,output_d2h_ms,0.10484299999999999
+TART,bilinear,8,64,2,covariance_ms,0.44876499999999997
+TART,bilinear,8,64,2,fx_imaging_ms,0.674443
+TART,bilinear,24,8,0,setup_grid_ms,17.041895
+TART,bilinear,24,8,0,setup_direction_ms,3.065733
+TART,bilinear,24,8,0,geometry_h2d_ms,1.2865339999999998
+TART,bilinear,24,8,0,input_h2d_ms,0.154075
+TART,bilinear,24,8,0,output_d2h_ms,0.13200399999999998
+TART,bilinear,24,8,0,covariance_ms,0.57997
+TART,bilinear,24,8,0,fx_imaging_ms,0.6668419999999999
+TART,bilinear,24,8,1,setup_grid_ms,17.725678
+TART,bilinear,24,8,1,setup_direction_ms,3.046073
+TART,bilinear,24,8,1,geometry_h2d_ms,4002.2038719999996
+TART,bilinear,24,8,1,input_h2d_ms,0.143084
+TART,bilinear,24,8,1,output_d2h_ms,0.094743
+TART,bilinear,24,8,1,covariance_ms,0.545608
+TART,bilinear,24,8,1,fx_imaging_ms,0.58329
+TART,bilinear,24,8,2,setup_grid_ms,17.921525
+TART,bilinear,24,8,2,setup_direction_ms,3.0600129999999996
+TART,bilinear,24,8,2,geometry_h2d_ms,1.420548
+TART,bilinear,24,8,2,input_h2d_ms,0.149925
+TART,bilinear,24,8,2,output_d2h_ms,0.107083
+TART,bilinear,24,8,2,covariance_ms,0.567399
+TART,bilinear,24,8,2,fx_imaging_ms,0.6984239999999999
+TART,bilinear,24,64,0,setup_grid_ms,17.041895
+TART,bilinear,24,64,0,setup_direction_ms,3.065733
+TART,bilinear,24,64,0,geometry_h2d_ms,1.2865339999999998
+TART,bilinear,24,64,0,input_h2d_ms,0.20918699999999998
+TART,bilinear,24,64,0,output_d2h_ms,0.107864
+TART,bilinear,24,64,0,covariance_ms,0.44759499999999997
+TART,bilinear,24,64,0,fx_imaging_ms,0.659212
+TART,bilinear,24,64,1,setup_grid_ms,17.725678
+TART,bilinear,24,64,1,setup_direction_ms,3.046073
+TART,bilinear,24,64,1,geometry_h2d_ms,4002.2038719999996
+TART,bilinear,24,64,1,input_h2d_ms,0.160045
+TART,bilinear,24,64,1,output_d2h_ms,0.096283
+TART,bilinear,24,64,1,covariance_ms,0.513877
+TART,bilinear,24,64,1,fx_imaging_ms,0.578619
+TART,bilinear,24,64,2,setup_grid_ms,17.921525
+TART,bilinear,24,64,2,setup_direction_ms,3.0600129999999996
+TART,bilinear,24,64,2,geometry_h2d_ms,1.420548
+TART,bilinear,24,64,2,input_h2d_ms,0.18698599999999999
+TART,bilinear,24,64,2,output_d2h_ms,0.10760399999999999
+TART,bilinear,24,64,2,covariance_ms,0.45585499999999995
+TART,bilinear,24,64,2,fx_imaging_ms,0.603981
+AAVS2,bilinear,8,8,0,setup_grid_ms,8.860059
+AAVS2,bilinear,8,8,0,setup_direction_ms,1.250292
+AAVS2,bilinear,8,8,0,geometry_h2d_ms,0.570939
+AAVS2,bilinear,8,8,0,input_h2d_ms,0.15012499999999998
+AAVS2,bilinear,8,8,0,output_d2h_ms,0.147635
+AAVS2,bilinear,8,8,0,covariance_ms,0.5099969999999999
+AAVS2,bilinear,8,8,0,fx_imaging_ms,0.583839
+AAVS2,bilinear,8,8,1,setup_grid_ms,8.053702
+AAVS2,bilinear,8,8,1,setup_direction_ms,1.217111
+AAVS2,bilinear,8,8,1,geometry_h2d_ms,0.571759
+AAVS2,bilinear,8,8,1,input_h2d_ms,0.12479399999999999
+AAVS2,bilinear,8,8,1,output_d2h_ms,0.142235
+AAVS2,bilinear,8,8,1,covariance_ms,0.46587599999999996
+AAVS2,bilinear,8,8,1,fx_imaging_ms,0.6139899999999999
+AAVS2,bilinear,8,8,2,setup_grid_ms,9.17848
+AAVS2,bilinear,8,8,2,setup_direction_ms,1.2820829999999999
+AAVS2,bilinear,8,8,2,geometry_h2d_ms,0.6028
+AAVS2,bilinear,8,8,2,input_h2d_ms,0.124815
+AAVS2,bilinear,8,8,2,output_d2h_ms,0.145595
+AAVS2,bilinear,8,8,2,covariance_ms,0.458426
+AAVS2,bilinear,8,8,2,fx_imaging_ms,0.59339
+AAVS2,bilinear,8,64,0,setup_grid_ms,8.860059
+AAVS2,bilinear,8,64,0,setup_direction_ms,1.250292
+AAVS2,bilinear,8,64,0,geometry_h2d_ms,0.570939
+AAVS2,bilinear,8,64,0,input_h2d_ms,0.151715
+AAVS2,bilinear,8,64,0,output_d2h_ms,0.10266399999999999
+AAVS2,bilinear,8,64,0,covariance_ms,0.466906
+AAVS2,bilinear,8,64,0,fx_imaging_ms,0.6154109999999999
+AAVS2,bilinear,8,64,1,setup_grid_ms,8.053702
+AAVS2,bilinear,8,64,1,setup_direction_ms,1.217111
+AAVS2,bilinear,8,64,1,geometry_h2d_ms,0.571759
+AAVS2,bilinear,8,64,1,input_h2d_ms,0.153225
+AAVS2,bilinear,8,64,1,output_d2h_ms,0.105333
+AAVS2,bilinear,8,64,1,covariance_ms,0.445715
+AAVS2,bilinear,8,64,1,fx_imaging_ms,0.671163
+AAVS2,bilinear,8,64,2,setup_grid_ms,9.17848
+AAVS2,bilinear,8,64,2,setup_direction_ms,1.2820829999999999
+AAVS2,bilinear,8,64,2,geometry_h2d_ms,0.6028
+AAVS2,bilinear,8,64,2,input_h2d_ms,0.150945
+AAVS2,bilinear,8,64,2,output_d2h_ms,0.09461399999999999
+AAVS2,bilinear,8,64,2,covariance_ms,0.430685
+AAVS2,bilinear,8,64,2,fx_imaging_ms,0.649112
+AAVS2,bilinear,256,8,0,setup_grid_ms,167.426889
+AAVS2,bilinear,256,8,0,setup_direction_ms,30.410625999999997
+AAVS2,bilinear,256,8,0,geometry_h2d_ms,9.139399
+AAVS2,bilinear,256,8,0,input_h2d_ms,0.17932599999999999
+AAVS2,bilinear,256,8,0,output_d2h_ms,0.09758399999999999
+AAVS2,bilinear,256,8,0,covariance_ms,0.5047269999999999
+AAVS2,bilinear,256,8,0,fx_imaging_ms,0.58222
+AAVS2,bilinear,256,8,1,setup_grid_ms,149.18417399999998
+AAVS2,bilinear,256,8,1,setup_direction_ms,30.498428999999998
+AAVS2,bilinear,256,8,1,geometry_h2d_ms,8.354562
+AAVS2,bilinear,256,8,1,input_h2d_ms,0.214947
+AAVS2,bilinear,256,8,1,output_d2h_ms,0.09736399999999999
+AAVS2,bilinear,256,8,1,covariance_ms,0.508437
+AAVS2,bilinear,256,8,1,fx_imaging_ms,0.647372
+AAVS2,bilinear,256,8,2,setup_grid_ms,155.918152
+AAVS2,bilinear,256,8,2,setup_direction_ms,30.491248
+AAVS2,bilinear,256,8,2,geometry_h2d_ms,9.4633
+AAVS2,bilinear,256,8,2,input_h2d_ms,0.180786
+AAVS2,bilinear,256,8,2,output_d2h_ms,0.09718399999999999
+AAVS2,bilinear,256,8,2,covariance_ms,0.5158079999999999
+AAVS2,bilinear,256,8,2,fx_imaging_ms,0.621401
+AAVS2,bilinear,256,64,0,setup_grid_ms,167.426889
+AAVS2,bilinear,256,64,0,setup_direction_ms,30.410625999999997
+AAVS2,bilinear,256,64,0,geometry_h2d_ms,9.139399
+AAVS2,bilinear,256,64,0,input_h2d_ms,0.35096099999999997
+AAVS2,bilinear,256,64,0,output_d2h_ms,0.095773
+AAVS2,bilinear,256,64,0,covariance_ms,0.533758
+AAVS2,bilinear,256,64,0,fx_imaging_ms,0.574629
+AAVS2,bilinear,256,64,1,setup_grid_ms,149.18417399999998
+AAVS2,bilinear,256,64,1,setup_direction_ms,30.498428999999998
+AAVS2,bilinear,256,64,1,geometry_h2d_ms,8.354562
+AAVS2,bilinear,256,64,1,input_h2d_ms,0.345702
+AAVS2,bilinear,256,64,1,output_d2h_ms,0.089683
+AAVS2,bilinear,256,64,1,covariance_ms,0.577349
+AAVS2,bilinear,256,64,1,fx_imaging_ms,0.88342
+AAVS2,bilinear,256,64,2,setup_grid_ms,155.918152
+AAVS2,bilinear,256,64,2,setup_direction_ms,30.491248
+AAVS2,bilinear,256,64,2,geometry_h2d_ms,9.4633
+AAVS2,bilinear,256,64,2,input_h2d_ms,0.39872399999999997
+AAVS2,bilinear,256,64,2,output_d2h_ms,0.09973399999999999
+AAVS2,bilinear,256,64,2,covariance_ms,0.536708
+AAVS2,bilinear,256,64,2,fx_imaging_ms,0.611941
+TART,EPIC GCF,8,8,0,setup_grid_ms,2.9481089999999996
+TART,EPIC GCF,8,8,0,setup_direction_ms,1.400657
+TART,EPIC GCF,8,8,0,geometry_h2d_ms,0.61336
+TART,EPIC GCF,8,8,0,input_h2d_ms,0.123594
+TART,EPIC GCF,8,8,0,output_d2h_ms,0.12454399999999999
+TART,EPIC GCF,8,8,0,covariance_ms,0.478116
+TART,EPIC GCF,8,8,0,fx_imaging_ms,0.632841
+TART,EPIC GCF,8,8,1,setup_grid_ms,3.056713
+TART,EPIC GCF,8,8,1,setup_direction_ms,1.407127
+TART,EPIC GCF,8,8,1,geometry_h2d_ms,0.6790229999999999
+TART,EPIC GCF,8,8,1,input_h2d_ms,0.125974
+TART,EPIC GCF,8,8,1,output_d2h_ms,0.111314
+TART,EPIC GCF,8,8,1,covariance_ms,0.497307
+TART,EPIC GCF,8,8,1,fx_imaging_ms,0.666252
+TART,EPIC GCF,8,8,2,setup_grid_ms,2.95478
+TART,EPIC GCF,8,8,2,setup_direction_ms,1.352036
+TART,EPIC GCF,8,8,2,geometry_h2d_ms,0.598671
+TART,EPIC GCF,8,8,2,input_h2d_ms,0.120584
+TART,EPIC GCF,8,8,2,output_d2h_ms,0.112064
+TART,EPIC GCF,8,8,2,covariance_ms,0.458136
+TART,EPIC GCF,8,8,2,fx_imaging_ms,0.628622
+TART,EPIC GCF,8,64,0,setup_grid_ms,2.9481089999999996
+TART,EPIC GCF,8,64,0,setup_direction_ms,1.400657
+TART,EPIC GCF,8,64,0,geometry_h2d_ms,0.61336
+TART,EPIC GCF,8,64,0,input_h2d_ms,0.160705
+TART,EPIC GCF,8,64,0,output_d2h_ms,0.097744
+TART,EPIC GCF,8,64,0,covariance_ms,0.471736
+TART,EPIC GCF,8,64,0,fx_imaging_ms,0.635112
+TART,EPIC GCF,8,64,1,setup_grid_ms,3.056713
+TART,EPIC GCF,8,64,1,setup_direction_ms,1.407127
+TART,EPIC GCF,8,64,1,geometry_h2d_ms,0.6790229999999999
+TART,EPIC GCF,8,64,1,input_h2d_ms,0.183396
+TART,EPIC GCF,8,64,1,output_d2h_ms,0.094623
+TART,EPIC GCF,8,64,1,covariance_ms,0.47458599999999995
+TART,EPIC GCF,8,64,1,fx_imaging_ms,0.637191
+TART,EPIC GCF,8,64,2,setup_grid_ms,2.95478
+TART,EPIC GCF,8,64,2,setup_direction_ms,1.352036
+TART,EPIC GCF,8,64,2,geometry_h2d_ms,0.598671
+TART,EPIC GCF,8,64,2,input_h2d_ms,0.151035
+TART,EPIC GCF,8,64,2,output_d2h_ms,0.08573299999999999
+TART,EPIC GCF,8,64,2,covariance_ms,0.42738499999999996
+TART,EPIC GCF,8,64,2,fx_imaging_ms,0.6308619999999999
+TART,EPIC GCF,24,8,0,setup_grid_ms,4.080398
+TART,EPIC GCF,24,8,0,setup_direction_ms,3.8788009999999997
+TART,EPIC GCF,24,8,0,geometry_h2d_ms,1.19923
+TART,EPIC GCF,24,8,0,input_h2d_ms,0.138355
+TART,EPIC GCF,24,8,0,output_d2h_ms,0.09407399999999999
+TART,EPIC GCF,24,8,0,covariance_ms,0.510257
+TART,EPIC GCF,24,8,0,fx_imaging_ms,0.614261
+TART,EPIC GCF,24,8,1,setup_grid_ms,4.1646909999999995
+TART,EPIC GCF,24,8,1,setup_direction_ms,3.7647869999999997
+TART,EPIC GCF,24,8,1,geometry_h2d_ms,1.3037839999999998
+TART,EPIC GCF,24,8,1,input_h2d_ms,0.144054
+TART,EPIC GCF,24,8,1,output_d2h_ms,0.09475299999999999
+TART,EPIC GCF,24,8,1,covariance_ms,0.558408
+TART,EPIC GCF,24,8,1,fx_imaging_ms,0.677933
+TART,EPIC GCF,24,8,2,setup_grid_ms,4.069717
+TART,EPIC GCF,24,8,2,setup_direction_ms,3.831089
+TART,EPIC GCF,24,8,2,geometry_h2d_ms,1.171099
+TART,EPIC GCF,24,8,2,input_h2d_ms,0.133065
+TART,EPIC GCF,24,8,2,output_d2h_ms,0.08558299999999999
+TART,EPIC GCF,24,8,2,covariance_ms,0.472136
+TART,EPIC GCF,24,8,2,fx_imaging_ms,0.634591
+TART,EPIC GCF,24,64,0,setup_grid_ms,4.080398
+TART,EPIC GCF,24,64,0,setup_direction_ms,3.8788009999999997
+TART,EPIC GCF,24,64,0,geometry_h2d_ms,1.19923
+TART,EPIC GCF,24,64,0,input_h2d_ms,0.169116
+TART,EPIC GCF,24,64,0,output_d2h_ms,0.09579299999999999
+TART,EPIC GCF,24,64,0,covariance_ms,0.457285
+TART,EPIC GCF,24,64,0,fx_imaging_ms,0.629331
+TART,EPIC GCF,24,64,1,setup_grid_ms,4.1646909999999995
+TART,EPIC GCF,24,64,1,setup_direction_ms,3.7647869999999997
+TART,EPIC GCF,24,64,1,geometry_h2d_ms,1.3037839999999998
+TART,EPIC GCF,24,64,1,input_h2d_ms,0.175386
+TART,EPIC GCF,24,64,1,output_d2h_ms,0.087633
+TART,EPIC GCF,24,64,1,covariance_ms,0.442555
+TART,EPIC GCF,24,64,1,fx_imaging_ms,0.58185
+TART,EPIC GCF,24,64,2,setup_grid_ms,4.069717
+TART,EPIC GCF,24,64,2,setup_direction_ms,3.831089
+TART,EPIC GCF,24,64,2,geometry_h2d_ms,1.171099
+TART,EPIC GCF,24,64,2,input_h2d_ms,0.160245
+TART,EPIC GCF,24,64,2,output_d2h_ms,0.090153
+TART,EPIC GCF,24,64,2,covariance_ms,0.45513499999999996
+TART,EPIC GCF,24,64,2,fx_imaging_ms,0.59361
+AAVS2,EPIC GCF,8,8,0,setup_grid_ms,3.1012939999999998
+AAVS2,EPIC GCF,8,8,0,setup_direction_ms,1.5508819999999999
+AAVS2,EPIC GCF,8,8,0,geometry_h2d_ms,0.6910729999999999
+AAVS2,EPIC GCF,8,8,0,input_h2d_ms,0.12709499999999999
+AAVS2,EPIC GCF,8,8,0,output_d2h_ms,0.126544
+AAVS2,EPIC GCF,8,8,0,covariance_ms,0.49565699999999996
+AAVS2,EPIC GCF,8,8,0,fx_imaging_ms,0.618611
+AAVS2,EPIC GCF,8,8,1,setup_grid_ms,3.014452
+AAVS2,EPIC GCF,8,8,1,setup_direction_ms,1.552123
+AAVS2,EPIC GCF,8,8,1,geometry_h2d_ms,0.6182
+AAVS2,EPIC GCF,8,8,1,input_h2d_ms,0.161555
+AAVS2,EPIC GCF,8,8,1,output_d2h_ms,0.112774
+AAVS2,EPIC GCF,8,8,1,covariance_ms,0.500027
+AAVS2,EPIC GCF,8,8,1,fx_imaging_ms,0.569859
+AAVS2,EPIC GCF,8,8,2,setup_grid_ms,3.0169509999999997
+AAVS2,EPIC GCF,8,8,2,setup_direction_ms,1.528061
+AAVS2,EPIC GCF,8,8,2,geometry_h2d_ms,0.625161
+AAVS2,EPIC GCF,8,8,2,input_h2d_ms,0.126664
+AAVS2,EPIC GCF,8,8,2,output_d2h_ms,0.114714
+AAVS2,EPIC GCF,8,8,2,covariance_ms,0.471616
+AAVS2,EPIC GCF,8,8,2,fx_imaging_ms,0.6425719999999999
+AAVS2,EPIC GCF,8,64,0,setup_grid_ms,3.1012939999999998
+AAVS2,EPIC GCF,8,64,0,setup_direction_ms,1.5508819999999999
+AAVS2,EPIC GCF,8,64,0,geometry_h2d_ms,0.6910729999999999
+AAVS2,EPIC GCF,8,64,0,input_h2d_ms,0.156936
+AAVS2,EPIC GCF,8,64,0,output_d2h_ms,0.094443
+AAVS2,EPIC GCF,8,64,0,covariance_ms,0.453445
+AAVS2,EPIC GCF,8,64,0,fx_imaging_ms,0.59788
+AAVS2,EPIC GCF,8,64,1,setup_grid_ms,3.014452
+AAVS2,EPIC GCF,8,64,1,setup_direction_ms,1.552123
+AAVS2,EPIC GCF,8,64,1,geometry_h2d_ms,0.6182
+AAVS2,EPIC GCF,8,64,1,input_h2d_ms,0.150525
+AAVS2,EPIC GCF,8,64,1,output_d2h_ms,0.08702299999999999
+AAVS2,EPIC GCF,8,64,1,covariance_ms,0.43071499999999996
+AAVS2,EPIC GCF,8,64,1,fx_imaging_ms,0.563439
+AAVS2,EPIC GCF,8,64,2,setup_grid_ms,3.0169509999999997
+AAVS2,EPIC GCF,8,64,2,setup_direction_ms,1.528061
+AAVS2,EPIC GCF,8,64,2,geometry_h2d_ms,0.625161
+AAVS2,EPIC GCF,8,64,2,input_h2d_ms,0.160085
+AAVS2,EPIC GCF,8,64,2,output_d2h_ms,0.093113
+AAVS2,EPIC GCF,8,64,2,covariance_ms,0.440235
+AAVS2,EPIC GCF,8,64,2,fx_imaging_ms,0.6497419999999999
+AAVS2,EPIC GCF,256,8,0,setup_grid_ms,22.653395
+AAVS2,EPIC GCF,256,8,0,setup_direction_ms,41.257072
+AAVS2,EPIC GCF,256,8,0,geometry_h2d_ms,17.238022
+AAVS2,EPIC GCF,256,8,0,input_h2d_ms,0.164236
+AAVS2,EPIC GCF,256,8,0,output_d2h_ms,0.092884
+AAVS2,EPIC GCF,256,8,0,covariance_ms,0.527687
+AAVS2,EPIC GCF,256,8,0,fx_imaging_ms,0.57682
+AAVS2,EPIC GCF,256,8,1,setup_grid_ms,23.644848
+AAVS2,EPIC GCF,256,8,1,setup_direction_ms,42.282706999999995
+AAVS2,EPIC GCF,256,8,1,geometry_h2d_ms,17.19765
+AAVS2,EPIC GCF,256,8,1,input_h2d_ms,0.16253499999999999
+AAVS2,EPIC GCF,256,8,1,output_d2h_ms,0.085932
+AAVS2,EPIC GCF,256,8,1,covariance_ms,0.545068
+AAVS2,EPIC GCF,256,8,1,fx_imaging_ms,0.5851999999999999
+AAVS2,EPIC GCF,256,8,2,setup_grid_ms,412.593523
+AAVS2,EPIC GCF,256,8,2,setup_direction_ms,94.264881
+AAVS2,EPIC GCF,256,8,2,geometry_h2d_ms,25.640356
+AAVS2,EPIC GCF,256,8,2,input_h2d_ms,0.174875
+AAVS2,EPIC GCF,256,8,2,output_d2h_ms,0.10356399999999999
+AAVS2,EPIC GCF,256,8,2,covariance_ms,0.503697
+AAVS2,EPIC GCF,256,8,2,fx_imaging_ms,0.598721
+AAVS2,EPIC GCF,256,64,0,setup_grid_ms,22.653395
+AAVS2,EPIC GCF,256,64,0,setup_direction_ms,41.257072
+AAVS2,EPIC GCF,256,64,0,geometry_h2d_ms,17.238022
+AAVS2,EPIC GCF,256,64,0,input_h2d_ms,0.37726299999999996
+AAVS2,EPIC GCF,256,64,0,output_d2h_ms,0.096203
+AAVS2,EPIC GCF,256,64,0,covariance_ms,0.550728
+AAVS2,EPIC GCF,256,64,0,fx_imaging_ms,0.636941
+AAVS2,EPIC GCF,256,64,1,setup_grid_ms,23.644848
+AAVS2,EPIC GCF,256,64,1,setup_direction_ms,42.282706999999995
+AAVS2,EPIC GCF,256,64,1,geometry_h2d_ms,17.19765
+AAVS2,EPIC GCF,256,64,1,input_h2d_ms,0.342922
+AAVS2,EPIC GCF,256,64,1,output_d2h_ms,0.083893
+AAVS2,EPIC GCF,256,64,1,covariance_ms,0.538608
+AAVS2,EPIC GCF,256,64,1,fx_imaging_ms,0.59442
+AAVS2,EPIC GCF,256,64,2,setup_grid_ms,412.593523
+AAVS2,EPIC GCF,256,64,2,setup_direction_ms,94.264881
+AAVS2,EPIC GCF,256,64,2,geometry_h2d_ms,25.640356
+AAVS2,EPIC GCF,256,64,2,input_h2d_ms,0.336712
+AAVS2,EPIC GCF,256,64,2,output_d2h_ms,0.09378299999999999
+AAVS2,EPIC GCF,256,64,2,covariance_ms,0.529658
+AAVS2,EPIC GCF,256,64,2,fx_imaging_ms,0.6611929999999999

@@ -1,0 +1,41 @@
+{
+  "url": "https://ftp.mpifr-bonn.mpg.de/vlbiarchive/DiFX_testdata/rdv70.tar",
+  "station_members": {
+    "KK": {
+      "member": "RDV70-KK-00205015.mark4",
+      "tar_offset": 1211904,
+      "bytes": 640000000,
+      "sha256": "2698272cd9fe9ad27e1a5005f7d6100f5d33a7d4222b92ab58266592178f3c54"
+    },
+    "KP": {
+      "member": "RDV70-KP-00205015.vlba",
+      "tar_offset": 641212416,
+      "bytes": 645120000,
+      "sha256": "9f9a8c47e00fa278e7f00a871eacb70a44e84f48cea47c132075ce18ccb6c179"
+    },
+    "LA": {
+      "member": "RDV70-LA-00205015.vlba",
+      "tar_offset": 1286332928,
+      "bytes": 645120000,
+      "sha256": "dafbd40b0b698c64d2a7cc1299bb40e50ff493f8bcbab4f7b8f478e575570bda"
+    },
+    "NL": {
+      "member": "RDV70-NL-00205015.vlba",
+      "tar_offset": 1931453440,
+      "bytes": 645120000,
+      "sha256": "4f10ddce14c597879995cd73b75ec22179d2e97828ebf767484cebb92bf8cb89"
+    },
+    "NY": {
+      "member": "RDV70-NY-00205015.mark4",
+      "tar_offset": 2576573952,
+      "bytes": 640000000,
+      "sha256": "f23d97eb43e805ee82c96c3a7e255aa85f4b477ec2f2bdc92f3a915cda5c62f2"
+    },
+    "ON": {
+      "member": "RDV70-ON-00205015.mark4",
+      "tar_offset": 3216574464,
+      "bytes": 640000000,
+      "sha256": "b80ce8006a40b7b6246ca9b273471f47b92722ae624791a0df3ebf5098daa2f7"
+    }
+  }
+}

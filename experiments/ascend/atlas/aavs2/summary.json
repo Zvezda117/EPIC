@@ -1,0 +1,528 @@
+{
+  "visibility_l2_by_hand_and_weight_domain": {
+    "matched/cross/XX": {
+      "min": 4.9948379326098675e-08,
+      "max": 3.880045861404696e-07,
+      "worst_channel_1based": 32
+    },
+    "matched/auto/XX": {
+      "min": 5.0559221460530176e-08,
+      "max": 4.541299633813781e-07,
+      "worst_channel_1based": 24
+    },
+    "matched/cross/YY": {
+      "min": 4.970331932402988e-08,
+      "max": 3.8927988111101557e-07,
+      "worst_channel_1based": 32
+    },
+    "matched/auto/YY": {
+      "min": 9.819158338270306e-08,
+      "max": 5.57886081457674e-07,
+      "worst_channel_1based": 28
+    },
+    "matched/cross/XY": {
+      "min": 5.056849715456317e-08,
+      "max": 4.457049647749937e-07,
+      "worst_channel_1based": 32
+    },
+    "matched/auto/XY": {
+      "min": 2.713969818516839e-08,
+      "max": 4.358518340788022e-07,
+      "worst_channel_1based": 24
+    },
+    "matched/cross/YX": {
+      "min": 5.036341765688252e-08,
+      "max": 4.459554527706862e-07,
+      "worst_channel_1based": 32
+    },
+    "no_fringe_stop/cross/XX": {
+      "min": 0.4873894846414027,
+      "max": 0.49246473951393727,
+      "worst_channel_1based": 19
+    },
+    "no_fringe_stop/auto/XX": {
+      "min": 5.0559221460530176e-08,
+      "max": 4.541299633813781e-07,
+      "worst_channel_1based": 24
+    },
+    "no_fringe_stop/cross/YY": {
+      "min": 0.4870290576812283,
+      "max": 0.4937179973745138,
+      "worst_channel_1based": 28
+    },
+    "no_fringe_stop/auto/YY": {
+      "min": 9.819158338270306e-08,
+      "max": 5.57886081457674e-07,
+      "worst_channel_1based": 28
+    },
+    "no_fringe_stop/cross/XY": {
+      "min": 0.4772855810128894,
+      "max": 0.4901531121078023,
+      "worst_channel_1based": 31
+    },
+    "no_fringe_stop/auto/XY": {
+      "min": 2.713969818516839e-08,
+      "max": 4.358518340788022e-07,
+      "worst_channel_1based": 24
+    },
+    "no_fringe_stop/cross/YX": {
+      "min": 0.47048441301074895,
+      "max": 0.48387649770977414,
+      "worst_channel_1based": 31
+    },
+    "physical_frequency_fringe/cross/XX": {
+      "min": 5.2117972872121886e-08,
+      "max": 0.00023110714301768058,
+      "worst_channel_1based": 1
+    },
+    "physical_frequency_fringe/auto/XX": {
+      "min": 5.0559221460530176e-08,
+      "max": 4.541299633813781e-07,
+      "worst_channel_1based": 24
+    },
+    "physical_frequency_fringe/cross/YY": {
+      "min": 5.06549887126215e-08,
+      "max": 0.0002300875599104395,
+      "worst_channel_1based": 1
+    },
+    "physical_frequency_fringe/auto/YY": {
+      "min": 9.819158338270306e-08,
+      "max": 5.57886081457674e-07,
+      "worst_channel_1based": 28
+    },
+    "physical_frequency_fringe/cross/XY": {
+      "min": 5.183341313608799e-08,
+      "max": 0.0002274119586516162,
+      "worst_channel_1based": 1
+    },
+    "physical_frequency_fringe/auto/XY": {
+      "min": 2.713969818516839e-08,
+      "max": 4.358518340788022e-07,
+      "worst_channel_1based": 24
+    },
+    "physical_frequency_fringe/cross/YX": {
+      "min": 5.327610274539341e-08,
+      "max": 0.0002272913569277207,
+      "worst_channel_1based": 1
+    },
+    "wrong_conjugate/cross/XX": {
+      "min": 1.4013680423843653,
+      "max": 1.4081784078712605,
+      "worst_channel_1based": 12
+    },
+    "wrong_conjugate/auto/XX": {
+      "min": 5.0559221460530176e-08,
+      "max": 4.541299633813781e-07,
+      "worst_channel_1based": 24
+    },
+    "wrong_conjugate/cross/YY": {
+      "min": 1.405347835811124,
+      "max": 1.4089957456429831,
+      "worst_channel_1based": 16
+    },
+    "wrong_conjugate/auto/YY": {
+      "min": 9.819158338270306e-08,
+      "max": 5.57886081457674e-07,
+      "worst_channel_1based": 28
+    },
+    "wrong_conjugate/cross/XY": {
+      "min": 1.4003991092433632,
+      "max": 1.4192070495771985,
+      "worst_channel_1based": 27
+    },
+    "wrong_conjugate/auto/XY": {
+      "min": 1.1831526593240558,
+      "max": 1.4038705574978791,
+      "worst_channel_1based": 24
+    },
+    "wrong_conjugate/cross/YX": {
+      "min": 1.4094850266543906,
+      "max": 1.4261667518536405,
+      "worst_channel_1based": 30
+    }
+  },
+  "solar_offsets_deg": {
+    "public_uvfits/XX": {
+      "min": 0.0005699159134548778,
+      "max": 0.03835772542325748,
+      "worst_channel_1based": 1
+    },
+    "device/XX": {
+      "min": 0.0005699159134548778,
+      "max": 0.03835772542325748,
+      "worst_channel_1based": 1
+    },
+    "public_uvfits/YY": {
+      "min": 0.0015028559913403095,
+      "max": 0.044588809911937505,
+      "worst_channel_1based": 1
+    },
+    "device/YY": {
+      "min": 0.0015028559913403095,
+      "max": 0.044588809911937505,
+      "worst_channel_1based": 1
+    }
+  },
+  "solar_pixel_deg": {
+    "public_uvfits/XX": {
+      "min": 0.8077030737251314,
+      "max": 0.8077030737251314,
+      "worst_channel_1based": 32
+    },
+    "device/XX": {
+      "min": 0.8077030737251314,
+      "max": 0.8077030737251314,
+      "worst_channel_1based": 32
+    },
+    "public_uvfits/YY": {
+      "min": 0.8077030737251314,
+      "max": 0.8077030737251314,
+      "worst_channel_1based": 32
+    },
+    "device/YY": {
+      "min": 0.8077030737251314,
+      "max": 0.8077030737251314,
+      "worst_channel_1based": 32
+    }
+  },
+  "image_l2_by_mode": {
+    "raw/fx/ideal/horizon": {
+      "min": 4.1204488430310624e-08,
+      "max": 2.6197725838128783e-07,
+      "worst_channel_1based": 28
+    },
+    "raw/fx/ideal/zenith10": {
+      "min": 3.2261143235222885e-08,
+      "max": 3.6940191551626713e-07,
+      "worst_channel_1based": 22
+    },
+    "flagged/fx/ideal/horizon": {
+      "min": 3.963420852526251e-08,
+      "max": 4.567864378624669e-07,
+      "worst_channel_1based": 32
+    },
+    "flagged/fx/ideal/zenith10": {
+      "min": 2.8760840239011708e-08,
+      "max": 5.325949462089907e-07,
+      "worst_channel_1based": 30
+    },
+    "flagged/bilinear_dense/bilinear/horizon": {
+      "min": 1.0928178034214695e-07,
+      "max": 4.4598414239232556e-07,
+      "worst_channel_1based": 31
+    },
+    "flagged/bilinear_dense/bilinear/zenith10": {
+      "min": 8.939676446234291e-08,
+      "max": 4.797718021299849e-07,
+      "worst_channel_1based": 30
+    },
+    "flagged/bilinear_dense/ideal/horizon": {
+      "min": 0.1942535024051214,
+      "max": 0.6362924482198878,
+      "worst_channel_1based": 22
+    },
+    "flagged/bilinear_dense/ideal/zenith10": {
+      "min": 0.027278222200358762,
+      "max": 0.04483751372843775,
+      "worst_channel_1based": 32
+    },
+    "flagged/bilinear_compact/bilinear/horizon": {
+      "min": 1.0928178034214695e-07,
+      "max": 4.4598414239232556e-07,
+      "worst_channel_1based": 31
+    },
+    "flagged/bilinear_compact/bilinear/zenith10": {
+      "min": 8.939676446234291e-08,
+      "max": 4.797718021299849e-07,
+      "worst_channel_1based": 30
+    },
+    "flagged/bilinear_compact/ideal/horizon": {
+      "min": 0.1942535024051214,
+      "max": 0.6362924482198878,
+      "worst_channel_1based": 22
+    },
+    "flagged/bilinear_compact/ideal/zenith10": {
+      "min": 0.027278222200358762,
+      "max": 0.04483751372843775,
+      "worst_channel_1based": 32
+    },
+    "flagged/bilinear_matched_fx/bilinear/horizon": {
+      "min": 2.5928108489431546e-08,
+      "max": 4.8513392859476e-07,
+      "worst_channel_1based": 16
+    },
+    "flagged/bilinear_matched_fx/bilinear/zenith10": {
+      "min": 2.6514646243460313e-08,
+      "max": 5.319546934962035e-07,
+      "worst_channel_1based": 30
+    },
+    "flagged/bilinear_matched_fx/ideal/horizon": {
+      "min": 0.19425349072442533,
+      "max": 0.6362924332023197,
+      "worst_channel_1based": 22
+    },
+    "flagged/bilinear_matched_fx/ideal/zenith10": {
+      "min": 0.027278210980441957,
+      "max": 0.04483728609832351,
+      "worst_channel_1based": 32
+    },
+    "flagged/epic_dense/epic/horizon": {
+      "min": 2.0286448602847526e-07,
+      "max": 4.808165328267844e-07,
+      "worst_channel_1based": 32
+    },
+    "flagged/epic_dense/epic/zenith10": {
+      "min": 8.505863795485085e-08,
+      "max": 5.499586697050505e-07,
+      "worst_channel_1based": 32
+    },
+    "flagged/epic_dense/ideal/horizon": {
+      "min": 0.26531714444396376,
+      "max": 0.9628009513698027,
+      "worst_channel_1based": 29
+    },
+    "flagged/epic_dense/ideal/zenith10": {
+      "min": 0.01472847127416856,
+      "max": 0.20792628776929833,
+      "worst_channel_1based": 17
+    },
+    "flagged/epic_compact/epic/horizon": {
+      "min": 2.0286448602847526e-07,
+      "max": 4.808165328267844e-07,
+      "worst_channel_1based": 32
+    },
+    "flagged/epic_compact/epic/zenith10": {
+      "min": 8.505863795485085e-08,
+      "max": 5.499586697050505e-07,
+      "worst_channel_1based": 32
+    },
+    "flagged/epic_compact/ideal/horizon": {
+      "min": 0.26531714444396376,
+      "max": 0.9628009513698027,
+      "worst_channel_1based": 29
+    },
+    "flagged/epic_compact/ideal/zenith10": {
+      "min": 0.01472847127416856,
+      "max": 0.20792628776929833,
+      "worst_channel_1based": 17
+    },
+    "flagged/epic_matched_fx/epic/horizon": {
+      "min": 6.362613330072386e-08,
+      "max": 4.7680852383974786e-07,
+      "worst_channel_1based": 32
+    },
+    "flagged/epic_matched_fx/epic/zenith10": {
+      "min": 3.302224474354963e-08,
+      "max": 5.27818659032776e-07,
+      "worst_channel_1based": 30
+    },
+    "flagged/epic_matched_fx/ideal/horizon": {
+      "min": 0.2653171445097959,
+      "max": 0.9628009545197064,
+      "worst_channel_1based": 29
+    },
+    "flagged/epic_matched_fx/ideal/zenith10": {
+      "min": 0.014728445584742,
+      "max": 0.2079263159873992,
+      "worst_channel_1based": 17
+    },
+    "solar/fx/ideal/horizon": {
+      "min": 4.72230676814531e-08,
+      "max": 4.880701018256388e-07,
+      "worst_channel_1based": 32
+    },
+    "solar/fx/ideal/zenith10": {
+      "min": 3.655793862353024e-08,
+      "max": 4.735942540777274e-07,
+      "worst_channel_1based": 32
+    },
+    "solar/bilinear_dense/bilinear/horizon": {
+      "min": 1.0600085220897682e-07,
+      "max": 5.048847024722407e-07,
+      "worst_channel_1based": 32
+    },
+    "solar/bilinear_dense/bilinear/zenith10": {
+      "min": 9.987123602306872e-08,
+      "max": 6.204415578968513e-07,
+      "worst_channel_1based": 30
+    },
+    "solar/bilinear_dense/ideal/horizon": {
+      "min": 0.1628361046412475,
+      "max": 0.6497106785875418,
+      "worst_channel_1based": 12
+    },
+    "solar/bilinear_dense/ideal/zenith10": {
+      "min": 0.025153341387005933,
+      "max": 0.044186518822931065,
+      "worst_channel_1based": 24
+    },
+    "solar/bilinear_compact/bilinear/horizon": {
+      "min": 1.0600085220897682e-07,
+      "max": 5.048847024722407e-07,
+      "worst_channel_1based": 32
+    },
+    "solar/bilinear_compact/bilinear/zenith10": {
+      "min": 9.987123602306872e-08,
+      "max": 6.204415578968513e-07,
+      "worst_channel_1based": 30
+    },
+    "solar/bilinear_compact/ideal/horizon": {
+      "min": 0.1628361046412475,
+      "max": 0.6497106785875418,
+      "worst_channel_1based": 12
+    },
+    "solar/bilinear_compact/ideal/zenith10": {
+      "min": 0.025153341387005933,
+      "max": 0.044186518822931065,
+      "worst_channel_1based": 24
+    },
+    "solar/bilinear_matched_fx/bilinear/horizon": {
+      "min": 3.1099886069485055e-08,
+      "max": 4.929007908382678e-07,
+      "worst_channel_1based": 32
+    },
+    "solar/bilinear_matched_fx/bilinear/zenith10": {
+      "min": 3.330195021081866e-08,
+      "max": 5.029512644149019e-07,
+      "worst_channel_1based": 32
+    },
+    "solar/bilinear_matched_fx/ideal/horizon": {
+      "min": 0.16283613025983165,
+      "max": 0.6497106666783237,
+      "worst_channel_1based": 12
+    },
+    "solar/bilinear_matched_fx/ideal/zenith10": {
+      "min": 0.02515336358497358,
+      "max": 0.04418665308810853,
+      "worst_channel_1based": 24
+    },
+    "solar/epic_dense/epic/horizon": {
+      "min": 1.6252982606921664e-07,
+      "max": 5.529992298727907e-07,
+      "worst_channel_1based": 32
+    },
+    "solar/epic_dense/epic/zenith10": {
+      "min": 1.012246617527962e-07,
+      "max": 4.830246080170631e-07,
+      "worst_channel_1based": 15
+    },
+    "solar/epic_dense/ideal/horizon": {
+      "min": 0.20044738845344784,
+      "max": 0.975221106812996,
+      "worst_channel_1based": 16
+    },
+    "solar/epic_dense/ideal/zenith10": {
+      "min": 0.0128674856542407,
+      "max": 0.17192362427425675,
+      "worst_channel_1based": 19
+    },
+    "solar/epic_compact/epic/horizon": {
+      "min": 1.6252982606921664e-07,
+      "max": 5.529992298727907e-07,
+      "worst_channel_1based": 32
+    },
+    "solar/epic_compact/epic/zenith10": {
+      "min": 1.012246617527962e-07,
+      "max": 4.830246080170631e-07,
+      "worst_channel_1based": 15
+    },
+    "solar/epic_compact/ideal/horizon": {
+      "min": 0.20044738845344784,
+      "max": 0.975221106812996,
+      "worst_channel_1based": 16
+    },
+    "solar/epic_compact/ideal/zenith10": {
+      "min": 0.0128674856542407,
+      "max": 0.17192362427425675,
+      "worst_channel_1based": 19
+    },
+    "solar/epic_matched_fx/epic/horizon": {
+      "min": 6.223479533097765e-08,
+      "max": 5.032950076807558e-07,
+      "worst_channel_1based": 32
+    },
+    "solar/epic_matched_fx/epic/zenith10": {
+      "min": 4.6921592745973086e-08,
+      "max": 5.271166099643643e-07,
+      "worst_channel_1based": 30
+    },
+    "solar/epic_matched_fx/ideal/horizon": {
+      "min": 0.20044739906535178,
+      "max": 0.9752211942159107,
+      "worst_channel_1based": 16
+    },
+    "solar/epic_matched_fx/ideal/zenith10": {
+      "min": 0.012867499736345602,
+      "max": 0.17192363637227545,
+      "worst_channel_1based": 19
+    }
+  },
+  "solar_device_peak_at_public_gain_channel": [
+    {
+      "ch": "31",
+      "hand": "XX",
+      "input": "device",
+      "pixel_error_deg": "0.8077030737251314",
+      "l": "-0.18462078762933837",
+      "m": "0.08001260099086992",
+      "az_deg": "293.4313734089819",
+      "el_deg": "78.39207287971799",
+      "sun_offset_deg": "0.0028554585992019766"
+    },
+    {
+      "ch": "31",
+      "hand": "YY",
+      "input": "device",
+      "pixel_error_deg": "0.8077030737251314",
+      "l": "-0.18463376696862766",
+      "m": "0.08000852196784958",
+      "az_deg": "293.4288381438081",
+      "el_deg": "78.39147115941765",
+      "sun_offset_deg": "0.003074224995240391"
+    }
+  ],
+  "device_public_continuous_solar_peak_max_arcsec": 0.0011825029683121626,
+  "visibility_weight_counts_by_hand": {
+    "positive": [
+      956480,
+      857472,
+      908896,
+      894752
+    ],
+    "negative": [
+      96192,
+      195200,
+      143776,
+      149728
+    ],
+    "zero": [
+      0,
+      0,
+      0,
+      8192
+    ]
+  },
+  "finite_positive_phase_count": 3617600,
+  "device_covariance_full_matrix_worst_channel_l2": {
+    "raw": 2.0924253280137005e-07,
+    "flagged": 3.9638861784347083e-07,
+    "solar": 4.3622975561212265e-07
+  },
+  "fullgrid_dense_compact_max_absolute": {
+    "flagged_bilinear": 0.0,
+    "flagged_epic": 0.0,
+    "solar_bilinear": 0.0,
+    "solar_epic": 0.0
+  },
+  "hdf5_dataset_count": 94,
+  "horizon_pixels": 3207,
+  "zenith10_pixels": 97,
+  "physical_hz_min_max": [
+    158912037.03703704,
+    159809027.7777778
+  ],
+  "uvfits_hz_min_max": [
+    158984375.04,
+    159741210.9
+  ]
+}

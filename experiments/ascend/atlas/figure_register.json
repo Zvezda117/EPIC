@@ -1,0 +1,37 @@
+{
+  "output": "全部实验图册.pdf",
+  "pages": 1253,
+  "books": 45,
+  "sha256": "9ecef7bf9b113e262c91304b51225e3a3b037f24d01cf7d9934eff8048171058",
+  "sections": {
+    "overview": [
+      1,
+      9
+    ],
+    "aavs2": [
+      10,
+      201
+    ],
+    "tart": [
+      202,
+      496
+    ],
+    "rf": [
+      497,
+      640
+    ],
+    "rdv_archive": [
+      641,
+      720
+    ],
+    "validation": [
+      721,
+      1159
+    ],
+    "performance": [
+      1160,
+      1253
+    ]
+  },
+  "verification": "Every source page and merged page has identical media box, content stream SHA-256 and 100-pixel long-edge PDFium rendering."
+}

@@ -1,0 +1,666 @@
+{
+  "device": {
+    "device": "npu:1",
+    "device_index": 1,
+    "device_name": "Ascend910_9362",
+    "torch_version": "2.10.0+cpu",
+    "torch_npu_version": "2.10.0.post4",
+    "machine": "aarch64",
+    "python_version": "3.12.9",
+    "hf32": false,
+    "block": 5000,
+    "member_sha256": {
+      "KK": "2698272cd9fe9ad27e1a5005f7d6100f5d33a7d4222b92ab58266592178f3c54",
+      "KP": "9f9a8c47e00fa278e7f00a871eacb70a44e84f48cea47c132075ce18ccb6c179",
+      "LA": "dafbd40b0b698c64d2a7cc1299bb40e50ff493f8bcbab4f7b8f478e575570bda",
+      "NL": "4f10ddce14c597879995cd73b75ec22179d2e97828ebf767484cebb92bf8cb89",
+      "NY": "f23d97eb43e805ee82c96c3a7e255aa85f4b477ec2f2bdc92f3a915cda5c62f2",
+      "ON": "b80ce8006a40b7b6246ca9b273471f47b92722ae624791a0df3ebf5098daa2f7"
+    },
+    "frames_per_window": 500000,
+    "device_operations": "four FP32 batched Gram matrix multiplications plus FP32 mask Gram, addition and subtraction",
+    "host_operations": "source-verified CPU unpack, delay, FFT, float32 cast, FP64 sum of device blocks, normalization",
+    "centers_sod": [
+      75015,
+      75017,
+      75019,
+      75021,
+      75023,
+      75025,
+      75027,
+      75029,
+      75031,
+      75033,
+      75035
+    ],
+    "outputs": [
+      "npu_75015.npz",
+      "npu_75017.npz",
+      "npu_75019.npz",
+      "npu_75021.npz",
+      "npu_75023.npz",
+      "npu_75025.npz",
+      "npu_75027.npz",
+      "npu_75029.npz",
+      "npu_75031.npz",
+      "npu_75033.npz",
+      "npu_75035.npz"
+    ]
+  },
+  "computed_full_matrix_complex_cells": 101376,
+  "upper_triangle_cells": 59136,
+  "unique_cross_cells": 42240,
+  "auto_cells": 16896,
+  "derived_closure_cells": 56320,
+  "per_frame_station_validity_bits": 33000000,
+  "retained_mask_bytes_before_compression": 5500000,
+  "maximum_raw_sum_hermitian_difference": 0.0,
+  "first_center_station_frames": {
+    "KK": 246879,
+    "KP": 244813,
+    "LA": 244723,
+    "NL": 244718,
+    "NY": 247000,
+    "ON": 247976
+  },
+  "all": {
+    "X": {
+      "npu_cpu_raw_cross": {
+        "relative_l2": 1.328652516502299e-07,
+        "absolute_max": 2.8054476621242837e-07,
+        "absolute_rms": 6.336132177393253e-08
+      },
+      "npu_cpu_raw_auto": {
+        "relative_l2": 4.030884933023361e-08,
+        "absolute_max": 1.095979042986528e-05,
+        "absolute_rms": 2.5901991659531455e-06
+      },
+      "npu_cpu_rho_cross": {
+        "relative_l2": 1.3717712828507026e-07,
+        "absolute_max": 4.419137943733605e-09,
+        "absolute_rms": 1.0091622954943319e-09
+      },
+      "npu_difx_rho_cross": {
+        "relative_l2": 0.191509051386645,
+        "absolute_max": 0.0051356606403797625,
+        "absolute_rms": 0.0013943504309054193
+      },
+      "cpu_difx_rho_cross": {
+        "relative_l2": 0.1915090502696633,
+        "absolute_max": 0.005135660204302529,
+        "absolute_rms": 0.001394350422772833
+      },
+      "npu_difx_rho_amplitude": {
+        "relative_l2": 0.052134786894748306,
+        "absolute_max": 0.001964182896204274,
+        "absolute_rms": 0.00037958604068843445
+      },
+      "npu_cpu_auto_shape": {
+        "relative_l2": 3.973300798984659e-08,
+        "absolute_max": 1.7807001118086419e-07,
+        "absolute_rms": 3.988590381252228e-08
+      },
+      "npu_difx_auto_shape": {
+        "relative_l2": 0.00017385668673989695,
+        "absolute_max": 0.0006071886045817543,
+        "absolute_rms": 0.00017452606279601488
+      },
+      "npu_cpu_baseline_phase": {
+        "median_deg": 5.492214700029488e-06,
+        "p90_deg": 2.418270381566793e-05,
+        "p99_deg": 8.90002137574227e-05,
+        "max_deg": 0.0010016941886301528
+      },
+      "npu_difx_baseline_phase": {
+        "median_deg": 13.273214867087805,
+        "p90_deg": 35.95720115841082,
+        "p99_deg": 69.49724632264304,
+        "max_deg": 179.88167594181817
+      },
+      "npu_cpu_closure": {
+        "median_deg": 1.2752125208021496e-05,
+        "p90_deg": 5.085975073574939e-05,
+        "p99_deg": 0.00015029336552009338,
+        "max_deg": 0.0010441994824752568
+      },
+      "npu_difx_closure": {
+        "median_deg": 6.792254853875896,
+        "p90_deg": 29.92901601312446,
+        "p99_deg": 102.63077363717429,
+        "max_deg": 179.02153405633013
+      }
+    },
+    "S": {
+      "npu_cpu_raw_cross": {
+        "relative_l2": 2.1378688810946238e-07,
+        "absolute_max": 2.5521293909467265e-07,
+        "absolute_rms": 6.13013397585549e-08
+      },
+      "npu_cpu_raw_auto": {
+        "relative_l2": 4.05172151421452e-08,
+        "absolute_max": 1.2483755810421826e-05,
+        "absolute_rms": 2.608920032408567e-06
+      },
+      "npu_cpu_rho_cross": {
+        "relative_l2": 2.182072963125641e-07,
+        "absolute_max": 3.6201742569433557e-09,
+        "absolute_rms": 9.602318205046417e-10
+      },
+      "npu_difx_rho_cross": {
+        "relative_l2": 0.06932208543895406,
+        "absolute_max": 0.001161379477379077,
+        "absolute_rms": 0.0003052621181308428
+      },
+      "cpu_difx_rho_cross": {
+        "relative_l2": 0.06932208608847992,
+        "absolute_max": 0.0011613795693449448,
+        "absolute_rms": 0.0003052621209910516
+      },
+      "npu_difx_rho_amplitude": {
+        "relative_l2": 0.020112513850484875,
+        "absolute_max": 0.0005545324106335763,
+        "absolute_rms": 8.85661263659116e-05
+      },
+      "npu_cpu_auto_shape": {
+        "relative_l2": 3.982733464371893e-08,
+        "absolute_max": 1.988718927314892e-07,
+        "absolute_rms": 4.002382256150333e-08
+      },
+      "npu_difx_auto_shape": {
+        "relative_l2": 0.00017566387931953312,
+        "absolute_max": 0.0006470747729356852,
+        "absolute_rms": 0.00017653090948908085
+      },
+      "npu_cpu_baseline_phase": {
+        "median_deg": 7.610905742720005e-06,
+        "p90_deg": 3.1530305718556724e-05,
+        "p99_deg": 0.00010934573332536242,
+        "max_deg": 0.0023741343329012725
+      },
+      "npu_difx_baseline_phase": {
+        "median_deg": 3.539307892735844,
+        "p90_deg": 10.191847923719635,
+        "p99_deg": 20.268304264333313,
+        "max_deg": 168.7888033013061
+      },
+      "npu_cpu_closure": {
+        "median_deg": 1.7071094552769117e-05,
+        "p90_deg": 6.432677630589367e-05,
+        "p99_deg": 0.00021006206029355727,
+        "max_deg": 0.0023807120254658886
+      },
+      "npu_difx_closure": {
+        "median_deg": 2.165122339253322,
+        "p90_deg": 9.54039977708001,
+        "p99_deg": 29.155023545693215,
+        "max_deg": 179.03616144372765
+      }
+    },
+    "all": {
+      "npu_cpu_raw_cross": {
+        "relative_l2": 1.5843576354948554e-07,
+        "absolute_max": 2.8054476621242837e-07,
+        "absolute_rms": 6.233984020325044e-08
+      },
+      "npu_cpu_raw_auto": {
+        "relative_l2": 4.041337964719515e-08,
+        "absolute_max": 1.2483755810421826e-05,
+        "absolute_rms": 2.599576451540432e-06
+      },
+      "npu_cpu_rho_cross": {
+        "relative_l2": 1.624996737603053e-07,
+        "absolute_max": 4.419137943733605e-09,
+        "absolute_rms": 9.850009359785015e-10
+      },
+      "npu_difx_rho_cross": {
+        "relative_l2": 0.16775003363404944,
+        "absolute_max": 0.0051356606403797625,
+        "absolute_rms": 0.0010093062183826713
+      },
+      "cpu_difx_rho_cross": {
+        "relative_l2": 0.16775003277228062,
+        "absolute_max": 0.005135660204302529,
+        "absolute_rms": 0.001009306213197643
+      },
+      "npu_difx_rho_amplitude": {
+        "relative_l2": 0.045808466502868087,
+        "absolute_max": 0.001964182896204274,
+        "absolute_rms": 0.00027561705410313823
+      },
+      "npu_cpu_auto_shape": {
+        "relative_l2": 3.978025024299643e-08,
+        "absolute_max": 1.988718927314892e-07,
+        "absolute_rms": 3.995492269656195e-08
+      },
+      "npu_difx_auto_shape": {
+        "relative_l2": 0.00017476359564612529,
+        "absolute_max": 0.0006470747729356852,
+        "absolute_rms": 0.00017553134848243004
+      },
+      "npu_cpu_baseline_phase": {
+        "median_deg": 6.515120831422306e-06,
+        "p90_deg": 2.8178364102616367e-05,
+        "p99_deg": 0.00010146060139069025,
+        "max_deg": 0.0023741343329012725
+      },
+      "npu_difx_baseline_phase": {
+        "median_deg": 6.604587978634171,
+        "p90_deg": 29.644748905091717,
+        "p99_deg": 55.346874590615265,
+        "max_deg": 179.88167594181817
+      },
+      "npu_cpu_closure": {
+        "median_deg": 1.4732980652542393e-05,
+        "p90_deg": 5.764266896847468e-05,
+        "p99_deg": 0.00018018454071589302,
+        "max_deg": 0.0023807120254658886
+      },
+      "npu_difx_closure": {
+        "median_deg": 3.6874772898744888,
+        "p90_deg": 20.602587069795984,
+        "p99_deg": 78.5600531079594,
+        "max_deg": 179.03616144372765
+      }
+    }
+  },
+  "partial": {
+    "X": {
+      "npu_cpu_raw_cross": {
+        "relative_l2": 1.7710332029900739e-07,
+        "absolute_max": 2.8054476621242837e-07,
+        "absolute_rms": 8.716643784839921e-08
+      },
+      "npu_cpu_raw_auto": {
+        "relative_l2": 5.399759554585793e-08,
+        "absolute_max": 1.095979042986528e-05,
+        "absolute_rms": 3.4696412682273805e-06
+      },
+      "npu_cpu_rho_cross": {
+        "relative_l2": 1.8360649995095097e-07,
+        "absolute_max": 4.419137943733605e-09,
+        "absolute_rms": 1.393621835946905e-09
+      },
+      "npu_difx_rho_cross": {
+        "relative_l2": 0.2170423609705596,
+        "absolute_max": 0.0051356606403797625,
+        "absolute_rms": 0.001628841016307307
+      },
+      "cpu_difx_rho_cross": {
+        "relative_l2": 0.21704235722543333,
+        "absolute_max": 0.005135660204302529,
+        "absolute_rms": 0.001628840988201201
+      },
+      "npu_difx_rho_amplitude": {
+        "relative_l2": 0.06319567899859375,
+        "absolute_max": 0.001964182896204274,
+        "absolute_rms": 0.00047426554680845146
+      },
+      "npu_cpu_auto_shape": {
+        "relative_l2": 5.304616170235868e-08,
+        "absolute_max": 1.7807001118086419e-07,
+        "absolute_rms": 5.324940803528559e-08
+      },
+      "npu_difx_auto_shape": {
+        "relative_l2": 0.000173285793858562,
+        "absolute_max": 0.0005019898329234884,
+        "absolute_rms": 0.00017395009614373203
+      },
+      "npu_cpu_baseline_phase": {
+        "median_deg": 6.717800704788342e-06,
+        "p90_deg": 2.7988820626960774e-05,
+        "p99_deg": 9.260026140978881e-05,
+        "max_deg": 0.0004680233786876299
+      },
+      "npu_difx_baseline_phase": {
+        "median_deg": 13.36321785223612,
+        "p90_deg": 38.1913001227496,
+        "p99_deg": 75.27313765178933,
+        "max_deg": 175.49250720497676
+      },
+      "npu_cpu_closure": {
+        "median_deg": 1.5266406530262296e-05,
+        "p90_deg": 5.634453902285396e-05,
+        "p99_deg": 0.00014655144605831848,
+        "max_deg": 0.0004947217883412648
+      },
+      "npu_difx_closure": {
+        "median_deg": 8.41482134980587,
+        "p90_deg": 33.15563518113045,
+        "p99_deg": 141.17487749557188,
+        "max_deg": 170.70297294548726
+      }
+    },
+    "S": {
+      "npu_cpu_raw_cross": {
+        "relative_l2": 2.680329756579434e-07,
+        "absolute_max": 2.5521293909467265e-07,
+        "absolute_rms": 8.218492699948722e-08
+      },
+      "npu_cpu_raw_auto": {
+        "relative_l2": 5.579444080320458e-08,
+        "absolute_max": 1.2483755810421826e-05,
+        "absolute_rms": 3.59197711196405e-06
+      },
+      "npu_cpu_rho_cross": {
+        "relative_l2": 2.739418627135077e-07,
+        "absolute_max": 3.6201742569433557e-09,
+        "absolute_rms": 1.2887123101546471e-09
+      },
+      "npu_difx_rho_cross": {
+        "relative_l2": 0.07811813939044754,
+        "absolute_max": 0.001161379477379077,
+        "absolute_rms": 0.0003677587532712108
+      },
+      "cpu_difx_rho_cross": {
+        "relative_l2": 0.07811813867480366,
+        "absolute_max": 0.0011613795693449448,
+        "absolute_rms": 0.00036775874990215604
+      },
+      "npu_difx_rho_amplitude": {
+        "relative_l2": 0.02611299077225758,
+        "absolute_max": 0.0005545324106335763,
+        "absolute_rms": 0.00012293279135322562
+      },
+      "npu_cpu_auto_shape": {
+        "relative_l2": 5.50914674991009e-08,
+        "absolute_max": 1.988718927314892e-07,
+        "absolute_rms": 5.536288723067341e-08
+      },
+      "npu_difx_auto_shape": {
+        "relative_l2": 0.00017552590563242192,
+        "absolute_max": 0.0005495810551594538,
+        "absolute_rms": 0.00017639103868922153
+      },
+      "npu_cpu_baseline_phase": {
+        "median_deg": 9.186381196499427e-06,
+        "p90_deg": 3.5287878133680676e-05,
+        "p99_deg": 0.00015554414699022587,
+        "max_deg": 0.002374134332901304
+      },
+      "npu_difx_baseline_phase": {
+        "median_deg": 3.6096338160422112,
+        "p90_deg": 10.796277186962472,
+        "p99_deg": 20.41544950971386,
+        "max_deg": 163.02169809406004
+      },
+      "npu_cpu_closure": {
+        "median_deg": 1.9667518436931968e-05,
+        "p90_deg": 6.966971414292951e-05,
+        "p99_deg": 0.0003170908740830542,
+        "max_deg": 0.0023807120254659524
+      },
+      "npu_difx_closure": {
+        "median_deg": 2.5594082760808066,
+        "p90_deg": 10.646328425277597,
+        "p99_deg": 29.384117611193318,
+        "max_deg": 179.03616144372765
+      }
+    },
+    "all": {
+      "npu_cpu_raw_cross": {
+        "relative_l2": 2.0659788606441367e-07,
+        "absolute_max": 2.8054476621242837e-07,
+        "absolute_rms": 8.471230758599923e-08
+      },
+      "npu_cpu_raw_auto": {
+        "relative_l2": 5.4905091312500524e-08,
+        "absolute_max": 1.2483755810421826e-05,
+        "absolute_rms": 3.5313389884759084e-06
+      },
+      "npu_cpu_rho_cross": {
+        "relative_l2": 2.125612171125578e-07,
+        "absolute_max": 4.419137943733605e-09,
+        "absolute_rms": 1.3421924675641995e-09
+      },
+      "npu_difx_rho_cross": {
+        "relative_l2": 0.1884890814712642,
+        "absolute_max": 0.0051356606403797625,
+        "absolute_rms": 0.0011807560198899298
+      },
+      "cpu_difx_rho_cross": {
+        "relative_l2": 0.1884890782928338,
+        "absolute_max": 0.005135660204302529,
+        "absolute_rms": 0.0011807559999792213
+      },
+      "npu_difx_rho_amplitude": {
+        "relative_l2": 0.05530356071580663,
+        "absolute_max": 0.001964182896204274,
+        "absolute_rms": 0.0003464392299375283
+      },
+      "npu_cpu_auto_shape": {
+        "relative_l2": 5.407959984704651e-08,
+        "absolute_max": 1.988718927314892e-07,
+        "absolute_rms": 5.4316428171523754e-08
+      },
+      "npu_difx_auto_shape": {
+        "relative_l2": 0.00017441066762711175,
+        "absolute_max": 0.0005495810551594538,
+        "absolute_rms": 0.00017517481907836535
+      },
+      "npu_cpu_baseline_phase": {
+        "median_deg": 7.855260087704654e-06,
+        "p90_deg": 3.179038753234256e-05,
+        "p99_deg": 0.0001094518587099374,
+        "max_deg": 0.002374134332901304
+      },
+      "npu_difx_baseline_phase": {
+        "median_deg": 6.488804962819447,
+        "p90_deg": 31.13529305479053,
+        "p99_deg": 60.55386734799501,
+        "max_deg": 175.49250720497676
+      },
+      "npu_cpu_closure": {
+        "median_deg": 1.754460846093043e-05,
+        "p90_deg": 6.14097907213197e-05,
+        "p99_deg": 0.0002337069363415911,
+        "max_deg": 0.0023807120254659524
+      },
+      "npu_difx_closure": {
+        "median_deg": 4.372093078473304,
+        "p90_deg": 22.505182887277073,
+        "p99_deg": 103.88463127187364,
+        "max_deg": 179.03616144372765
+      }
+    }
+  },
+  "full": {
+    "X": {
+      "npu_cpu_raw_cross": {
+        "relative_l2": 1.2721236823183998e-07,
+        "absolute_max": 2.0329036373347146e-07,
+        "absolute_rms": 6.046754516197853e-08
+      },
+      "npu_cpu_raw_auto": {
+        "relative_l2": 3.867459653361419e-08,
+        "absolute_max": 1.0326455225140307e-05,
+        "absolute_rms": 2.485196941535249e-06
+      },
+      "npu_cpu_rho_cross": {
+        "relative_l2": 1.312318188091993e-07,
+        "absolute_max": 3.6219954241390083e-09,
+        "absolute_rms": 9.623051544854812e-10
+      },
+      "npu_difx_rho_cross": {
+        "relative_l2": 0.18857479787379414,
+        "absolute_max": 0.004884762430043046,
+        "absolute_rms": 0.001368693585482974
+      },
+      "cpu_difx_rho_cross": {
+        "relative_l2": 0.18857479707899638,
+        "absolute_max": 0.00488476275384691,
+        "absolute_rms": 0.0013686935797142575
+      },
+      "npu_difx_rho_amplitude": {
+        "relative_l2": 0.05080997823893571,
+        "absolute_max": 0.0018981916445977803,
+        "absolute_rms": 0.0003687835918599444
+      },
+      "npu_cpu_auto_shape": {
+        "relative_l2": 3.814705857194556e-08,
+        "absolute_max": 1.6446402639758162e-07,
+        "absolute_rms": 3.829391478583932e-08
+      },
+      "npu_difx_auto_shape": {
+        "relative_l2": 0.00017391367088443791,
+        "absolute_max": 0.0006071886045817543,
+        "absolute_rms": 0.00017458355495219197
+      },
+      "npu_cpu_baseline_phase": {
+        "median_deg": 5.376575047444363e-06,
+        "p90_deg": 2.3602700878895444e-05,
+        "p99_deg": 8.741296482330793e-05,
+        "max_deg": 0.0010016941886301528
+      },
+      "npu_difx_baseline_phase": {
+        "median_deg": 13.26635486772507,
+        "p90_deg": 35.69976351217196,
+        "p99_deg": 68.73912582149244,
+        "max_deg": 179.88167594181817
+      },
+      "npu_cpu_closure": {
+        "median_deg": 1.2530510831590595e-05,
+        "p90_deg": 5.033338868162671e-05,
+        "p99_deg": 0.00015072352537874673,
+        "max_deg": 0.0010441994824752568
+      },
+      "npu_difx_closure": {
+        "median_deg": 6.654306978303389,
+        "p90_deg": 29.659170245366145,
+        "p99_deg": 97.49752126881972,
+        "max_deg": 179.02153405633013
+      }
+    },
+    "S": {
+      "npu_cpu_raw_cross": {
+        "relative_l2": 2.0657352203106832e-07,
+        "absolute_max": 2.420185165768383e-07,
+        "absolute_rms": 5.880649164184221e-08
+      },
+      "npu_cpu_raw_auto": {
+        "relative_l2": 3.865961415187137e-08,
+        "absolute_max": 9.795116127975234e-06,
+        "absolute_rms": 2.4893533601651715e-06
+      },
+      "npu_cpu_rho_cross": {
+        "relative_l2": 2.1079433624212217e-07,
+        "absolute_max": 3.5308676512507983e-09,
+        "absolute_rms": 9.209623891268372e-10
+      },
+      "npu_difx_rho_cross": {
+        "relative_l2": 0.06822885393383243,
+        "absolute_max": 0.0011241317220935798,
+        "absolute_rms": 0.00029829315577388287
+      },
+      "cpu_difx_rho_cross": {
+        "relative_l2": 0.06822885476529145,
+        "absolute_max": 0.00112413211475121,
+        "absolute_rms": 0.00029829315940898025
+      },
+      "npu_difx_rho_amplitude": {
+        "relative_l2": 0.01929641142264424,
+        "absolute_max": 0.00046086054206902595,
+        "absolute_rms": 8.436295095845874e-05
+      },
+      "npu_cpu_auto_shape": {
+        "relative_l2": 3.796489715090184e-08,
+        "absolute_max": 1.4941948411895112e-07,
+        "absolute_rms": 3.8152222496553816e-08
+      },
+      "npu_difx_auto_shape": {
+        "relative_l2": 0.00017567767051917532,
+        "absolute_max": 0.0006470747729356852,
+        "absolute_rms": 0.00017654489047423606
+      },
+      "npu_cpu_baseline_phase": {
+        "median_deg": 7.489824337766633e-06,
+        "p90_deg": 3.1175684434060546e-05,
+        "p99_deg": 0.00010792622394685455,
+        "max_deg": 0.0016523819472431334
+      },
+      "npu_difx_baseline_phase": {
+        "median_deg": 3.529606046196843,
+        "p90_deg": 10.148068761553857,
+        "p99_deg": 20.194141412821498,
+        "max_deg": 168.7888033013061
+      },
+      "npu_cpu_closure": {
+        "median_deg": 1.6799576929751077e-05,
+        "p90_deg": 6.382894157881999e-05,
+        "p99_deg": 0.00020314109083366806,
+        "max_deg": 0.0018352328535424982
+      },
+      "npu_difx_closure": {
+        "median_deg": 2.1306686873540155,
+        "p90_deg": 9.440544286160087,
+        "p99_deg": 29.009807110826358,
+        "max_deg": 172.2943153340251
+      }
+    },
+    "all": {
+      "npu_cpu_raw_cross": {
+        "relative_l2": 1.5223705494497182e-07,
+        "absolute_max": 2.420185165768383e-07,
+        "absolute_rms": 5.964280123006452e-08
+      },
+      "npu_cpu_raw_auto": {
+        "relative_l2": 3.866709064746679e-08,
+        "absolute_max": 1.0326455225140307e-05,
+        "absolute_rms": 2.4872760190599863e-06
+      },
+      "npu_cpu_rho_cross": {
+        "relative_l2": 1.5604850567857218e-07,
+        "absolute_max": 3.6219954241390083e-09,
+        "absolute_rms": 9.418606405768152e-10
+      },
+      "npu_difx_rho_cross": {
+        "relative_l2": 0.16532521875596362,
+        "absolute_max": 0.004884762430043046,
+        "absolute_rms": 0.0009905303977475353
+      },
+      "cpu_difx_rho_cross": {
+        "relative_l2": 0.1653252181821085,
+        "absolute_max": 0.00488476275384691,
+        "absolute_rms": 0.0009905303943093366
+      },
+      "npu_difx_rho_amplitude": {
+        "relative_l2": 0.04464821542680129,
+        "absolute_max": 0.0018981916445977803,
+        "absolute_rms": 0.00026750555612878524
+      },
+      "npu_cpu_auto_shape": {
+        "relative_l2": 3.8055988515713756e-08,
+        "absolute_max": 1.6446402639758162e-07,
+        "absolute_rms": 3.822313429751458e-08
+      },
+      "npu_difx_auto_shape": {
+        "relative_l2": 0.00017479884834818853,
+        "absolute_max": 0.0006470747729356852,
+        "absolute_rms": 0.00017556696160198399
+      },
+      "npu_cpu_baseline_phase": {
+        "median_deg": 6.390946546452079e-06,
+        "p90_deg": 2.769474290277591e-05,
+        "p99_deg": 0.00010079209147926425,
+        "max_deg": 0.0016523819472431334
+      },
+      "npu_difx_baseline_phase": {
+        "median_deg": 6.619372813668463,
+        "p90_deg": 29.537143967379258,
+        "p99_deg": 54.54718365054165,
+        "max_deg": 179.88167594181817
+      },
+      "npu_cpu_closure": {
+        "median_deg": 1.4483003838925387e-05,
+        "p90_deg": 5.710127583470454e-05,
+        "p99_deg": 0.00017528191773464233,
+        "max_deg": 0.0018352328535424982
+      },
+      "npu_difx_closure": {
+        "median_deg": 3.624174428976576,
+        "p90_deg": 20.344873201415037,
+        "p99_deg": 75.83437479326062,
+        "max_deg": 179.02153405633013
+      }
+    }
+  }
+}

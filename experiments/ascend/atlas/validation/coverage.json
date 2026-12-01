@@ -1,0 +1,75 @@
+{
+  "cuda-fixed": {
+    "files": 128,
+    "sheets": 256,
+    "pdfs": [
+      "atlas-01.pdf",
+      "atlas-02.pdf",
+      "atlas-03.pdf",
+      "atlas-04.pdf",
+      "atlas-05.pdf",
+      "atlas-06.pdf",
+      "atlas-07.pdf",
+      "atlas-08.pdf",
+      "atlas-09.pdf",
+      "atlas-10.pdf",
+      "atlas-11.pdf",
+      "atlas-12.pdf",
+      "atlas-13.pdf",
+      "atlas-14.pdf",
+      "atlas-15.pdf",
+      "atlas-16.pdf"
+    ]
+  },
+  "weak-9178": {
+    "files": 14,
+    "sheets": 38,
+    "pdfs": [
+      "atlas-01.pdf",
+      "atlas-02.pdf",
+      "atlas-03.pdf"
+    ]
+  },
+  "layout": {
+    "files": 23,
+    "sheets": 69,
+    "pdfs": [
+      "atlas-01.pdf",
+      "atlas-02.pdf",
+      "atlas-03.pdf",
+      "atlas-04.pdf",
+      "atlas-05.pdf"
+    ]
+  },
+  "rf-axis": {
+    "files": 36,
+    "sheets": 60,
+    "pdfs": [
+      "atlas-01.pdf",
+      "atlas-02.pdf",
+      "atlas-03.pdf",
+      "atlas-04.pdf"
+    ]
+  },
+  "point": {
+    "files": 3,
+    "sheets": 4,
+    "pdfs": [
+      "atlas-01.pdf"
+    ]
+  },
+  "self": {
+    "files": 6,
+    "sheets": 8,
+    "pdfs": [
+      "atlas-01.pdf"
+    ]
+  },
+  "gcf-cuda": {
+    "files": 2,
+    "sheets": 4,
+    "pdfs": [
+      "atlas-01.pdf"
+    ]
+  }
+}

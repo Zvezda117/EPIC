@@ -37,7 +37,9 @@ def prepare(path):
         )
 
 
-def run(path, device):
+def run(path, device, atlas_dir=None):
+    if atlas_dir is not None:
+        from atlas.validation_cases import save_case
     import torch
 
     if device.startswith("npu"):
@@ -137,13 +139,39 @@ def run(path, device):
             # complex cross power is evaluated in absolute units for both integrations.
             sky = np.hypot(l, m) <= np.sin(np.deg2rad(radius))
             gold = np.zeros((SIZE, SIZE, 4))
-            gold[sky] = oracle(weak[:length], exact[sky.ravel()], True)
+            if atlas_dir is None:
+                gold[sky] = oracle(weak[:length], exact[sky.ravel()], True)
+            else:
+                gold[:] = oracle(weak[:length], exact, True).reshape(SIZE, SIZE, 4)
             peak = float(gold[target][:2].sum())
             if not np.allclose(gold[target], analytic, rtol=1e-5, atol=1e-7):
                 raise RuntimeError(f"wrong physical sky or H/V auto convention, {peak}")
             for name, off in base_images.items():
                 sym = 0.5 * (plus[name] + minus[name]) - off
                 one_sided = plus[name] - off
+                if atlas_dir is not None:
+                    key = f"{name}-T{length}-r{radius:.2f}-x{kx}-y{ky}"
+                    save_case(
+                        atlas_dir / "weak-9178",
+                        key,
+                        sym,
+                        gold,
+                        axis,
+                        sky,
+                        plus=plus[name],
+                        minus=minus[name],
+                        background=off,
+                        single_on_minus_off=one_sided,
+                        single_on_minus_off_minus_source_only=one_sided - gold,
+                        rf_hz=RF,
+                        source_xy_bins=[kx, ky],
+                        field_radius_deg=radius,
+                        enu_m=pos,
+                        available_pols=present,
+                        voltage_background=base[:length],
+                        voltage_injection=weak[:length],
+                        comparison="symmetric injection minus exact source-only fields; finite-sample on-off stored separately",
+                    )
                 intensity = sym[:, :, :2].sum(axis=-1)
                 gold_i = gold[:, :, :2].sum(axis=-1)
                 winner = np.unravel_index(
@@ -187,9 +215,21 @@ def run(path, device):
     one = np.zeros_like(base[:16])
     ant = np.flatnonzero(present.all(axis=1))[0]
     one[:, ant, :] = [1 + 2j, 3 + 4j]
+    only = images(one)
+    if atlas_dir is not None:
+        for name, im in only.items():
+            save_case(
+                atlas_dir / "weak-9178",
+                name + "-single-physical-stand",
+                im,
+                np.zeros_like(im),
+                axis,
+                np.hypot(l, m) <= 1,
+                rf_hz=RF,
+                comparison="single physical stand analytically has zero cross-antenna products",
+            )
     single = {
-        name: np.max(abs(image), axis=(0, 1)).tolist()
-        for name, image in images(one).items()
+        name: np.max(abs(image), axis=(0, 1)).tolist() for name, image in only.items()
     }
     print(
         json.dumps(
@@ -233,8 +273,9 @@ if __name__ == "__main__":
     measure = sub.add_parser("measure")
     measure.add_argument("geometry", type=Path)
     measure.add_argument("--device", required=True)
+    measure.add_argument("--atlas-dir", type=Path)
     args = parser.parse_args()
     if args.command == "prepare":
         prepare(args.geometry)
     else:
-        run(args.geometry, args.device)
+        run(args.geometry, args.device, args.atlas_dir)

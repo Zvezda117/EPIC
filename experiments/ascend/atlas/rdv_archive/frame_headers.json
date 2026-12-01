@@ -1,0 +1,44 @@
+{
+  "KK": {
+    "frame_headers": 8000,
+    "word_offset": 0,
+    "first_header_sod": 75015.0,
+    "last_header_sod": 75054.995,
+    "recorded_RF_duration_s": 40.0
+  },
+  "KP": {
+    "frame_headers": 8000,
+    "word_offset": 64,
+    "first_header_sod": 75015.0,
+    "last_header_sod": 75054.995,
+    "recorded_RF_duration_s": 40.0
+  },
+  "LA": {
+    "frame_headers": 8000,
+    "word_offset": 64,
+    "first_header_sod": 75015.0,
+    "last_header_sod": 75054.995,
+    "recorded_RF_duration_s": 40.0
+  },
+  "NL": {
+    "frame_headers": 8000,
+    "word_offset": 64,
+    "first_header_sod": 75015.0,
+    "last_header_sod": 75054.995,
+    "recorded_RF_duration_s": 40.0
+  },
+  "NY": {
+    "frame_headers": 8000,
+    "word_offset": 1,
+    "first_header_sod": 75015.0,
+    "last_header_sod": 75054.995,
+    "recorded_RF_duration_s": 40.0
+  },
+  "ON": {
+    "frame_headers": 8000,
+    "word_offset": 1,
+    "first_header_sod": 75015.0,
+    "last_header_sod": 75054.995,
+    "recorded_RF_duration_s": 40.0
+  }
+}
