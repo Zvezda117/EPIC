@@ -1,0 +1,143 @@
+{
+  "publication": "https://zenodo.org/records/10003647",
+  "capture_utc": "2023-10-13T15:51:27.1382727905273438Z",
+  "antenna_source": "https://raw.githubusercontent.com/SETIatHCRO/gr-ata/efe778f85657bd3091a70da3a29ae5a0f050a284/apps/antenna_coordinates_enu.txt",
+  "horizons_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27-255%27&CENTER=%27coord%40399%27&COORD_TYPE=%27GEODETIC%27&SITE_COORD=%27-121.4733333333%2C40.8175%2C1.008%27&TLIST=%272460231.1607291666+2460231.1607407406+2460231.1607523146+2460231.1607638891+2460231.1607754631+2460231.1607870371+2460231.1607986111+2460231.1608101851+2460231.1608217591+2460231.1608333332+2460231.1608449076+2460231.1608564816+2460231.1608680557+2460231.1608796297+2460231.1608912037+2460231.1609027777+2460231.1609143517+2460231.1609259257%27&QUANTITIES=%274%2C20%27&CSV_FORMAT=%27YES%27&EXTRA_PREC=%27YES%27&TIME_DIGITS=%27FRACSEC%27&APPARENT=%27AIRLESS%27",
+  "horizons_sha256": "b0f0792008efa5d8fec27ecff137815a7681eaf6598e462afb0949947e6e4609",
+  "antenna_sha256": "780d0d7eac2d5b2cb4962611affa326c1c617d207867790edf147ed3d7aae497",
+  "archives": [
+    {
+      "stream": "0x",
+      "name": "Psyche_2023-10-13T15_51_16_128ksps_0x.sigmf-data",
+      "bytes_inclusive": [
+        0,
+        8388607
+      ],
+      "sha256_prefix": "6312dc9f021cefe280562597b973cbc22e61bb4aaedec48cf12c9f69f7405f2e",
+      "sha256_metadata": "b2b75f2e8ebab47ad9b8c7061c02c37070dc8ea28a084a7a30650dc6ef6d7d1b"
+    },
+    {
+      "stream": "0y",
+      "name": "Psyche_2023-10-13T15_51_16_128ksps_0y.sigmf-data",
+      "bytes_inclusive": [
+        0,
+        8388607
+      ],
+      "sha256_prefix": "923d56efaf2057f50b6e8d7a06ddf10f1cc1def753c1494496bdfa9c7da4d570",
+      "sha256_metadata": "241ca3589db1d7a02c67b0d9d28065665489458c8b1c9f8b4f816a80b440ea0c"
+    },
+    {
+      "stream": "1x",
+      "name": "Psyche_2023-10-13T15_51_16_128ksps_1x.sigmf-data",
+      "bytes_inclusive": [
+        0,
+        8388607
+      ],
+      "sha256_prefix": "c846f3d97a2f40ccc18b0cf849b07e05eb1084ff8fe11b99b437322fdb6ffb3b",
+      "sha256_metadata": "2157ae0deeeaa36ce27b09eda1153d40c6aa0198f0dd9b5833a23a4ec0fad006"
+    },
+    {
+      "stream": "1y",
+      "name": "Psyche_2023-10-13T15_51_16_128ksps_1y.sigmf-data",
+      "bytes_inclusive": [
+        0,
+        8388607
+      ],
+      "sha256_prefix": "904d771d82cd723da57c547f8cbe9c3f9b19c6c60137d94a0c1dcb7201145546",
+      "sha256_metadata": "6bd3c8657bd310785ed7950a41444e88db36bc4cd29415adf7b79ad6f81959bf"
+    }
+  ],
+  "station_order": [
+    "1a",
+    "5c"
+  ],
+  "enu_m": [
+    [
+      65.9487,
+      -74.7315,
+      0.5466
+    ],
+    [
+      252.5867,
+      76.9358,
+      0.332
+    ]
+  ],
+  "sample_rate_hz": 128000,
+  "rf_center_hz": 8417525000,
+  "utc_duration_s": 16.384,
+  "fft_length": 1024,
+  "channel_width_hz": 125,
+  "input_iq": "I+iQ",
+  "rf_convention": "rf_center + fftfreq; orthonormal rectangular FFT; ADU",
+  "phase_convention": "1a * conj(5c); multiply station volts by exp(-2pi*i*RF*(r-r1a).s/c)",
+  "geometric_delay_1a_minus_5c_ns": [
+    651.3906458767636,
+    650.5760882447746
+  ],
+  "carrier_offset_start_end_hz": [
+    16000.0,
+    15500.0
+  ],
+  "hands": [
+    "XX",
+    "XY",
+    "YX",
+    "YY"
+  ],
+  "untracked_carrier_coherence": [
+    0.04402640104569316,
+    0.037488253069659035,
+    0.01722959568348931,
+    0.060218145233596525
+  ],
+  "tracked_carrier_coherence": [
+    0.855016267085904,
+    0.6443996406864805,
+    0.9629508846176095,
+    0.8394946531928507
+  ],
+  "off_carrier_coherence": [
+    0.028868532536294834,
+    0.021970350560266583,
+    0.026510149550906786,
+    0.007404473175932443
+  ],
+  "holdout_tracked_carrier_coherence": [
+    0.8599554267706891,
+    0.6790935836778006,
+    0.9656331539381166,
+    0.8434045465146662
+  ],
+  "replay_fixed_bin": 128,
+  "replay_rf_hz": 8417541000.0,
+  "replay_frame_range": [
+    125,
+    381
+  ],
+  "replay_cross_1a_conj5c": {
+    "real": [
+      [
+        -3816.370537895392,
+        9641.428625114197
+      ],
+      [
+        16366.216174185818,
+        -38483.30683319628
+      ]
+    ],
+    "imag": [
+      [
+        3727.767677594374,
+        8402.66778641114
+      ],
+      [
+        -14371.09878961841,
+        -34962.51003009855
+      ]
+    ]
+  },
+  "direct_vs_fft_max_voltage_error": 1.5659510769202188e-11,
+  "limits": "Two antennas. No independent instrument gain solution, absolute phase, flux, or sky position.",
+  "concrete_reference": "Independent direct DFT & sample products check implementation. JPL-predicted fringe rotation tested on data. No external observation correlator."
+}

@@ -1,0 +1,245 @@
+{
+  "kind": "CANN device tasks, separate resident single-image profiles",
+  "input_sha256": "89331260427320e8d4a1b0e5b74f96272a78bed37b40614b28260c2634015632",
+  "rf_hz": 1575420000.0,
+  "voltage_shape": [
+    8,
+    24,
+    2
+  ],
+  "grid": 64,
+  "spacing_lambda": 0.5,
+  "device": "npu:1",
+  "torch_version": "2.8.0+cpu",
+  "torch_npu_version": "2.8.0.post4",
+  "warmup": 3,
+  "profiled_calls_per_path": 1,
+  "remove_auto": true,
+  "unit": "microseconds",
+  "timing_boundary": "summed device task durations; host dispatch/gaps and profile analysis excluded",
+  "evidence": "torch_npu.profiler CANN kernel_details.csv; task type and accelerator core",
+  "paths": {
+    "dense": {
+      "kernel_count": 80,
+      "summed_task_us": 1995.239,
+      "groups": [
+        {
+          "op": "GatherV3",
+          "core": "AI_VECTOR_CORE",
+          "count": 2,
+          "total_us": 1460.512,
+          "median_us": 730.256
+        },
+        {
+          "op": "StridedSlice",
+          "core": "AI_VECTOR_CORE",
+          "count": 32,
+          "total_us": 289.794,
+          "median_us": 8.809999999999999
+        },
+        {
+          "op": "Mul",
+          "core": "AI_VECTOR_CORE",
+          "count": 19,
+          "total_us": 59.317,
+          "median_us": 2.02
+        },
+        {
+          "op": "Transpose",
+          "core": "AI_VECTOR_CORE",
+          "count": 2,
+          "total_us": 25.16,
+          "median_us": 12.58
+        },
+        {
+          "op": "TransposeV2",
+          "core": "AI_VECTOR_CORE",
+          "count": 2,
+          "total_us": 22.44,
+          "median_us": 11.22
+        },
+        {
+          "op": "Add",
+          "core": "AI_VECTOR_CORE",
+          "count": 7,
+          "total_us": 20.539,
+          "median_us": 2.26
+        },
+        {
+          "op": "Pows",
+          "core": "AI_VECTOR_CORE",
+          "count": 2,
+          "total_us": 19.88,
+          "median_us": 9.94
+        },
+        {
+          "op": "MatMulV2",
+          "core": "AI_CORE",
+          "count": 1,
+          "total_us": 18.919,
+          "median_us": 18.919
+        },
+        {
+          "op": "ReduceMean",
+          "core": "MIX_AIV",
+          "count": 2,
+          "total_us": 18.439,
+          "median_us": 9.2195
+        },
+        {
+          "op": "dd_0",
+          "core": "MIX_AIC",
+          "count": 1,
+          "total_us": 17.839,
+          "median_us": 17.839
+        },
+        {
+          "op": "Roll",
+          "core": "AI_VECTOR_CORE",
+          "count": 2,
+          "total_us": 11.54,
+          "median_us": 5.77
+        },
+        {
+          "op": "Pack",
+          "core": "AI_VECTOR_CORE",
+          "count": 3,
+          "total_us": 10.6,
+          "median_us": 3.88
+        },
+        {
+          "op": "ReduceSum",
+          "core": "MIX_AIV",
+          "count": 2,
+          "total_us": 10.24,
+          "median_us": 5.12
+        },
+        {
+          "op": "Sub",
+          "core": "AI_VECTOR_CORE",
+          "count": 3,
+          "total_us": 10.02,
+          "median_us": 3.2
+        }
+      ]
+    },
+    "compact": {
+      "kernel_count": 90,
+      "summed_task_us": 658.387,
+      "groups": [
+        {
+          "op": "StridedSlice",
+          "core": "AI_VECTOR_CORE",
+          "count": 32,
+          "total_us": 287.753,
+          "median_us": 8.84
+        },
+        {
+          "op": "TransposeV2",
+          "core": "AI_VECTOR_CORE",
+          "count": 8,
+          "total_us": 97.498,
+          "median_us": 14.09
+        },
+        {
+          "op": "Mul",
+          "core": "AI_VECTOR_CORE",
+          "count": 19,
+          "total_us": 57.259,
+          "median_us": 2.02
+        },
+        {
+          "op": "Transpose",
+          "core": "AI_VECTOR_CORE",
+          "count": 2,
+          "total_us": 24.279,
+          "median_us": 12.1395
+        },
+        {
+          "op": "ScatterUpdate",
+          "core": "AI_VECTOR_CORE",
+          "count": 2,
+          "total_us": 22.42,
+          "median_us": 11.21
+        },
+        {
+          "op": "Pows",
+          "core": "AI_VECTOR_CORE",
+          "count": 2,
+          "total_us": 20.48,
+          "median_us": 10.24
+        },
+        {
+          "op": "Add",
+          "core": "AI_VECTOR_CORE",
+          "count": 7,
+          "total_us": 20.28,
+          "median_us": 2.22
+        },
+        {
+          "op": "dd_0",
+          "core": "MIX_AIC",
+          "count": 1,
+          "total_us": 18.06,
+          "median_us": 18.06
+        },
+        {
+          "op": "GatherV3",
+          "core": "AI_VECTOR_CORE",
+          "count": 2,
+          "total_us": 17.74,
+          "median_us": 8.870000000000001
+        },
+        {
+          "op": "ReduceMean",
+          "core": "MIX_AIV",
+          "count": 2,
+          "total_us": 17.64,
+          "median_us": 8.82
+        },
+        {
+          "op": "MatMulV2",
+          "core": "AI_CORE",
+          "count": 1,
+          "total_us": 15.599,
+          "median_us": 15.599
+        },
+        {
+          "op": "ZerosLike",
+          "core": "AI_VECTOR_CORE",
+          "count": 2,
+          "total_us": 15.499,
+          "median_us": 7.7495
+        },
+        {
+          "op": "ReduceSum",
+          "core": "MIX_AIV",
+          "count": 2,
+          "total_us": 12.6,
+          "median_us": 6.300000000000001
+        },
+        {
+          "op": "Roll",
+          "core": "AI_VECTOR_CORE",
+          "count": 2,
+          "total_us": 11.0,
+          "median_us": 5.5
+        },
+        {
+          "op": "Pack",
+          "core": "AI_VECTOR_CORE",
+          "count": 3,
+          "total_us": 10.46,
+          "median_us": 4.04
+        },
+        {
+          "op": "Sub",
+          "core": "AI_VECTOR_CORE",
+          "count": 3,
+          "total_us": 9.82,
+          "median_us": 3.18
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "source": "https://zenodo.org/records/10039078",
+  "metadata": {
+    "uvfits_jd": 2459913.699757755,
+    "uvfits_utc": "2022-11-30T04:47:39.070",
+    "header_bin_width_hz": 24414.06,
+    "sample_derived_bin_width_hz": 28935.185185185182,
+    "raw_first_utc": "2022-11-30T04:47:39.852"
+  },
+  "compared": "CPU complex128",
+  "frames": 4100,
+  "reference_flags_in_voltage": false,
+  "positive_weights": 113050,
+  "zero_weights": 256,
+  "negative_weights": 18278,
+  "measured_feeds": [
+    244,
+    231
+  ],
+  "products": {
+    "XX": {
+      "cross": {
+        "count": 29646,
+        "complex_relative_l2": 5.0621790852516355e-08,
+        "max_abs": 1.1850932470713046e-05,
+        "rms_abs": 1.681306050634694e-06
+      },
+      "auto": {
+        "count": 244,
+        "complex_relative_l2": 1.8834271420849385e-07,
+        "max_abs": 0.00020927772038703552,
+        "rms_abs": 6.389092163238589e-05
+      },
+      "cross_without_fringe_rotation": {
+        "count": 29646,
+        "complex_relative_l2": 0.4905728282530409,
+        "max_abs": 133.9059478448058,
+        "rms_abs": 16.293439061091853
+      }
+    },
+    "YY": {
+      "cross": {
+        "count": 26565,
+        "complex_relative_l2": 5.178041856269799e-08,
+        "max_abs": 4.936026629422802e-05,
+        "rms_abs": 1.687542180932631e-06
+      },
+      "auto": {
+        "count": 231,
+        "complex_relative_l2": 2.4306051364727533e-07,
+        "max_abs": 0.0007768026212033874,
+        "rms_abs": 7.828300102598914e-05
+      },
+      "cross_without_fringe_rotation": {
+        "count": 26565,
+        "complex_relative_l2": 0.4911818194207478,
+        "max_abs": 164.71786219890726,
+        "rms_abs": 16.00778946535726
+      }
+    },
+    "XY": {
+      "cross": {
+        "count": 28174,
+        "complex_relative_l2": 5.5594795590501455e-08,
+        "max_abs": 5.332207638819931e-06,
+        "rms_abs": 3.741058889158651e-07
+      },
+      "auto": {
+        "count": 229,
+        "complex_relative_l2": 2.776510010397577e-08,
+        "max_abs": 1.0867122608470561e-06,
+        "rms_abs": 3.734083638138183e-07
+      },
+      "cross_without_fringe_rotation": {
+        "count": 28174,
+        "complex_relative_l2": 0.4772855795272678,
+        "max_abs": 51.44146000514036,
+        "rms_abs": 3.211727718381594
+      }
+    },
+    "YX": {
+      "cross": {
+        "count": 27961,
+        "complex_relative_l2": 5.6823198764964615e-08,
+        "max_abs": 1.0672453255460144e-05,
+        "rms_abs": 3.7397241941039736e-07
+      },
+      "auto": null,
+      "cross_without_fringe_rotation": {
+        "count": 27961,
+        "complex_relative_l2": 0.4779894356448597,
+        "max_abs": 53.31238472601525,
+        "rms_abs": 3.145807866961077
+      }
+    }
+  },
+  "external_channel_axis_check": {
+    "antenna_slots_zero_based": [
+      0,
+      1,
+      2,
+      3,
+      29,
+      41,
+      65,
+      88,
+      112,
+      140,
+      168,
+      203,
+      229,
+      255
+    ],
+    "pairs": 91,
+    "fine_channels": 32,
+    "product": "XX",
+    "uvfits_header": {
+      "count": 2912,
+      "complex_relative_l2": 2.508417626706996e-07,
+      "max_abs": 3.650860915187426e-05,
+      "rms_abs": 7.645292175396284e-06
+    },
+    "physical_fft": {
+      "count": 2912,
+      "complex_relative_l2": 0.00010959342073985216,
+      "max_abs": 0.016917301673406274,
+      "rms_abs": 0.003340248103571371
+    }
+  }
+}

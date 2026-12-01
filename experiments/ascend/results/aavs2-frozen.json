@@ -1,0 +1,183 @@
+{
+  "train_input": "ghana.npz",
+  "target_input": "aavs2_small.npz",
+  "quality_gate": "XX relative L2 in circular field <= 0.05; FX defines the ideal reference",
+  "fitted_coefficients": {
+    "moff_cached": [
+      2.0301588571428573,
+      0.19514009237637356,
+      0.0004381225961538543
+    ],
+    "fx_3d": [
+      0.9215971028744324,
+      0.0,
+      0.0014348823562783696
+    ]
+  },
+  "proxy_slopes": [
+    1.4726723394480263,
+    0.29862722739522307
+  ],
+  "predictions": [
+    {
+      "n": 8,
+      "t": 8,
+      "radius": 10,
+      "choices": {
+        "always_fx": "fx_3d",
+        "always_moff": "moff_cached",
+        "operation_count": "moff_cached",
+        "device_only": "fx_3d",
+        "cheap_geometry": "fx_3d",
+        "footprint": "fx_3d"
+      },
+      "model_ms": [
+        3.5924479230769224,
+        0.922872553857791
+      ],
+      "footprint_predicted_xx": 0.023853663518485342,
+      "cheap_predicted_xx": 0.025733994371186328,
+      "cpu_response_setup_ms": 7.821244187653065
+    },
+    {
+      "n": 8,
+      "t": 64,
+      "radius": 10,
+      "choices": {
+        "always_fx": "fx_3d",
+        "always_moff": "moff_cached",
+        "operation_count": "fx_3d",
+        "device_only": "fx_3d",
+        "cheap_geometry": "fx_3d",
+        "footprint": "fx_3d"
+      },
+      "model_ms": [
+        14.52847138461538,
+        0.9318007107413008
+      ],
+      "footprint_predicted_xx": 0.023853663518485342,
+      "cheap_predicted_xx": 0.025733994371186328,
+      "cpu_response_setup_ms": 7.821244187653065
+    },
+    {
+      "n": 8,
+      "t": 8,
+      "radius": 90,
+      "choices": {
+        "always_fx": "fx_3d",
+        "always_moff": "moff_cached",
+        "operation_count": "moff_cached",
+        "device_only": "fx_3d",
+        "cheap_geometry": "fx_3d",
+        "footprint": "fx_3d"
+      },
+      "model_ms": [
+        3.5924479230769224,
+        0.922872553857791
+      ],
+      "footprint_predicted_xx": 0.627940976497152,
+      "cheap_predicted_xx": 0.5972544547904461,
+      "cpu_response_setup_ms": 7.92916864156723
+    },
+    {
+      "n": 8,
+      "t": 64,
+      "radius": 90,
+      "choices": {
+        "always_fx": "fx_3d",
+        "always_moff": "moff_cached",
+        "operation_count": "fx_3d",
+        "device_only": "fx_3d",
+        "cheap_geometry": "fx_3d",
+        "footprint": "fx_3d"
+      },
+      "model_ms": [
+        14.52847138461538,
+        0.9318007107413008
+      ],
+      "footprint_predicted_xx": 0.627940976497152,
+      "cheap_predicted_xx": 0.5972544547904461,
+      "cpu_response_setup_ms": 7.92916864156723
+    },
+    {
+      "n": 256,
+      "t": 8,
+      "radius": 10,
+      "choices": {
+        "always_fx": "fx_3d",
+        "always_moff": "moff_cached",
+        "operation_count": "moff_cached",
+        "device_only": "fx_3d",
+        "cheap_geometry": "fx_3d",
+        "footprint": "fx_3d"
+      },
+      "model_ms": [
+        3.6286660576923078,
+        2.2276589098335884
+      ],
+      "footprint_predicted_xx": 0.022743647179035098,
+      "cheap_predicted_xx": 0.026021922688089085,
+      "cpu_response_setup_ms": 202.74876151233912
+    },
+    {
+      "n": 256,
+      "t": 64,
+      "radius": 10,
+      "choices": {
+        "always_fx": "fx_3d",
+        "always_moff": "moff_cached",
+        "operation_count": "moff_cached",
+        "device_only": "fx_3d",
+        "cheap_geometry": "fx_3d",
+        "footprint": "fx_3d"
+      },
+      "model_ms": [
+        14.818216461538462,
+        11.37009155854768
+      ],
+      "footprint_predicted_xx": 0.022743647179035098,
+      "cheap_predicted_xx": 0.026021922688089085,
+      "cpu_response_setup_ms": 202.74876151233912
+    },
+    {
+      "n": 256,
+      "t": 8,
+      "radius": 90,
+      "choices": {
+        "always_fx": "fx_3d",
+        "always_moff": "moff_cached",
+        "operation_count": "moff_cached",
+        "device_only": "fx_3d",
+        "cheap_geometry": "fx_3d",
+        "footprint": "fx_3d"
+      },
+      "model_ms": [
+        3.6286660576923078,
+        2.2276589098335884
+      ],
+      "footprint_predicted_xx": 0.6200148326550056,
+      "cheap_predicted_xx": 0.5972544547904461,
+      "cpu_response_setup_ms": 202.85984501242638
+    },
+    {
+      "n": 256,
+      "t": 64,
+      "radius": 90,
+      "choices": {
+        "always_fx": "fx_3d",
+        "always_moff": "moff_cached",
+        "operation_count": "moff_cached",
+        "device_only": "fx_3d",
+        "cheap_geometry": "fx_3d",
+        "footprint": "fx_3d"
+      },
+      "model_ms": [
+        14.818216461538462,
+        11.37009155854768
+      ],
+      "footprint_predicted_xx": 0.6200148326550056,
+      "cheap_predicted_xx": 0.5972544547904461,
+      "cpu_response_setup_ms": 202.85984501242638
+    }
+  ]
+}

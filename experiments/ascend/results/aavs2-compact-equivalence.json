@@ -1,0 +1,54 @@
+{
+  "input_sha256": "d8fd2fff0a2d9e7e56c5c5679549634e1abb8b7a0d39867779e896a20be91f0a",
+  "dense_output_sha256": "e5477c7ee612661c841fab92ce7aad09f405270c3c7405b237f84dfc39770021",
+  "compact_output_sha256": "fb138f6f37ba67ad4972100077bfa64b4eb0ce90bf6276a92aebcb678e68b57b",
+  "frames": 4100,
+  "stations": 256,
+  "rf_hz": 159375000.0,
+  "arrays": {
+    "moff": {
+      "shape": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "max_abs": 0.0
+    },
+    "fx_3d": {
+      "shape": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "max_abs": 0.0
+    },
+    "fx_matched": {
+      "shape": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "max_abs": 0.0
+    },
+    "R_pre_mask_XX_YY_XY": {
+      "shape": [
+        1,
+        3,
+        256,
+        256
+      ],
+      "max_abs": 0.0
+    },
+    "power_correction": {
+      "shape": [
+        1,
+        64,
+        64
+      ],
+      "max_abs": 0.0
+    }
+  }
+}

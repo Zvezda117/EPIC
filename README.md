@@ -1,4 +1,19 @@
-# LWA EPIC: L-band offline imaging work
+# LWA EPIC offline imaging on Ascend and CUDA
+
+## Ascend dual imaging
+
+Run EPIC/MOFF and covariance-based three-dimensional FX on the same calibrated, channelized voltages. Both backends accept an explicit RF table in Hz. The CLI returns centred dirty images in XX, YY, real XY and imaginary XY order. Device tests cover Ascend 910C, public AAVS2 and TART station voltages, ATA X-band and DiFX S/X correlations.
+
+- [实验结论、限制与复现入口（中文）](experiments/ascend/RESULTS.md)
+- [AAVS2 voltage, external UVFITS, and solar calibration replay](experiments/ascend/AAVS2.md)
+- [EPIC aperture and native CANN SiP setup](src/ascend/EPIC_APERTURE.md)
+
+```bash
+python src/ascend/dual_imager.py --device npu:0 --input station.npz --output image.npz \
+  --backend both --size 64 --spacing 0.5 --remove-auto --aperture epic --fft asdsip --save-vis
+```
+
+## CUDA baseline
 
 This development branch preserves the local L-band adaptation of
 [LWA_EPIC](https://github.com/epic-astronomy/LWA_EPIC), repairs its MOFF execution
@@ -22,7 +37,7 @@ The FX path requires explicit physical antenna positions, RF frequencies,
 direction vectors, IQ/phase conventions and voltage gains. It produces engineering
 NPZ products. The legacy MOFF path requires known positive UTC and signed CNib
 voltages; `scripts/run_moff_offline.sh` selects a separately built executable.
-No binary, observation data or generated scientific result is included in Git.
+The Ascend experiments include compact result records. Observation files are fetched separately.
 Workstation executable paths in the detailed notes describe the validation host;
 build the code and configure those paths on another machine.
 

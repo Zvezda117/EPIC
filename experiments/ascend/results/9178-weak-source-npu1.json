@@ -1,0 +1,520 @@
+{
+  "device": "npu:1",
+  "kind": "synthetic voltages on surveyed 9178 geometry",
+  "survey_sha256": "31e797cccf7a232a70424eedc9620e3ebd6e0aba5daf230c0d277330afa93984",
+  "antenna_names": [
+    "\u53174",
+    "\u53173",
+    "\u4e1c4",
+    "\u4e1c3",
+    "\u4e1c5",
+    "\u4e1c6",
+    "\u4e1c9",
+    "\u4e1c10",
+    "\u4e1c7",
+    "\u4e1c8",
+    "PAD01",
+    "PAD02",
+    "PAD03",
+    "PAD04",
+    "PAD05",
+    "PAD06"
+  ],
+  "h_slots": [
+    2,
+    4,
+    5,
+    6,
+    8
+  ],
+  "v_slots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    7,
+    9
+  ],
+  "grid": 64,
+  "spacing_lambda": 32.0,
+  "rf_hz": 1355000000.0,
+  "noise_rms_per_active_voltage": 1.0,
+  "boresight_voltage_amplitude": 1.0,
+  "injected_voltage_amplitude": 0.1,
+  "weak_power_per_active_pol": 0.01,
+  "limit_flux_abs": 0.05,
+  "limit_peak_pixels": 1,
+  "limit_field_relative_l2": 0.05,
+  "limit_xy_fraction": 0.01,
+  "integration_units": "synthetic snapshots; no assumed physical cadence",
+  "source_estimator": "(image(base+weak)+image(base-weak))/2-image(base); shared noise",
+  "one_sided_estimator": "image(base+weak)-image(base); finite-sample terms retained",
+  "single_stand": "\u4e1c4",
+  "single_stand_XX_YY_ReXY_ImXY_pure_self": [
+    5.0,
+    25.0,
+    11.0,
+    2.0
+  ],
+  "single_stand_removed_full_grid_max_abs": {
+    "fx_3d": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "moff_epic": [
+      5.791193871118594e-06,
+      2.857069375750143e-05,
+      9.030633918882813e-06,
+      3.7695963328587823e-06
+    ]
+  },
+  "records": [
+    {
+      "method": "fx_3d",
+      "t": 16,
+      "field_radius_deg": 0.28,
+      "source_xy_bins": [
+        6,
+        -4
+      ],
+      "source_lm": [
+        0.0029296875,
+        -0.001953125
+      ],
+      "valid_pixels": 317,
+      "analytic_source_XX_YY_ReXY_ImXY": [
+        0.2,
+        0.42000000525,
+        3.3e-05,
+        -1.65e-05
+      ],
+      "source_symmetric_XX_YY_ReXY_ImXY": [
+        0.20000040531158447,
+        0.4199995994567871,
+        3.337860107421875e-05,
+        -1.627206802368164e-05
+      ],
+      "source_single_on_minus_off": [
+        0.24934840202331543,
+        0.2459244728088379,
+        0.021114826202392578,
+        0.5182538032531738
+      ],
+      "peak_error_pixels": 0.0,
+      "weak_I_flux_bias_fraction": 4.5932535552850595e-09,
+      "field_relative_l2_I": 5.31392381435382e-06,
+      "max_crosshand_residual_over_weak_peak_I": 3.5569794244761667e-06,
+      "within_assumed_limits": true
+    },
+    {
+      "method": "moff_epic",
+      "t": 16,
+      "field_radius_deg": 0.28,
+      "source_xy_bins": [
+        6,
+        -4
+      ],
+      "source_lm": [
+        0.0029296875,
+        -0.001953125
+      ],
+      "valid_pixels": 317,
+      "analytic_source_XX_YY_ReXY_ImXY": [
+        0.2,
+        0.42000000525,
+        3.3e-05,
+        -1.65e-05
+      ],
+      "source_symmetric_XX_YY_ReXY_ImXY": [
+        0.20440673828125,
+        0.43051040172576904,
+        3.361701965332031e-05,
+        -1.7434358596801758e-05
+      ],
+      "source_single_on_minus_off": [
+        0.23443078994750977,
+        0.23109817504882812,
+        -0.0017843246459960938,
+        0.5533580780029297
+      ],
+      "peak_error_pixels": 0.0,
+      "weak_I_flux_bias_fraction": 0.02405990006492953,
+      "field_relative_l2_I": 0.10085792810939816,
+      "max_crosshand_residual_over_weak_peak_I": 5.895206089689626e-06,
+      "within_assumed_limits": false
+    },
+    {
+      "method": "fx_3d",
+      "t": 16,
+      "field_radius_deg": 0.7,
+      "source_xy_bins": [
+        6,
+        -4
+      ],
+      "source_lm": [
+        0.0029296875,
+        -0.001953125
+      ],
+      "valid_pixels": 1969,
+      "analytic_source_XX_YY_ReXY_ImXY": [
+        0.2,
+        0.42000000525,
+        3.3e-05,
+        -1.65e-05
+      ],
+      "source_symmetric_XX_YY_ReXY_ImXY": [
+        0.20000040531158447,
+        0.4199995994567871,
+        3.337860107421875e-05,
+        -1.627206802368164e-05
+      ],
+      "source_single_on_minus_off": [
+        0.24934840202331543,
+        0.2459244728088379,
+        0.021114826202392578,
+        0.5182538032531738
+      ],
+      "peak_error_pixels": 0.0,
+      "weak_I_flux_bias_fraction": 4.5932535552850595e-09,
+      "field_relative_l2_I": 5.823156260387326e-06,
+      "max_crosshand_residual_over_weak_peak_I": 6.265609229110475e-06,
+      "within_assumed_limits": true
+    },
+    {
+      "method": "moff_epic",
+      "t": 16,
+      "field_radius_deg": 0.7,
+      "source_xy_bins": [
+        6,
+        -4
+      ],
+      "source_lm": [
+        0.0029296875,
+        -0.001953125
+      ],
+      "valid_pixels": 1969,
+      "analytic_source_XX_YY_ReXY_ImXY": [
+        0.2,
+        0.42000000525,
+        3.3e-05,
+        -1.65e-05
+      ],
+      "source_symmetric_XX_YY_ReXY_ImXY": [
+        0.20440673828125,
+        0.43051040172576904,
+        3.361701965332031e-05,
+        -1.7434358596801758e-05
+      ],
+      "source_single_on_minus_off": [
+        0.23443078994750977,
+        0.23109817504882812,
+        -0.0017843246459960938,
+        0.5533580780029297
+      ],
+      "peak_error_pixels": 0.0,
+      "weak_I_flux_bias_fraction": 0.02405990006492953,
+      "field_relative_l2_I": 0.38144153277375503,
+      "max_crosshand_residual_over_weak_peak_I": 2.52111875173676e-05,
+      "within_assumed_limits": false
+    },
+    {
+      "method": "fx_3d",
+      "t": 16,
+      "field_radius_deg": 0.7,
+      "source_xy_bins": [
+        18,
+        -12
+      ],
+      "source_lm": [
+        0.0087890625,
+        -0.005859375
+      ],
+      "valid_pixels": 1969,
+      "analytic_source_XX_YY_ReXY_ImXY": [
+        0.2,
+        0.42000000525,
+        3.3e-05,
+        -1.65e-05
+      ],
+      "source_symmetric_XX_YY_ReXY_ImXY": [
+        0.19999933242797852,
+        0.4200001358985901,
+        3.2842159271240234e-05,
+        -1.6450881958007812e-05
+      ],
+      "source_single_on_minus_off": [
+        0.5734548568725586,
+        -0.08779335021972656,
+        0.6190934181213379,
+        -0.35733652114868164
+      ],
+      "peak_error_pixels": 0.0,
+      "weak_I_flux_bias_fraction": -8.709121807060072e-07,
+      "field_relative_l2_I": 5.792807435105598e-06,
+      "max_crosshand_residual_over_weak_peak_I": 5.363810796396086e-06,
+      "within_assumed_limits": true
+    },
+    {
+      "method": "moff_epic",
+      "t": 16,
+      "field_radius_deg": 0.7,
+      "source_xy_bins": [
+        18,
+        -12
+      ],
+      "source_lm": [
+        0.0087890625,
+        -0.005859375
+      ],
+      "valid_pixels": 1969,
+      "analytic_source_XX_YY_ReXY_ImXY": [
+        0.2,
+        0.42000000525,
+        3.3e-05,
+        -1.65e-05
+      ],
+      "source_symmetric_XX_YY_ReXY_ImXY": [
+        0.24472427368164062,
+        0.5297987475059927,
+        4.092603921890259e-05,
+        -2.2649765014648438e-05
+      ],
+      "source_single_on_minus_off": [
+        0.6476068496704102,
+        -0.147017240524292,
+        0.731551468372345,
+        -0.4591951370239258
+      ],
+      "peak_error_pixels": 0.0,
+      "weak_I_flux_bias_fraction": 0.24923066262718208,
+      "field_relative_l2_I": 0.4503341479301437,
+      "max_crosshand_residual_over_weak_peak_I": 3.271204351948167e-05,
+      "within_assumed_limits": false
+    },
+    {
+      "method": "fx_3d",
+      "t": 128,
+      "field_radius_deg": 0.28,
+      "source_xy_bins": [
+        6,
+        -4
+      ],
+      "source_lm": [
+        0.0029296875,
+        -0.001953125
+      ],
+      "valid_pixels": 317,
+      "analytic_source_XX_YY_ReXY_ImXY": [
+        0.2,
+        0.42000000525,
+        3.3e-05,
+        -1.65e-05
+      ],
+      "source_symmetric_XX_YY_ReXY_ImXY": [
+        0.19999933242797852,
+        0.419999361038208,
+        3.2782554626464844e-05,
+        -1.627206802368164e-05
+      ],
+      "source_single_on_minus_off": [
+        0.19434309005737305,
+        0.2163219451904297,
+        0.014878273010253906,
+        0.21300029754638672
+      ],
+      "peak_error_pixels": 0.0,
+      "weak_I_flux_bias_fraction": -2.11041026398906e-06,
+      "field_relative_l2_I": 7.3416345296166454e-06,
+      "max_crosshand_residual_over_weak_peak_I": 4.7104974998098766e-06,
+      "within_assumed_limits": true
+    },
+    {
+      "method": "moff_epic",
+      "t": 128,
+      "field_radius_deg": 0.28,
+      "source_xy_bins": [
+        6,
+        -4
+      ],
+      "source_lm": [
+        0.0029296875,
+        -0.001953125
+      ],
+      "valid_pixels": 317,
+      "analytic_source_XX_YY_ReXY_ImXY": [
+        0.2,
+        0.42000000525,
+        3.3e-05,
+        -1.65e-05
+      ],
+      "source_symmetric_XX_YY_ReXY_ImXY": [
+        0.2044069766998291,
+        0.4305098056793213,
+        3.3736228942871094e-05,
+        -1.749396324157715e-05
+      ],
+      "source_single_on_minus_off": [
+        0.18682336807250977,
+        0.2183246612548828,
+        0.009921789169311523,
+        0.2110811471939087
+      ],
+      "peak_error_pixels": 0.0,
+      "weak_I_flux_bias_fraction": 0.024059323245788633,
+      "field_relative_l2_I": 0.10085857653668798,
+      "max_crosshand_residual_over_weak_peak_I": 5.183932360398799e-06,
+      "within_assumed_limits": false
+    },
+    {
+      "method": "fx_3d",
+      "t": 128,
+      "field_radius_deg": 0.7,
+      "source_xy_bins": [
+        6,
+        -4
+      ],
+      "source_lm": [
+        0.0029296875,
+        -0.001953125
+      ],
+      "valid_pixels": 1969,
+      "analytic_source_XX_YY_ReXY_ImXY": [
+        0.2,
+        0.42000000525,
+        3.3e-05,
+        -1.65e-05
+      ],
+      "source_symmetric_XX_YY_ReXY_ImXY": [
+        0.19999933242797852,
+        0.419999361038208,
+        3.2782554626464844e-05,
+        -1.627206802368164e-05
+      ],
+      "source_single_on_minus_off": [
+        0.19434309005737305,
+        0.2163219451904297,
+        0.014878273010253906,
+        0.21300029754638672
+      ],
+      "peak_error_pixels": 0.0,
+      "weak_I_flux_bias_fraction": -2.11041026398906e-06,
+      "field_relative_l2_I": 7.566615485929052e-06,
+      "max_crosshand_residual_over_weak_peak_I": 6.406328969122306e-06,
+      "within_assumed_limits": true
+    },
+    {
+      "method": "moff_epic",
+      "t": 128,
+      "field_radius_deg": 0.7,
+      "source_xy_bins": [
+        6,
+        -4
+      ],
+      "source_lm": [
+        0.0029296875,
+        -0.001953125
+      ],
+      "valid_pixels": 1969,
+      "analytic_source_XX_YY_ReXY_ImXY": [
+        0.2,
+        0.42000000525,
+        3.3e-05,
+        -1.65e-05
+      ],
+      "source_symmetric_XX_YY_ReXY_ImXY": [
+        0.2044069766998291,
+        0.4305098056793213,
+        3.3736228942871094e-05,
+        -1.749396324157715e-05
+      ],
+      "source_single_on_minus_off": [
+        0.18682336807250977,
+        0.2183246612548828,
+        0.009921789169311523,
+        0.2110811471939087
+      ],
+      "peak_error_pixels": 0.0,
+      "weak_I_flux_bias_fraction": 0.024059323245788633,
+      "field_relative_l2_I": 0.3814405046832318,
+      "max_crosshand_residual_over_weak_peak_I": 2.505312112228385e-05,
+      "within_assumed_limits": false
+    },
+    {
+      "method": "fx_3d",
+      "t": 128,
+      "field_radius_deg": 0.7,
+      "source_xy_bins": [
+        18,
+        -12
+      ],
+      "source_lm": [
+        0.0087890625,
+        -0.005859375
+      ],
+      "valid_pixels": 1969,
+      "analytic_source_XX_YY_ReXY_ImXY": [
+        0.2,
+        0.42000000525,
+        3.3e-05,
+        -1.65e-05
+      ],
+      "source_symmetric_XX_YY_ReXY_ImXY": [
+        0.19999957084655762,
+        0.4200003147125244,
+        3.3020973205566406e-05,
+        -1.6808509826660156e-05
+      ],
+      "source_single_on_minus_off": [
+        0.10742378234863281,
+        0.41985607147216797,
+        0.15049481391906738,
+        -0.11511731147766113
+      ],
+      "peak_error_pixels": 0.0,
+      "weak_I_flux_bias_fraction": -1.9795652272946995e-07,
+      "field_relative_l2_I": 7.549914697056407e-06,
+      "max_crosshand_residual_over_weak_peak_I": 5.8594160772571e-06,
+      "within_assumed_limits": true
+    },
+    {
+      "method": "moff_epic",
+      "t": 128,
+      "field_radius_deg": 0.7,
+      "source_xy_bins": [
+        18,
+        -12
+      ],
+      "source_lm": [
+        0.0087890625,
+        -0.005859375
+      ],
+      "valid_pixels": 1969,
+      "analytic_source_XX_YY_ReXY_ImXY": [
+        0.2,
+        0.42000000525,
+        3.3e-05,
+        -1.65e-05
+      ],
+      "source_symmetric_XX_YY_ReXY_ImXY": [
+        0.24472689628601074,
+        0.529796838760376,
+        4.106387495994568e-05,
+        -2.193450927734375e-05
+      ],
+      "source_single_on_minus_off": [
+        0.13690614700317383,
+        0.5574822425842285,
+        0.18144449591636658,
+        -0.17840099334716797
+      ],
+      "peak_error_pixels": 0.0,
+      "weak_I_flux_bias_fraction": 0.24923181401225314,
+      "field_relative_l2_I": 0.45033571897396135,
+      "max_crosshand_residual_over_weak_peak_I": 3.0280568280295452e-05,
+      "within_assumed_limits": false
+    }
+  ]
+}

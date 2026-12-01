@@ -1,0 +1,274 @@
+{
+  "additional_ranges": {
+    "KK": {
+      "tar_offset": 50811904,
+      "bytes": 32000000,
+      "sha256": "0948ac449ebace63bb5fb0cb76a228fb8e0945afe841cf2248f87407273f2354"
+    },
+    "NY": {
+      "tar_offset": 2626173952,
+      "bytes": 32000000,
+      "sha256": "8d4387ca42646cb204a008dbc810f0800059278afbdf31c55f9ea59528b3a5b4"
+    },
+    "ON": {
+      "tar_offset": 3230974464,
+      "bytes": 67200000,
+      "sha256": "9caddc7aa980c8fbb64bf454a0c46efac7b89505d89132f2ca07a957ba18cb82"
+    }
+  },
+  "center_seconds_UTC": {
+    "75017": {
+      "KK-conj(NY)": {
+        "spectral_similarity": [
+          0.975640866492836,
+          0.9980907797418717
+        ],
+        "offset_deg": [
+          15.568784962330671,
+          3.8126289248245797
+        ],
+        "relative_l2": [
+          0.34841192173923824,
+          0.09156628456039673
+        ],
+        "model_differential_delay_rate_us_per_s": 1.1930631515861023,
+        "equivalent_fringe_model_epoch_us": [
+          4.31221015408154,
+          3.975317558510768
+        ],
+        "diagnostic_model_plus_one_fft": {
+          "spectral_similarity": [
+            0.9756408664928358,
+            0.9980907797418714
+          ],
+          "offset_deg": [
+            1.1272021952248585,
+            -0.023672320254181752
+          ],
+          "relative_l2": [
+            0.22265972277934293,
+            0.06267478738333593
+          ]
+        }
+      },
+      "NY-conj(ON)": {
+        "spectral_similarity": [
+          0.9990965476173284,
+          0.9999165043298117
+        ],
+        "offset_deg": [
+          3.6330760349525684,
+          0.8516497653776218
+        ],
+        "relative_l2": [
+          0.07724878272077139,
+          0.021167136202844813
+        ],
+        "model_differential_delay_rate_us_per_s": 0.3916286623734777,
+        "equivalent_fringe_model_epoch_us": [
+          3.0655517226705626,
+          2.7051869449970587
+        ],
+        "diagnostic_model_plus_one_fft": {
+          "spectral_similarity": [
+            0.9990965476173282,
+            0.9999165043298118
+          ],
+          "offset_deg": [
+            -1.1074422973071876,
+            -0.4076343916048048
+          ],
+          "relative_l2": [
+            0.04879120555338997,
+            0.01670615182404637
+          ]
+        }
+      },
+      "ON-conj(KK)": {
+        "spectral_similarity": [
+          0.9593318173428028,
+          0.997517637775309
+        ],
+        "offset_deg": [
+          -21.849263276092536,
+          -5.70176963697828
+        ],
+        "relative_l2": [
+          0.46995492610173084,
+          0.12177810515037417
+        ],
+        "model_differential_delay_rate_us_per_s": -1.58469181395958,
+        "equivalent_fringe_model_epoch_us": [
+          4.556177274410295,
+          4.4758505153671955
+        ],
+        "diagnostic_model_plus_one_fft": {
+          "spectral_similarity": [
+            0.9593318173428027,
+            0.9975176377753087
+          ],
+          "offset_deg": [
+            -2.667162176726963,
+            -0.6061842349170933
+          ],
+          "relative_l2": [
+            0.2899916966352583,
+            0.07219646746495786
+          ]
+        }
+      },
+      "bispectrum": {
+        "spectral_similarity": [
+          0.920556552382211,
+          0.9972102931832316
+        ],
+        "offset_deg": [
+          -2.412868595480934,
+          -1.333811526471933
+        ],
+        "relative_l2": [
+          0.4136656212983403,
+          0.07817097087106387
+        ]
+      },
+      "unweighted_per_bin_closure_residual_median_abs_deg": [
+        16.368221810011704,
+        4.090842203903872
+      ],
+      "unweighted_per_bin_closure_residual_p90_abs_deg": [
+        59.69871585419988,
+        11.268399770602539
+      ]
+    },
+    "75019": {
+      "KK-conj(NY)": {
+        "spectral_similarity": [
+          0.9744903414838636,
+          0.9979549377157129
+        ],
+        "offset_deg": [
+          16.758331719600186,
+          4.328885881794142
+        ],
+        "relative_l2": [
+          0.36419338833973486,
+          0.09892715906275208
+        ],
+        "model_differential_delay_rate_us_per_s": 1.1929717217390134,
+        "equivalent_fringe_model_epoch_us": [
+          4.642044118117423,
+          4.5139496330799895
+        ],
+        "diagnostic_model_plus_one_fft": {
+          "spectral_similarity": [
+            0.9744903414838637,
+            0.997954937715713
+          ],
+          "offset_deg": [
+            2.317855676562044,
+            0.49287862990070264
+          ],
+          "relative_l2": [
+            0.2284979186411491,
+            0.06498374435973793
+          ]
+        }
+      },
+      "NY-conj(ON)": {
+        "spectral_similarity": [
+          0.9994455194854194,
+          0.9999331628593882
+        ],
+        "offset_deg": [
+          4.292325251921981,
+          0.8997387790123029
+        ],
+        "relative_l2": [
+          0.0820686973708658,
+          0.021177892241554138
+        ],
+        "model_differential_delay_rate_us_per_s": 0.3916069698334468,
+        "equivalent_fringe_model_epoch_us": [
+          3.622019972187387,
+          2.858095573869016
+        ],
+        "diagnostic_model_plus_one_fft": {
+          "spectral_similarity": [
+            0.9994455194854193,
+            0.9999331628593887
+          ],
+          "offset_deg": [
+            -0.4479305002623876,
+            -0.3594756254861754
+          ],
+          "relative_l2": [
+            0.03431509042110183,
+            0.015589746581958643
+          ]
+        }
+      },
+      "ON-conj(KK)": {
+        "spectral_similarity": [
+          0.9489629884062764,
+          0.9966154035934224
+        ],
+        "offset_deg": [
+          -22.289824300107504,
+          -6.119379756551231
+        ],
+        "relative_l2": [
+          0.4968122046441055,
+          0.1346155893876188
+        ],
+        "model_differential_delay_rate_us_per_s": -1.5845786915724602,
+        "equivalent_fringe_model_epoch_us": [
+          4.648378286726142,
+          4.804014560484932
+        ],
+        "diagnostic_model_plus_one_fft": {
+          "spectral_similarity": [
+            0.9489629884062764,
+            0.9966154035934226
+          ],
+          "offset_deg": [
+            -3.109092504885003,
+            -1.0241581001593123
+          ],
+          "relative_l2": [
+            0.3258871007851971,
+            0.085317019091445
+          ]
+        }
+      },
+      "bispectrum": {
+        "spectral_similarity": [
+          0.9315157052628916,
+          0.993649381919089
+        ],
+        "offset_deg": [
+          -5.216133583554206,
+          -1.7378110544391423
+        ],
+        "relative_l2": [
+          0.3772047707220216,
+          0.1166138866719017
+        ]
+      },
+      "unweighted_per_bin_closure_residual_median_abs_deg": [
+        18.144094229044406,
+        4.5408306115945285
+      ],
+      "unweighted_per_bin_closure_residual_p90_abs_deg": [
+        53.69486460791121,
+        11.31177736223566
+      ]
+    }
+  },
+  "band_order_MHz": [
+    8405.99,
+    2232.99
+  ],
+  "product": "KK*NY^H, NY*ON^H, ON*KK^H. Product across 3 pairs in each fine channel; compare with independent DiFX.",
+  "blind_window": "20:50:18\u201320, same time, phase and normalization conventions as first window; no learned phase correction.",
+  "caveat": "The one-FFT phase probe was selected after the first KK-NY window; it is diagnostic and is not applied to reported voltages or primary scores. The historical implementation does not establish an epoch shift. Unweighted closure residuals include low-amplitude channels."
+}

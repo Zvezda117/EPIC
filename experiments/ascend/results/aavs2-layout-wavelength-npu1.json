@@ -1,0 +1,1083 @@
+{
+  "device": "npu:1",
+  "kind": "synthetic point on published AAVS2 station coordinates",
+  "coordinate_file": "antenna_locations_aavs2.txt",
+  "coordinate_sha256": "dec9282dec416e3307a2ed711b42e3c2d49b204e35a1d67dbf63543a31bb8c9c",
+  "subarray_count": 8,
+  "grid": 64,
+  "spacing_lambda": 1.0,
+  "point_xy_bins": [
+    4,
+    -3
+  ],
+  "point_lm": [
+    0.0625,
+    -0.046875
+  ],
+  "sample_count": 8,
+  "source_X_real_imag": [
+    1,
+    0
+  ],
+  "source_Y_real_imag": [
+    0,
+    0.5
+  ],
+  "remove_auto": true,
+  "exact_source_I": 70.0,
+  "metric_domain": "centred circular sky masks",
+  "thresholds": {
+    "psf_relative_l2": 0.05,
+    "absolute_source_flux_fraction": 0.05,
+    "position_pixels": 1.0
+  },
+  "layout_rules": {
+    "compact": "8 nearest to all-ENU centroid in horizontal distance",
+    "spread": "first farthest from all-ENU centroid, then greedy maximin horizontal distance",
+    "random": "NumPy default_rng(9178), choice without replacement"
+  },
+  "gcf": {
+    "support": 2,
+    "oversample": 2,
+    "effective_area_m2": 25.0,
+    "correction": "upstream relative DC=1",
+    "notes": "fixed physical texture area; wavelength-matched scaling does not fix physical illumination"
+  },
+  "records": [
+    {
+      "layout": "compact",
+      "slots": [
+        33,
+        13,
+        58,
+        18,
+        53,
+        43,
+        4,
+        12
+      ],
+      "station_ids": [
+        "Ant137",
+        "Ant120",
+        "Ant100",
+        "Ant152",
+        "Ant119",
+        "Ant151",
+        "Ant136",
+        "Ant121"
+      ],
+      "condition": "low_fixed_m",
+      "rf_hz": 159375000.0,
+      "metre_scale": 1.0,
+      "max_baseline_m": 6.564187459236672,
+      "max_baseline_in_wavelengths": 3.4896387430661937,
+      "xy_span_grid_cells": [
+        3.0929522249689145,
+        3.331648606717118
+      ],
+      "methods": {
+        "fx_3d": {
+          "admitted": true,
+          "source_I": 70.0,
+          "source_flux_bias": 0.0,
+          "fields": [
+            {
+              "radius_deg": 10.0,
+              "valid_pixels": 385,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 4.878754665301763e-08,
+              "max_abs_I_over_source_peak": 9.175523700832855e-08,
+              "within_assumed_limits": true
+            },
+            {
+              "radius_deg": 25.0,
+              "valid_pixels": 2305,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 5.7303374624199464e-08,
+              "max_abs_I_over_source_peak": 9.175523700832855e-08,
+              "within_assumed_limits": true
+            }
+          ]
+        },
+        "moff_bilinear": {
+          "admitted": true,
+          "source_I": 66.8636417388916,
+          "source_flux_bias": -0.04480511801583431,
+          "fields": [
+            {
+              "radius_deg": 10.0,
+              "valid_pixels": 385,
+              "peak_offset_xy_bins": [
+                3,
+                -3
+              ],
+              "peak_error_pixels": 1.0,
+              "psf_I_relative_l2": 0.09252221347498953,
+              "max_abs_I_over_source_peak": 0.1300433157583214,
+              "within_assumed_limits": false
+            },
+            {
+              "radius_deg": 25.0,
+              "valid_pixels": 2305,
+              "peak_offset_xy_bins": [
+                3,
+                -3
+              ],
+              "peak_error_pixels": 1.0,
+              "psf_I_relative_l2": 0.20100165295014022,
+              "max_abs_I_over_source_peak": 0.1300433157583214,
+              "within_assumed_limits": false
+            }
+          ]
+        },
+        "moff_epic": {
+          "admitted": true,
+          "source_I": 70.11632919311523,
+          "source_flux_bias": 0.0016618456159318562,
+          "fields": [
+            {
+              "radius_deg": 10.0,
+              "valid_pixels": 385,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 0.062204808422938754,
+              "max_abs_I_over_source_peak": 0.0912079948374397,
+              "within_assumed_limits": false
+            },
+            {
+              "radius_deg": 25.0,
+              "valid_pixels": 2305,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 0.3508002710711279,
+              "max_abs_I_over_source_peak": 0.32183106206306905,
+              "within_assumed_limits": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "layout": "compact",
+      "slots": [
+        33,
+        13,
+        58,
+        18,
+        53,
+        43,
+        4,
+        12
+      ],
+      "station_ids": [
+        "Ant137",
+        "Ant120",
+        "Ant100",
+        "Ant152",
+        "Ant119",
+        "Ant151",
+        "Ant136",
+        "Ant121"
+      ],
+      "condition": "high_fixed_m",
+      "rf_hz": 1575420000.0,
+      "metre_scale": 1.0,
+      "max_baseline_m": 6.564187459236672,
+      "max_baseline_in_wavelengths": 34.49503792063587,
+      "xy_span_grid_cells": [
+        30.57379635614449,
+        32.93330728153275
+      ],
+      "methods": {
+        "fx_3d": {
+          "admitted": true,
+          "source_I": 70.0,
+          "source_flux_bias": 0.0,
+          "fields": [
+            {
+              "radius_deg": 10.0,
+              "valid_pixels": 385,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 6.687183975140153e-08,
+              "max_abs_I_over_source_peak": 5.544881186584202e-08,
+              "within_assumed_limits": true
+            },
+            {
+              "radius_deg": 25.0,
+              "valid_pixels": 2305,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 6.93185606872129e-08,
+              "max_abs_I_over_source_peak": 7.336143710290344e-08,
+              "within_assumed_limits": true
+            }
+          ]
+        },
+        "moff_bilinear": {
+          "admitted": true,
+          "source_I": 67.34008312225342,
+          "source_flux_bias": -0.03799881253923687,
+          "fields": [
+            {
+              "radius_deg": 10.0,
+              "valid_pixels": 385,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 0.12070781572538876,
+              "max_abs_I_over_source_peak": 0.09601014462214431,
+              "within_assumed_limits": false
+            },
+            {
+              "radius_deg": 25.0,
+              "valid_pixels": 2305,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 0.4952964649963861,
+              "max_abs_I_over_source_peak": 0.6629237494656219,
+              "within_assumed_limits": false
+            }
+          ]
+        },
+        "moff_epic": {
+          "admitted": true,
+          "source_I": 69.4156551361084,
+          "source_flux_bias": -0.00834778376987999,
+          "fields": [
+            {
+              "radius_deg": 10.0,
+              "valid_pixels": 385,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 0.3062102633560838,
+              "max_abs_I_over_source_peak": 0.21018049802234354,
+              "within_assumed_limits": false
+            },
+            {
+              "radius_deg": 25.0,
+              "valid_pixels": 2305,
+              "peak_offset_xy_bins": [
+                24,
+                -12
+              ],
+              "peak_error_pixels": 21.93171219946131,
+              "psf_I_relative_l2": 0.8530602028690518,
+              "max_abs_I_over_source_peak": 0.7299448475702714,
+              "within_assumed_limits": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "layout": "compact",
+      "slots": [
+        33,
+        13,
+        58,
+        18,
+        53,
+        43,
+        4,
+        12
+      ],
+      "station_ids": [
+        "Ant137",
+        "Ant120",
+        "Ant100",
+        "Ant152",
+        "Ant119",
+        "Ant151",
+        "Ant136",
+        "Ant121"
+      ],
+      "condition": "high_fixed_Dlambda",
+      "rf_hz": 1575420000.0,
+      "metre_scale": 0.1011634992573409,
+      "max_baseline_m": 0.6640561731575355,
+      "max_baseline_in_wavelengths": 3.4896387430661937,
+      "xy_span_grid_cells": [
+        3.0929522249689154,
+        3.331648606717118
+      ],
+      "methods": {
+        "fx_3d": {
+          "admitted": true,
+          "source_I": 70.0,
+          "source_flux_bias": 0.0,
+          "fields": [
+            {
+              "radius_deg": 10.0,
+              "valid_pixels": 385,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 4.8787546660044535e-08,
+              "max_abs_I_over_source_peak": 9.175523700832855e-08,
+              "within_assumed_limits": true
+            },
+            {
+              "radius_deg": 25.0,
+              "valid_pixels": 2305,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 5.730337464644474e-08,
+              "max_abs_I_over_source_peak": 9.175523700832855e-08,
+              "within_assumed_limits": true
+            }
+          ]
+        },
+        "moff_bilinear": {
+          "admitted": true,
+          "source_I": 66.8636417388916,
+          "source_flux_bias": -0.04480511801583431,
+          "fields": [
+            {
+              "radius_deg": 10.0,
+              "valid_pixels": 385,
+              "peak_offset_xy_bins": [
+                3,
+                -3
+              ],
+              "peak_error_pixels": 1.0,
+              "psf_I_relative_l2": 0.09252221347498935,
+              "max_abs_I_over_source_peak": 0.1300433157583209,
+              "within_assumed_limits": false
+            },
+            {
+              "radius_deg": 25.0,
+              "valid_pixels": 2305,
+              "peak_offset_xy_bins": [
+                3,
+                -3
+              ],
+              "peak_error_pixels": 1.0,
+              "psf_I_relative_l2": 0.20100165295014014,
+              "max_abs_I_over_source_peak": 0.1300433157583209,
+              "within_assumed_limits": false
+            }
+          ]
+        },
+        "moff_epic": {
+          "admitted": true,
+          "source_I": 69.81162071228027,
+          "source_flux_bias": -0.0026911326817103953,
+          "fields": [
+            {
+              "radius_deg": 10.0,
+              "valid_pixels": 385,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 0.07647730471388121,
+              "max_abs_I_over_source_peak": 0.11205769988989722,
+              "within_assumed_limits": false
+            },
+            {
+              "radius_deg": 25.0,
+              "valid_pixels": 2305,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 0.5123187591873501,
+              "max_abs_I_over_source_peak": 0.4504605967803205,
+              "within_assumed_limits": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "layout": "spread",
+      "slots": [
+        74,
+        173,
+        209,
+        125,
+        58,
+        240,
+        150,
+        97
+      ],
+      "station_ids": [
+        "Ant025",
+        "Ant235",
+        "Ant041",
+        "Ant193",
+        "Ant100",
+        "Ant002",
+        "Ant253",
+        "Ant093"
+      ],
+      "condition": "low_fixed_m",
+      "rf_hz": 159375000.0,
+      "metre_scale": 1.0,
+      "max_baseline_m": 37.85810283149434,
+      "max_baseline_in_wavelengths": 20.126040458193952,
+      "xy_span_grid_cells": [
+        19.24615837066855,
+        17.182418161433535
+      ],
+      "methods": {
+        "fx_3d": {
+          "admitted": true,
+          "source_I": 70.0,
+          "source_flux_bias": 0.0,
+          "fields": [
+            {
+              "radius_deg": 10.0,
+              "valid_pixels": 385,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 6.41709444539691e-08,
+              "max_abs_I_over_source_peak": 5.700487457309984e-08,
+              "within_assumed_limits": true
+            },
+            {
+              "radius_deg": 25.0,
+              "valid_pixels": 2305,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 7.082159013747361e-08,
+              "max_abs_I_over_source_peak": 6.513705151129606e-08,
+              "within_assumed_limits": true
+            }
+          ]
+        },
+        "moff_bilinear": {
+          "admitted": true,
+          "source_I": 67.8109073638916,
+          "source_flux_bias": -0.03127275194440571,
+          "fields": [
+            {
+              "radius_deg": 10.0,
+              "valid_pixels": 385,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 0.07933052399208783,
+              "max_abs_I_over_source_peak": 0.07205057750270488,
+              "within_assumed_limits": false
+            },
+            {
+              "radius_deg": 25.0,
+              "valid_pixels": 2305,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 0.3842688376382159,
+              "max_abs_I_over_source_peak": 0.41055594313097804,
+              "within_assumed_limits": false
+            }
+          ]
+        },
+        "moff_epic": {
+          "admitted": true,
+          "source_I": 70.41335201263428,
+          "source_flux_bias": 0.005905028751918229,
+          "fields": [
+            {
+              "radius_deg": 10.0,
+              "valid_pixels": 385,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 0.13958897504976203,
+              "max_abs_I_over_source_peak": 0.09698397200439805,
+              "within_assumed_limits": false
+            },
+            {
+              "radius_deg": 25.0,
+              "valid_pixels": 2305,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 0.5051803644648233,
+              "max_abs_I_over_source_peak": 0.5162761021006574,
+              "within_assumed_limits": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "layout": "spread",
+      "slots": [
+        74,
+        173,
+        209,
+        125,
+        58,
+        240,
+        150,
+        97
+      ],
+      "station_ids": [
+        "Ant025",
+        "Ant235",
+        "Ant041",
+        "Ant193",
+        "Ant100",
+        "Ant002",
+        "Ant253",
+        "Ant093"
+      ],
+      "condition": "high_fixed_m",
+      "rf_hz": 1575420000.0,
+      "metre_scale": 1.0,
+      "max_baseline_m": 37.85810283149434,
+      "max_baseline_in_wavelengths": 198.94567315230063,
+      "xy_span_grid_cells": [
+        190.24804906866606,
+        169.84800137967446
+      ],
+      "methods": {
+        "fx_3d": {
+          "admitted": true,
+          "source_I": 70.0,
+          "source_flux_bias": 0.0,
+          "fields": [
+            {
+              "radius_deg": 10.0,
+              "valid_pixels": 385,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 6.893691406292708e-08,
+              "max_abs_I_over_source_peak": 6.663592009609991e-08,
+              "within_assumed_limits": true
+            },
+            {
+              "radius_deg": 25.0,
+              "valid_pixels": 2305,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 6.979157797001989e-08,
+              "max_abs_I_over_source_peak": 6.663592009609991e-08,
+              "within_assumed_limits": true
+            }
+          ]
+        },
+        "moff_bilinear": {
+          "admitted": false,
+          "reason": "array footprint exceeds the aperture grid"
+        },
+        "moff_epic": {
+          "admitted": false,
+          "reason": "one or more physical antenna stencils crosses aperture boundary"
+        }
+      }
+    },
+    {
+      "layout": "spread",
+      "slots": [
+        74,
+        173,
+        209,
+        125,
+        58,
+        240,
+        150,
+        97
+      ],
+      "station_ids": [
+        "Ant025",
+        "Ant235",
+        "Ant041",
+        "Ant193",
+        "Ant100",
+        "Ant002",
+        "Ant253",
+        "Ant093"
+      ],
+      "condition": "high_fixed_Dlambda",
+      "rf_hz": 1575420000.0,
+      "metre_scale": 0.1011634992573409,
+      "max_baseline_m": 3.829858157678213,
+      "max_baseline_in_wavelengths": 20.12604045819395,
+      "xy_span_grid_cells": [
+        19.24615837066855,
+        17.182418161433535
+      ],
+      "methods": {
+        "fx_3d": {
+          "admitted": true,
+          "source_I": 70.0,
+          "source_flux_bias": 0.0,
+          "fields": [
+            {
+              "radius_deg": 10.0,
+              "valid_pixels": 385,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 6.417094466894445e-08,
+              "max_abs_I_over_source_peak": 5.700487457309984e-08,
+              "within_assumed_limits": true
+            },
+            {
+              "radius_deg": 25.0,
+              "valid_pixels": 2305,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 7.08215905349582e-08,
+              "max_abs_I_over_source_peak": 6.513705222183879e-08,
+              "within_assumed_limits": true
+            }
+          ]
+        },
+        "moff_bilinear": {
+          "admitted": true,
+          "source_I": 67.8109073638916,
+          "source_flux_bias": -0.03127275194440571,
+          "fields": [
+            {
+              "radius_deg": 10.0,
+              "valid_pixels": 385,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 0.07933052399208787,
+              "max_abs_I_over_source_peak": 0.07205057750270519,
+              "within_assumed_limits": false
+            },
+            {
+              "radius_deg": 25.0,
+              "valid_pixels": 2305,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 0.384268837638216,
+              "max_abs_I_over_source_peak": 0.4105559431309785,
+              "within_assumed_limits": false
+            }
+          ]
+        },
+        "moff_epic": {
+          "admitted": true,
+          "source_I": 70.4296293258667,
+          "source_flux_bias": 0.006137561798095659,
+          "fields": [
+            {
+              "radius_deg": 10.0,
+              "valid_pixels": 385,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 0.1860049191886778,
+              "max_abs_I_over_source_peak": 0.13110402079982506,
+              "within_assumed_limits": false
+            },
+            {
+              "radius_deg": 25.0,
+              "valid_pixels": 2305,
+              "peak_offset_xy_bins": [
+                18,
+                19
+              ],
+              "peak_error_pixels": 26.076809620810597,
+              "psf_I_relative_l2": 0.6933908057644855,
+              "max_abs_I_over_source_peak": 0.812672030619771,
+              "within_assumed_limits": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "layout": "random",
+      "slots": [
+        198,
+        140,
+        92,
+        65,
+        135,
+        20,
+        23,
+        44
+      ],
+      "station_ids": [
+        "Ant144",
+        "Ant248",
+        "Ant089",
+        "Ant007",
+        "Ant249",
+        "Ant201",
+        "Ant188",
+        "Ant183"
+      ],
+      "condition": "low_fixed_m",
+      "rf_hz": 159375000.0,
+      "metre_scale": 1.0,
+      "max_baseline_m": 32.958865650989864,
+      "max_baseline_in_wavelengths": 17.521518880660132,
+      "xy_span_grid_cells": [
+        17.511489565224487,
+        14.250546122811402
+      ],
+      "methods": {
+        "fx_3d": {
+          "admitted": true,
+          "source_I": 70.0,
+          "source_flux_bias": 0.0,
+          "fields": [
+            {
+              "radius_deg": 10.0,
+              "valid_pixels": 385,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 6.22594914099174e-08,
+              "max_abs_I_over_source_peak": 6.651956547492383e-08,
+              "within_assumed_limits": true
+            },
+            {
+              "radius_deg": 25.0,
+              "valid_pixels": 2305,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 6.918710587428244e-08,
+              "max_abs_I_over_source_peak": 6.651956547492383e-08,
+              "within_assumed_limits": true
+            }
+          ]
+        },
+        "moff_bilinear": {
+          "admitted": true,
+          "source_I": 66.97473049163818,
+          "source_flux_bias": -0.043218135833740234,
+          "fields": [
+            {
+              "radius_deg": 10.0,
+              "valid_pixels": 385,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 0.09700514477700549,
+              "max_abs_I_over_source_peak": 0.0946010406466737,
+              "within_assumed_limits": false
+            },
+            {
+              "radius_deg": 25.0,
+              "valid_pixels": 2305,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 0.48193198056926373,
+              "max_abs_I_over_source_peak": 0.4312434700518232,
+              "within_assumed_limits": false
+            }
+          ]
+        },
+        "moff_epic": {
+          "admitted": true,
+          "source_I": 69.82656478881836,
+          "source_flux_bias": -0.0024776458740234375,
+          "fields": [
+            {
+              "radius_deg": 10.0,
+              "valid_pixels": 385,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 0.20550300892544482,
+              "max_abs_I_over_source_peak": 0.13626774077182974,
+              "within_assumed_limits": false
+            },
+            {
+              "radius_deg": 25.0,
+              "valid_pixels": 2305,
+              "peak_offset_xy_bins": [
+                0,
+                25
+              ],
+              "peak_error_pixels": 28.284271247461902,
+              "psf_I_relative_l2": 0.5770294798345293,
+              "max_abs_I_over_source_peak": 0.5082564407492981,
+              "within_assumed_limits": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "layout": "random",
+      "slots": [
+        198,
+        140,
+        92,
+        65,
+        135,
+        20,
+        23,
+        44
+      ],
+      "station_ids": [
+        "Ant144",
+        "Ant248",
+        "Ant089",
+        "Ant007",
+        "Ant249",
+        "Ant201",
+        "Ant188",
+        "Ant183"
+      ],
+      "condition": "high_fixed_m",
+      "rf_hz": 1575420000.0,
+      "metre_scale": 1.0,
+      "max_baseline_m": 32.958865650989864,
+      "max_baseline_in_wavelengths": 173.20000799980917,
+      "xy_span_grid_cells": [
+        173.10086833471973,
+        140.8664807705069
+      ],
+      "methods": {
+        "fx_3d": {
+          "admitted": true,
+          "source_I": 70.0,
+          "source_flux_bias": 0.0,
+          "fields": [
+            {
+              "radius_deg": 10.0,
+              "valid_pixels": 385,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 7.111322888956397e-08,
+              "max_abs_I_over_source_peak": 4.30040539559481e-08,
+              "within_assumed_limits": true
+            },
+            {
+              "radius_deg": 25.0,
+              "valid_pixels": 2305,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 7.567772839526752e-08,
+              "max_abs_I_over_source_peak": 6.043603032627029e-08,
+              "within_assumed_limits": true
+            }
+          ]
+        },
+        "moff_bilinear": {
+          "admitted": false,
+          "reason": "array footprint exceeds the aperture grid"
+        },
+        "moff_epic": {
+          "admitted": false,
+          "reason": "one or more physical antenna stencils crosses aperture boundary"
+        }
+      }
+    },
+    {
+      "layout": "random",
+      "slots": [
+        198,
+        140,
+        92,
+        65,
+        135,
+        20,
+        23,
+        44
+      ],
+      "station_ids": [
+        "Ant144",
+        "Ant248",
+        "Ant089",
+        "Ant007",
+        "Ant249",
+        "Ant201",
+        "Ant188",
+        "Ant183"
+      ],
+      "condition": "high_fixed_Dlambda",
+      "rf_hz": 1575420000.0,
+      "metre_scale": 0.1011634992573409,
+      "max_baseline_m": 3.334234180806712,
+      "max_baseline_in_wavelengths": 17.521518880660135,
+      "xy_span_grid_cells": [
+        17.511489565224487,
+        14.250546122811402
+      ],
+      "methods": {
+        "fx_3d": {
+          "admitted": true,
+          "source_I": 70.0,
+          "source_flux_bias": 0.0,
+          "fields": [
+            {
+              "radius_deg": 10.0,
+              "valid_pixels": 385,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 6.225949138155546e-08,
+              "max_abs_I_over_source_peak": 6.651956527191162e-08,
+              "within_assumed_limits": true
+            },
+            {
+              "radius_deg": 25.0,
+              "valid_pixels": 2305,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 6.918710558233901e-08,
+              "max_abs_I_over_source_peak": 6.651956527191162e-08,
+              "within_assumed_limits": true
+            }
+          ]
+        },
+        "moff_bilinear": {
+          "admitted": true,
+          "source_I": 66.97473049163818,
+          "source_flux_bias": -0.043218135833740234,
+          "fields": [
+            {
+              "radius_deg": 10.0,
+              "valid_pixels": 385,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 0.09700514477700561,
+              "max_abs_I_over_source_peak": 0.0946010406466742,
+              "within_assumed_limits": false
+            },
+            {
+              "radius_deg": 25.0,
+              "valid_pixels": 2305,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 0.4819319805692638,
+              "max_abs_I_over_source_peak": 0.43124347005182306,
+              "within_assumed_limits": false
+            }
+          ]
+        },
+        "moff_epic": {
+          "admitted": true,
+          "source_I": 69.46424102783203,
+          "source_flux_bias": -0.0076536996023995885,
+          "fields": [
+            {
+              "radius_deg": 10.0,
+              "valid_pixels": 385,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 0.2726729373022109,
+              "max_abs_I_over_source_peak": 0.17751718627833435,
+              "within_assumed_limits": false
+            },
+            {
+              "radius_deg": 25.0,
+              "valid_pixels": 2305,
+              "peak_offset_xy_bins": [
+                4,
+                -3
+              ],
+              "peak_error_pixels": 0.0,
+              "psf_I_relative_l2": 0.8331304283625224,
+              "max_abs_I_over_source_peak": 0.736809599645608,
+              "within_assumed_limits": false
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

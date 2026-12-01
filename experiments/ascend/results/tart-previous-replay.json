@@ -1,0 +1,23 @@
+{
+  "input_sha256": "89331260427320e8d4a1b0e5b74f96272a78bed37b40614b28260c2634015632",
+  "prior_sha256": "c683efc434e98e404f5dfab0a6da00b1c4aa7250232b1bd56af49febf00e3861",
+  "replay_sha256": "e1d884743706cfc193c843715e59370c8efc378550c1b37c807a3518222b0c53",
+  "arrays": {
+    "moff": {
+      "max_abs": 1.811981201171875e-05,
+      "peak_scaled": 2.2234373892669669e-07
+    },
+    "fx_3d": {
+      "max_abs": 0.0,
+      "peak_scaled": 0.0
+    },
+    "fx_matched": {
+      "max_abs": 0.0,
+      "peak_scaled": 0.0
+    },
+    "R_pre_mask_XX_YY_XY": {
+      "max_abs": 0.0,
+      "peak_scaled": 0.0
+    }
+  }
+}

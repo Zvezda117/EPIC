@@ -1,0 +1,19 @@
+{
+  "records": [
+    {
+      "backend": "moff",
+      "wall_s": 9.069356232881546,
+      "output_bytes": 105315,
+      "obs_s_per_wall_s": 0.015623600657152693
+    },
+    {
+      "backend": "fx",
+      "wall_s": 8.080008569173515,
+      "output_bytes": 72285,
+      "obs_s_per_wall_s": 0.017536615065062208
+    }
+  ],
+  "input_bytes": 16801842,
+  "observation_seconds": 0.141696,
+  "timing": "single fresh process per path, shared node, filesystem cache uncontrolled; includes imports, setup, NPZ read and write"
+}
