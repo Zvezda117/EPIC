@@ -4,7 +4,7 @@
 
 Run EPIC/MOFF and covariance-based three-dimensional FX on the same calibrated, channelized voltages. Both backends accept an explicit RF table in Hz. The CLI returns centred dirty images in XX, YY, real XY and imaginary XY order. Device tests cover Ascend 910C, public AAVS2 and TART station voltages, ATA X-band and DiFX S/X correlations.
 
-- [实验结论、限制与复现入口（中文）](experiments/ascend/RESULTS.md)
+- [实验结论、限制与复现入口（中文）](experiments/ascend/RESULTS.md) · [Word 报告](experiments/ascend/Ascend-EPIC-FX-Report-zh.docx)
 - [AAVS2 voltage, external UVFITS, and solar calibration replay](experiments/ascend/AAVS2.md)
 - [EPIC aperture and native CANN SiP setup](src/ascend/EPIC_APERTURE.md)
 
