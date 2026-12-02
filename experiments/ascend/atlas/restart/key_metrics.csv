@@ -1,0 +1,135 @@
+case,key,plane,reference,reference_file,shape,dtype,ref_dtype,n_values,ref_value,output_value,mismatched,max_abs,rms_abs,ref_peak,relative_l2,max_allowed_fraction,criterion,passed
+historical,moff,XX,cpu_fp64,cpu-reference-bilinear.npz,64x64,float32,float64,4096,,,4095,2.782885214713815e-05,5.6364824663999925e-06,81.49460158309158,5.037683601941997e-07,0.007676349996518674,fp64_per_element,True
+historical,moff,YY,cpu_fp64,cpu-reference-bilinear.npz,64x64,float32,float64,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+historical,moff,ReXY,cpu_fp64,cpu-reference-bilinear.npz,64x64,float32,float64,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+historical,moff,ImXY,cpu_fp64,cpu-reference-bilinear.npz,64x64,float32,float64,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+historical,moff,XX,history_910c,tart_910c.npz,64x64,float32,float32,4096,,,0,0.0,0.0,81.49459075927734,0.0,0.0,history_per_element,True
+historical,moff,YY,history_910c,tart_910c.npz,64x64,float32,float32,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+historical,moff,ReXY,history_910c,tart_910c.npz,64x64,float32,float32,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+historical,moff,ImXY,history_910c,tart_910c.npz,64x64,float32,float32,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+historical,fx_matched,XX,cpu_fp64,cpu-reference-bilinear.npz,64x64,float32,float64,4096,,,4095,5.824270516541219e-06,8.514086767742158e-07,81.49460158309158,7.609581960211538e-08,0.0012852414882761612,fp64_per_element,True
+historical,fx_matched,YY,cpu_fp64,cpu-reference-bilinear.npz,64x64,float32,float64,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+historical,fx_matched,ReXY,cpu_fp64,cpu-reference-bilinear.npz,64x64,float32,float64,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+historical,fx_matched,ImXY,cpu_fp64,cpu-reference-bilinear.npz,64x64,float32,float64,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+historical,fx_matched,XX,history_910c,tart_910c.npz,64x64,float32,float32,4096,,,0,0.0,0.0,81.49459838867188,0.0,0.0,history_per_element,True
+historical,fx_matched,YY,history_910c,tart_910c.npz,64x64,float32,float32,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+historical,fx_matched,ReXY,history_910c,tart_910c.npz,64x64,float32,float32,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+historical,fx_matched,ImXY,history_910c,tart_910c.npz,64x64,float32,float32,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+historical,fx_3d,XX,cpu_fp64,cpu-reference-bilinear.npz,64x64,float32,float64,4096,,,4095,1.1103012838020732e-05,1.7226731249188041e-06,120.40860549365202,7.441253374463464e-08,0.001406796957258667,fp64_per_element,True
+historical,fx_3d,YY,cpu_fp64,cpu-reference-bilinear.npz,64x64,float32,float64,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+historical,fx_3d,ReXY,cpu_fp64,cpu-reference-bilinear.npz,64x64,float32,float64,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+historical,fx_3d,ImXY,cpu_fp64,cpu-reference-bilinear.npz,64x64,float32,float64,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+historical,fx_3d,XX,history_910c,tart_910c.npz,64x64,float32,float32,4096,,,0,0.0,0.0,120.40859985351562,0.0,0.0,history_per_element,True
+historical,fx_3d,YY,history_910c,tart_910c.npz,64x64,float32,float32,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+historical,fx_3d,ReXY,history_910c,tart_910c.npz,64x64,float32,float32,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+historical,fx_3d,ImXY,history_910c,tart_910c.npz,64x64,float32,float32,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+historical,R_pre_mask_XX_YY_XY,XX,cpu_fp64,cpu-reference-bilinear.npz,24x24,complex64,complex128,576,,,0,0.0,0.0,9.1612548828125,0.0,0.0,fp64_per_element,True
+historical,R_pre_mask_XX_YY_XY,YY,cpu_fp64,cpu-reference-bilinear.npz,24x24,complex64,complex128,576,,,0,0.0,0.0,0.0,,,exact_zero,True
+historical,R_pre_mask_XX_YY_XY,XY,cpu_fp64,cpu-reference-bilinear.npz,24x24,complex64,complex128,576,,,0,0.0,0.0,0.0,,,exact_zero,True
+historical,R_pre_mask_XX_YY_XY,XX,history_910c,tart_910c.npz,24x24,complex64,complex64,576,,,0,0.0,0.0,9.1612548828125,0.0,0.0,history_per_element,True
+historical,R_pre_mask_XX_YY_XY,YY,history_910c,tart_910c.npz,24x24,complex64,complex64,576,,,0,0.0,0.0,0.0,,,exact_zero,True
+historical,R_pre_mask_XX_YY_XY,XY,history_910c,tart_910c.npz,24x24,complex64,complex64,576,,,0,0.0,0.0,0.0,,,exact_zero,True
+historical,direction_cosine_axis,all,input_or_setting,input.npz + run settings,64,float64,float64,64,,,0,0.0,0.0,1.0,0.0,,exact,True
+historical,direction_cosine_axis,all,history_910c,tart_910c.npz,64,float64,float64,64,,,0,0.0,0.0,1.0,0.0,,exact,True
+historical,valid_sky,all,input_or_setting,input.npz + run settings,64x64,bool,bool,4096,3207/4096 true,3207/4096 true,0,,,,,,exact,True
+historical,valid_sky,all,history_910c,tart_910c.npz,64x64,bool,bool,4096,3207/4096 true,3207/4096 true,0,,,,,,exact,True
+historical,freq_hz,all,input_or_setting,input.npz + run settings,1,float64,float64,1,[1575420000.0],[1575420000.0],0,0.0,0.0,1575420000.0,0.0,,exact,True
+historical,freq_hz,all,history_910c,tart_910c.npz,1,float64,float64,1,[1575420000.0],[1575420000.0],0,0.0,0.0,1575420000.0,0.0,,exact,True
+historical,spacing_lambda,all,input_or_setting,input.npz + run settings,scalar,float64,float64,1,0.5,0.5,0,0.0,0.0,0.5,0.0,,exact,True
+historical,spacing_lambda,all,history_910c,tart_910c.npz,scalar,float64,float64,1,0.5,0.5,0,0.0,0.0,0.5,0.0,,exact,True
+historical,remove_auto,all,input_or_setting,input.npz + run settings,scalar,bool,bool,1,True,True,0,,,,,,exact,True
+historical,remove_auto,all,history_910c,tart_910c.npz,scalar,bool,bool,1,True,True,0,,,,,,exact,True
+historical,products,all,input_or_setting,input.npz + run settings,4,str128,str128,4,"['XX', 'YY', 'ReXY', 'ImXY']","['XX', 'YY', 'ReXY', 'ImXY']",0,,,,,,exact,True
+historical,products,all,history_910c,tart_910c.npz,4,str128,str128,4,"['XX', 'YY', 'ReXY', 'ImXY']","['XX', 'YY', 'ReXY', 'ImXY']",0,,,,,,exact,True
+published,moff,XX,cpu_fp64,cpu-reference-bilinear.npz,64x64,float32,float64,4096,,,4096,2.782885214713815e-05,5.248218709135484e-06,81.49460158309158,4.690667537426664e-07,0.0067621953429318265,fp64_per_element,True
+published,moff,YY,cpu_fp64,cpu-reference-bilinear.npz,64x64,float32,float64,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+published,moff,ReXY,cpu_fp64,cpu-reference-bilinear.npz,64x64,float32,float64,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+published,moff,ImXY,cpu_fp64,cpu-reference-bilinear.npz,64x64,float32,float64,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+published,moff,XX,history_910c,archive-current-bilinear.npz,64x64,float32,float32,4096,,,0,0.0,0.0,81.49458312988281,0.0,0.0,history_per_element,True
+published,moff,YY,history_910c,archive-current-bilinear.npz,64x64,float32,float32,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+published,moff,ReXY,history_910c,archive-current-bilinear.npz,64x64,float32,float32,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+published,moff,ImXY,history_910c,archive-current-bilinear.npz,64x64,float32,float32,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+published,fx_3d,XX,cpu_fp64,cpu-reference-bilinear.npz,64x64,float32,float64,4096,,,4095,1.1103012838020732e-05,1.7226731249188041e-06,120.40860549365202,7.441253374463464e-08,0.001406796957258667,fp64_per_element,True
+published,fx_3d,YY,cpu_fp64,cpu-reference-bilinear.npz,64x64,float32,float64,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+published,fx_3d,ReXY,cpu_fp64,cpu-reference-bilinear.npz,64x64,float32,float64,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+published,fx_3d,ImXY,cpu_fp64,cpu-reference-bilinear.npz,64x64,float32,float64,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+published,fx_3d,XX,history_910c,archive-current-bilinear.npz,64x64,float32,float32,4096,,,0,0.0,0.0,120.40859985351562,0.0,0.0,history_per_element,True
+published,fx_3d,YY,history_910c,archive-current-bilinear.npz,64x64,float32,float32,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+published,fx_3d,ReXY,history_910c,archive-current-bilinear.npz,64x64,float32,float32,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+published,fx_3d,ImXY,history_910c,archive-current-bilinear.npz,64x64,float32,float32,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+published,fx_matched,XX,cpu_fp64,cpu-reference-bilinear.npz,64x64,float32,float64,4096,,,4095,5.824270516541219e-06,8.514086767742158e-07,81.49460158309158,7.609581960211538e-08,0.0012852414882761612,fp64_per_element,True
+published,fx_matched,YY,cpu_fp64,cpu-reference-bilinear.npz,64x64,float32,float64,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+published,fx_matched,ReXY,cpu_fp64,cpu-reference-bilinear.npz,64x64,float32,float64,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+published,fx_matched,ImXY,cpu_fp64,cpu-reference-bilinear.npz,64x64,float32,float64,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+published,fx_matched,XX,history_910c,archive-current-bilinear.npz,64x64,float32,float32,4096,,,0,0.0,0.0,81.49459838867188,0.0,0.0,history_per_element,True
+published,fx_matched,YY,history_910c,archive-current-bilinear.npz,64x64,float32,float32,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+published,fx_matched,ReXY,history_910c,archive-current-bilinear.npz,64x64,float32,float32,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+published,fx_matched,ImXY,history_910c,archive-current-bilinear.npz,64x64,float32,float32,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+published,R_pre_mask_XX_YY_XY,XX,cpu_fp64,cpu-reference-bilinear.npz,24x24,complex64,complex128,576,,,0,0.0,0.0,9.1612548828125,0.0,0.0,fp64_per_element,True
+published,R_pre_mask_XX_YY_XY,YY,cpu_fp64,cpu-reference-bilinear.npz,24x24,complex64,complex128,576,,,0,0.0,0.0,0.0,,,exact_zero,True
+published,R_pre_mask_XX_YY_XY,XY,cpu_fp64,cpu-reference-bilinear.npz,24x24,complex64,complex128,576,,,0,0.0,0.0,0.0,,,exact_zero,True
+published,R_pre_mask_XX_YY_XY,XX,history_910c,archive-current-bilinear.npz,24x24,complex64,complex64,576,,,0,0.0,0.0,9.1612548828125,0.0,0.0,history_per_element,True
+published,R_pre_mask_XX_YY_XY,YY,history_910c,archive-current-bilinear.npz,24x24,complex64,complex64,576,,,0,0.0,0.0,0.0,,,exact_zero,True
+published,R_pre_mask_XX_YY_XY,XY,history_910c,archive-current-bilinear.npz,24x24,complex64,complex64,576,,,0,0.0,0.0,0.0,,,exact_zero,True
+published,direction_cosine_axis,all,input_or_setting,input.npz + run settings,64,float64,float64,64,,,0,0.0,0.0,1.0,0.0,,exact,True
+published,direction_cosine_axis,all,history_910c,archive-current-bilinear.npz,64,float64,float64,64,,,0,0.0,0.0,1.0,0.0,,exact,True
+published,valid_sky,all,input_or_setting,input.npz + run settings,64x64,bool,bool,4096,3207/4096 true,3207/4096 true,0,,,,,,exact,True
+published,valid_sky,all,history_910c,archive-current-bilinear.npz,64x64,bool,bool,4096,3207/4096 true,3207/4096 true,0,,,,,,exact,True
+published,freq_hz,all,input_or_setting,input.npz + run settings,1,float64,float64,1,[1575420000.0],[1575420000.0],0,0.0,0.0,1575420000.0,0.0,,exact,True
+published,freq_hz,all,history_910c,archive-current-bilinear.npz,1,float64,float64,1,[1575420000.0],[1575420000.0],0,0.0,0.0,1575420000.0,0.0,,exact,True
+published,aperture,all,input_or_setting,input.npz + run settings,scalar,str256,str256,1,bilinear,bilinear,0,,,,,,exact,True
+published,aperture,all,history_910c,archive-current-bilinear.npz,scalar,str256,str256,1,bilinear,bilinear,0,,,,,,exact,True
+published,compact_grid,all,input_or_setting,input.npz + run settings,scalar,bool,bool,1,False,False,0,,,,,,exact,True
+published,spacing_lambda,all,input_or_setting,input.npz + run settings,scalar,float64,float64,1,0.5,0.5,0,0.0,0.0,0.5,0.0,,exact,True
+published,spacing_lambda,all,history_910c,archive-current-bilinear.npz,scalar,float64,float64,1,0.5,0.5,0,0.0,0.0,0.5,0.0,,exact,True
+published,remove_auto,all,input_or_setting,input.npz + run settings,scalar,bool,bool,1,True,True,0,,,,,,exact,True
+published,remove_auto,all,history_910c,archive-current-bilinear.npz,scalar,bool,bool,1,True,True,0,,,,,,exact,True
+published,products,all,input_or_setting,input.npz + run settings,4,str128,str128,4,"['XX', 'YY', 'ReXY', 'ImXY']","['XX', 'YY', 'ReXY', 'ImXY']",0,,,,,,exact,True
+published,products,all,history_910c,archive-current-bilinear.npz,4,str128,str128,4,"['XX', 'YY', 'ReXY', 'ImXY']","['XX', 'YY', 'ReXY', 'ImXY']",0,,,,,,exact,True
+epic_native,moff,XX,cpu_fp64,cpu-reference-epic.npz,64x64,float32,float64,4096,,,3968,0.000179107262741951,1.598451015195961e-05,228.33516433617007,4.3220422055387085e-07,0.01786409406290717,fp64_per_element,True
+epic_native,moff,YY,cpu_fp64,cpu-reference-epic.npz,64x64,float32,float64,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+epic_native,moff,ReXY,cpu_fp64,cpu-reference-epic.npz,64x64,float32,float64,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+epic_native,moff,ImXY,cpu_fp64,cpu-reference-epic.npz,64x64,float32,float64,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+epic_native,moff,XX,history_910c,archive-npu-epic.npz,64x64,float32,float32,4096,,,3353,4.57763671875e-05,1.0453876630742755e-05,228.33517456054688,2.826617570842477e-07,0.0044043853890834055,history_per_element,True
+epic_native,moff,YY,history_910c,archive-npu-epic.npz,64x64,float32,float32,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+epic_native,moff,ReXY,history_910c,archive-npu-epic.npz,64x64,float32,float32,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+epic_native,moff,ImXY,history_910c,archive-npu-epic.npz,64x64,float32,float32,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+epic_native,fx_3d,XX,cpu_fp64,cpu-reference-epic.npz,64x64,float32,float64,4096,,,4095,1.1103012838020732e-05,1.7226731249188041e-06,120.40860549365202,7.441253374463464e-08,0.001406796957258667,fp64_per_element,True
+epic_native,fx_3d,YY,cpu_fp64,cpu-reference-epic.npz,64x64,float32,float64,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+epic_native,fx_3d,ReXY,cpu_fp64,cpu-reference-epic.npz,64x64,float32,float64,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+epic_native,fx_3d,ImXY,cpu_fp64,cpu-reference-epic.npz,64x64,float32,float64,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+epic_native,fx_3d,XX,history_910c,archive-npu-epic.npz,64x64,float32,float32,4096,,,0,0.0,0.0,120.40859985351562,0.0,0.0,history_per_element,True
+epic_native,fx_3d,YY,history_910c,archive-npu-epic.npz,64x64,float32,float32,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+epic_native,fx_3d,ReXY,history_910c,archive-npu-epic.npz,64x64,float32,float32,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+epic_native,fx_3d,ImXY,history_910c,archive-npu-epic.npz,64x64,float32,float32,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+epic_native,fx_matched,XX,cpu_fp64,cpu-reference-epic.npz,64x64,float32,float64,4096,,,3968,2.63805840461373e-05,3.238733298132156e-06,228.33516433617007,8.757191727451647e-08,0.0017941181897002485,fp64_per_element,True
+epic_native,fx_matched,YY,cpu_fp64,cpu-reference-epic.npz,64x64,float32,float64,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+epic_native,fx_matched,ReXY,cpu_fp64,cpu-reference-epic.npz,64x64,float32,float64,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+epic_native,fx_matched,ImXY,cpu_fp64,cpu-reference-epic.npz,64x64,float32,float64,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+epic_native,fx_matched,XX,history_910c,archive-npu-epic.npz,64x64,float32,float32,4096,,,0,0.0,0.0,228.3351593017578,0.0,0.0,history_per_element,True
+epic_native,fx_matched,YY,history_910c,archive-npu-epic.npz,64x64,float32,float32,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+epic_native,fx_matched,ReXY,history_910c,archive-npu-epic.npz,64x64,float32,float32,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+epic_native,fx_matched,ImXY,history_910c,archive-npu-epic.npz,64x64,float32,float32,4096,,,0,0.0,0.0,0.0,,,exact_zero,True
+epic_native,power_correction,all,cpu_fp64,cpu-reference-epic.npz,1x64x64,float64,float64,4096,,,0,0.0,0.0,627005.1166441609,0.0,,exact,True
+epic_native,power_correction,all,history_910c,archive-npu-epic.npz,1x64x64,float64,float64,4096,,,0,0.0,0.0,627005.1166441609,0.0,,exact,True
+epic_native,R_pre_mask_XX_YY_XY,XX,cpu_fp64,cpu-reference-epic.npz,24x24,complex64,complex128,576,,,0,0.0,0.0,9.1612548828125,0.0,0.0,fp64_per_element,True
+epic_native,R_pre_mask_XX_YY_XY,YY,cpu_fp64,cpu-reference-epic.npz,24x24,complex64,complex128,576,,,0,0.0,0.0,0.0,,,exact_zero,True
+epic_native,R_pre_mask_XX_YY_XY,XY,cpu_fp64,cpu-reference-epic.npz,24x24,complex64,complex128,576,,,0,0.0,0.0,0.0,,,exact_zero,True
+epic_native,R_pre_mask_XX_YY_XY,XX,history_910c,archive-npu-epic.npz,24x24,complex64,complex64,576,,,0,0.0,0.0,9.1612548828125,0.0,0.0,history_per_element,True
+epic_native,R_pre_mask_XX_YY_XY,YY,history_910c,archive-npu-epic.npz,24x24,complex64,complex64,576,,,0,0.0,0.0,0.0,,,exact_zero,True
+epic_native,R_pre_mask_XX_YY_XY,XY,history_910c,archive-npu-epic.npz,24x24,complex64,complex64,576,,,0,0.0,0.0,0.0,,,exact_zero,True
+epic_native,direction_cosine_axis,all,input_or_setting,input.npz + run settings,64,float64,float64,64,,,0,0.0,0.0,1.0,0.0,,exact,True
+epic_native,direction_cosine_axis,all,history_910c,archive-npu-epic.npz,64,float64,float64,64,,,0,0.0,0.0,1.0,0.0,,exact,True
+epic_native,valid_sky,all,input_or_setting,input.npz + run settings,64x64,bool,bool,4096,3207/4096 true,3207/4096 true,0,,,,,,exact,True
+epic_native,valid_sky,all,history_910c,archive-npu-epic.npz,64x64,bool,bool,4096,3207/4096 true,3207/4096 true,0,,,,,,exact,True
+epic_native,freq_hz,all,input_or_setting,input.npz + run settings,1,float64,float64,1,[1575420000.0],[1575420000.0],0,0.0,0.0,1575420000.0,0.0,,exact,True
+epic_native,freq_hz,all,history_910c,archive-npu-epic.npz,1,float64,float64,1,[1575420000.0],[1575420000.0],0,0.0,0.0,1575420000.0,0.0,,exact,True
+epic_native,aperture,all,input_or_setting,input.npz + run settings,scalar,str128,str128,1,epic,epic,0,,,,,,exact,True
+epic_native,aperture,all,history_910c,archive-npu-epic.npz,scalar,str128,str128,1,epic,epic,0,,,,,,exact,True
+epic_native,compact_grid,all,input_or_setting,input.npz + run settings,scalar,bool,bool,1,True,True,0,,,,,,exact,True
+epic_native,spacing_lambda,all,input_or_setting,input.npz + run settings,scalar,float64,float64,1,0.5,0.5,0,0.0,0.0,0.5,0.0,,exact,True
+epic_native,spacing_lambda,all,history_910c,archive-npu-epic.npz,scalar,float64,float64,1,0.5,0.5,0,0.0,0.0,0.5,0.0,,exact,True
+epic_native,remove_auto,all,input_or_setting,input.npz + run settings,scalar,bool,bool,1,True,True,0,,,,,,exact,True
+epic_native,remove_auto,all,history_910c,archive-npu-epic.npz,scalar,bool,bool,1,True,True,0,,,,,,exact,True
+epic_native,products,all,input_or_setting,input.npz + run settings,4,str128,str128,4,"['XX', 'YY', 'ReXY', 'ImXY']","['XX', 'YY', 'ReXY', 'ImXY']",0,,,,,,exact,True
+epic_native,products,all,history_910c,archive-npu-epic.npz,4,str128,str128,4,"['XX', 'YY', 'ReXY', 'ImXY']","['XX', 'YY', 'ReXY', 'ImXY']",0,,,,,,exact,True

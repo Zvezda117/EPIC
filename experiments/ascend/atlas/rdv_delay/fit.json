@@ -1,0 +1,28 @@
+{
+  "starts": 17,
+  "largest_parameter_displacement_across_starts_ps": 1.150709739050626e-06,
+  "max_absolute_gradient_at_primary": 9.61576044195915e-10,
+  "input_sha256": {
+    "npu_all_cells.npz": "5bf5bd190f5c42c03422a8bc1c30d8351ee39d622547963b1bc7e50501dea348",
+    "all_cells.npz": "1fee7c892c5953b3c57df0276b0a40dda2ef9c5d4c59a1559ea9032e385a1cf1"
+  },
+  "mjd": 54656,
+  "polarization": "RR",
+  "excluded_center_sod": 75015,
+  "fit_centers_sod": [
+    75017,
+    75019,
+    75021,
+    75023,
+    75025
+  ],
+  "holdout_centers_sod": [
+    75027,
+    75029,
+    75031,
+    75033,
+    75035
+  ],
+  "phase_convention": "NPU times exp(+2 pi i RF_Hz (d_i-d_j) 1e-12), d in ps",
+  "bound_ps_per_station": 50
+}

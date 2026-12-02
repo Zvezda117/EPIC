@@ -1,0 +1,356 @@
+{
+  "timestamp_utc_probe": "Wed Dec  2 03:31:24 AM UTC 2026",
+  "device": {
+    "architecture": "aarch64",
+    "soc": "Ascend910_9362",
+    "logical_device": "npu:0",
+    "runtime_visible_device_count": 2,
+    "physical_inventory": [
+      {
+        "management_id": 1,
+        "chip_count": 2
+      }
+    ],
+    "toolkit_directory_basename": "cann-9.1.0",
+    "torch": "2.8.0+cpu",
+    "torch_npu": "2.8.0.post4",
+    "native_fft_runtime_warning": "torch_npu empty_like fell back to base tensor format (internal format disabled); process exited 0."
+  },
+  "published_commit": "e2546b5756f148831afc8d851c829f36f82547f3",
+  "source_tree": "80dae10ffd59f0e981444a14cc0bea92c447d9ec",
+  "archive_origin": {
+    "archive-current-bilinear.npz": "../../完整对照数据/tart/tart-comparisons.h5:/current_bilinear/device",
+    "archive-npu-epic.npz": "../../完整对照数据/tart/tart-comparisons.h5:/npu_epic/device",
+    "cpu-reference-bilinear.npz": "../../完整对照数据/tart/tart-comparisons.h5:/current_bilinear/reference",
+    "cpu-reference-epic.npz": "../../完整对照数据/tart/tart-comparisons.h5:/npu_epic/reference"
+  },
+  "input": {
+    "source": "../../tart_replay.npz",
+    "file": "input.npz",
+    "shape_T_C_N_pol": [
+      64,
+      1,
+      24,
+      2
+    ],
+    "archive_slice": "64 time samples [0:64], RF index 256 of 513",
+    "rf_hz": 1575420000,
+    "hand": "X measured; Y zero"
+  },
+  "comparison": {
+    "archived_science_criterion": "elementwise abs(diff) <= 4e-5*(plane_peak + abs(reference)); zero plane must remain exactly zero",
+    "cpu_criterion": "elementwise abs(diff) <= 4e-5*(max(1, plane_peak) + abs(reference)); zero image and covariance planes must remain exactly zero",
+    "metadata": "exact dtype, shape and values against archive, extra compact_grid bool recorded when present",
+    "population": "entire 64x64 grid including outside valid_sky and all 24x24 complex covariance entries",
+    "native_comparison": "Historical npu_epic group uses dense GCF and T16; new native FFT GCF run uses compact gridding and T64; both integrate the same 64 samples."
+  },
+  "cases": {
+    "historical-reboot": {
+      "command": "python historical_dual_imager.py --device npu:0 --backend both --input input.npz --size 64 --spacing 0.5 --remove-auto --save-vis --output historical-reboot.npz",
+      "exit_status": 0,
+      "archive": "../../tart_910c.npz",
+      "cpu_reference": "cpu-reference-bilinear.npz",
+      "archive_keys": {
+        "moff": {
+          "exact_values": true,
+          "exact_dtype": true,
+          "max_abs": 0.0,
+          "max_peak_scaled": 0.0,
+          "pass_criterion": true
+        },
+        "fx_matched": {
+          "exact_values": true,
+          "exact_dtype": true,
+          "max_abs": 0.0,
+          "max_peak_scaled": 0.0,
+          "pass_criterion": true
+        },
+        "fx_3d": {
+          "exact_values": true,
+          "exact_dtype": true,
+          "max_abs": 0.0,
+          "max_peak_scaled": 0.0,
+          "pass_criterion": true
+        },
+        "R_pre_mask_XX_YY_XY": {
+          "exact_values": true,
+          "exact_dtype": true,
+          "max_abs": 0.0,
+          "max_peak_scaled": 0.0,
+          "pass_criterion": true
+        },
+        "direction_cosine_axis": {
+          "exact_values": true,
+          "exact_dtype": true
+        },
+        "valid_sky": {
+          "exact_values": true,
+          "exact_dtype": true
+        },
+        "freq_hz": {
+          "exact_values": true,
+          "exact_dtype": true
+        },
+        "spacing_lambda": {
+          "exact_values": true,
+          "exact_dtype": true
+        },
+        "remove_auto": {
+          "exact_values": true,
+          "exact_dtype": true
+        },
+        "products": {
+          "exact_values": true,
+          "exact_dtype": true
+        }
+      },
+      "cpu_keys": {
+        "R_pre_mask_XX_YY_XY": {
+          "exact_values": true,
+          "max_abs": 0.0,
+          "max_peak_scaled": 0.0,
+          "pass_criterion": true
+        },
+        "fx_3d": {
+          "exact_values": false,
+          "max_abs": 1.1103012838020732e-05,
+          "max_peak_scaled": 9.221112388521173e-08,
+          "pass_criterion": true
+        },
+        "fx_matched": {
+          "exact_values": false,
+          "max_abs": 5.824270516541219e-06,
+          "max_peak_scaled": 7.146817584724082e-08,
+          "pass_criterion": true
+        },
+        "moff": {
+          "exact_values": false,
+          "max_abs": 2.782885214713815e-05,
+          "max_peak_scaled": 3.414809276509434e-07,
+          "pass_criterion": true
+        }
+      },
+      "extra_keys": {},
+      "missing_keys": []
+    },
+    "published-reboot": {
+      "command": "python published_dual_imager.py --device npu:0 --backend both --input input.npz --size 64 --spacing 0.5 --remove-auto --save-vis --aperture bilinear --fft butterfly --time-block 17 --metrics reference-errors.json --output published-reboot.npz",
+      "exit_status": 0,
+      "archive": "archive-current-bilinear.npz",
+      "cpu_reference": "cpu-reference-bilinear.npz",
+      "archive_keys": {
+        "R_pre_mask_XX_YY_XY": {
+          "exact_values": true,
+          "exact_dtype": true,
+          "max_abs": 0.0,
+          "max_peak_scaled": 0.0,
+          "pass_criterion": true
+        },
+        "aperture": {
+          "exact_values": true,
+          "exact_dtype": true
+        },
+        "direction_cosine_axis": {
+          "exact_values": true,
+          "exact_dtype": true
+        },
+        "freq_hz": {
+          "exact_values": true,
+          "exact_dtype": true
+        },
+        "fx_3d": {
+          "exact_values": true,
+          "exact_dtype": true,
+          "max_abs": 0.0,
+          "max_peak_scaled": 0.0,
+          "pass_criterion": true
+        },
+        "fx_matched": {
+          "exact_values": true,
+          "exact_dtype": true,
+          "max_abs": 0.0,
+          "max_peak_scaled": 0.0,
+          "pass_criterion": true
+        },
+        "moff": {
+          "exact_values": true,
+          "exact_dtype": true,
+          "max_abs": 0.0,
+          "max_peak_scaled": 0.0,
+          "pass_criterion": true
+        },
+        "products": {
+          "exact_values": true,
+          "exact_dtype": true
+        },
+        "remove_auto": {
+          "exact_values": true,
+          "exact_dtype": true
+        },
+        "spacing_lambda": {
+          "exact_values": true,
+          "exact_dtype": true
+        },
+        "valid_sky": {
+          "exact_values": true,
+          "exact_dtype": true
+        }
+      },
+      "cpu_keys": {
+        "R_pre_mask_XX_YY_XY": {
+          "exact_values": true,
+          "max_abs": 0.0,
+          "max_peak_scaled": 0.0,
+          "pass_criterion": true
+        },
+        "fx_3d": {
+          "exact_values": false,
+          "max_abs": 1.1103012838020732e-05,
+          "max_peak_scaled": 9.221112388521173e-08,
+          "pass_criterion": true
+        },
+        "fx_matched": {
+          "exact_values": false,
+          "max_abs": 5.824270516541219e-06,
+          "max_peak_scaled": 7.146817584724082e-08,
+          "pass_criterion": true
+        },
+        "moff": {
+          "exact_values": false,
+          "max_abs": 2.782885214713815e-05,
+          "max_peak_scaled": 3.414809276509434e-07,
+          "pass_criterion": true
+        }
+      },
+      "extra_keys": {
+        "compact_grid": false
+      },
+      "missing_keys": []
+    },
+    "epic-native-reboot": {
+      "command": "python src/ascend/dual_imager.py --input input.npz --device npu:0 --backend both --size 64 --spacing 0.5 --time-block 64 --aperture epic --fft asdsip --compact-grid --save-vis --remove-auto --skip-oracle --output epic-native-reboot.npz",
+      "exit_status": 0,
+      "archive": "archive-npu-epic.npz",
+      "cpu_reference": "cpu-reference-epic.npz",
+      "archive_keys": {
+        "R_pre_mask_XX_YY_XY": {
+          "exact_values": true,
+          "exact_dtype": true,
+          "max_abs": 0.0,
+          "max_peak_scaled": 0.0,
+          "pass_criterion": true
+        },
+        "aperture": {
+          "exact_values": true,
+          "exact_dtype": true
+        },
+        "direction_cosine_axis": {
+          "exact_values": true,
+          "exact_dtype": true
+        },
+        "freq_hz": {
+          "exact_values": true,
+          "exact_dtype": true
+        },
+        "fx_3d": {
+          "exact_values": true,
+          "exact_dtype": true,
+          "max_abs": 0.0,
+          "max_peak_scaled": 0.0,
+          "pass_criterion": true
+        },
+        "fx_matched": {
+          "exact_values": true,
+          "exact_dtype": true,
+          "max_abs": 0.0,
+          "max_peak_scaled": 0.0,
+          "pass_criterion": true
+        },
+        "moff": {
+          "exact_values": false,
+          "exact_dtype": true,
+          "max_abs": 4.57763671875e-05,
+          "max_peak_scaled": 2.004788236223396e-07,
+          "pass_criterion": true
+        },
+        "power_correction": {
+          "exact_values": true,
+          "exact_dtype": true,
+          "max_abs": 0.0,
+          "max_peak_scaled": 0.0,
+          "pass_criterion": true
+        },
+        "products": {
+          "exact_values": true,
+          "exact_dtype": true
+        },
+        "remove_auto": {
+          "exact_values": true,
+          "exact_dtype": true
+        },
+        "spacing_lambda": {
+          "exact_values": true,
+          "exact_dtype": true
+        },
+        "valid_sky": {
+          "exact_values": true,
+          "exact_dtype": true
+        }
+      },
+      "cpu_keys": {
+        "R_pre_mask_XX_YY_XY": {
+          "exact_values": true,
+          "max_abs": 0.0,
+          "max_peak_scaled": 0.0,
+          "pass_criterion": true
+        },
+        "fx_3d": {
+          "exact_values": false,
+          "max_abs": 1.1103012838020732e-05,
+          "max_peak_scaled": 9.221112388521173e-08,
+          "pass_criterion": true
+        },
+        "fx_matched": {
+          "exact_values": false,
+          "max_abs": 2.63805840461373e-05,
+          "max_peak_scaled": 1.1553447811173783e-07,
+          "pass_criterion": true
+        },
+        "moff": {
+          "exact_values": false,
+          "max_abs": 0.000179107262741951,
+          "max_peak_scaled": 7.844050795358768e-07,
+          "pass_criterion": true
+        },
+        "power_correction": {
+          "exact_values": true,
+          "max_abs": 0.0,
+          "max_peak_scaled": 0.0,
+          "pass_criterion": true
+        }
+      },
+      "extra_keys": {
+        "compact_grid": true
+      },
+      "missing_keys": []
+    }
+  },
+  "sha256": {
+    "cpu-reference-bilinear.npz": "7f71ac97a9fa5d32773d3fafac6b82fe4083f208bedbb88d69eeb939ec451ac8",
+    "historical-reboot.npz": "c683efc434e98e404f5dfab0a6da00b1c4aa7250232b1bd56af49febf00e3861",
+    "epic-native-reboot.npz": "21282b537955bf5e98f7c383248155b81538501fd38ce0346705f33d6d68bc95",
+    "published-reboot.npz": "da1f07f34e329f3fed53c45751f48cddcf25dcc759696a4789be43a193a64773",
+    "archive-current-bilinear.npz": "f3faababc8992cf4ecd43572dab19cf9e3d2c8d8624c740a8835ed85a1a46b2d",
+    "archive-npu-epic.npz": "5b0f18d98ffa24ea0236fd3ba4439dca1a593e8814ca73dd389ee4c88d8c5296",
+    "cpu-reference-epic.npz": "85f910a3ed29162fe9055b34b1c5850c6cdff9c02465d25e9ac13db6fb40481d",
+    "input.npz": "89331260427320e8d4a1b0e5b74f96272a78bed37b40614b28260c2634015632",
+    "published-src.tar": "4e9b4c292b13190d38b3da70043d18c02a53b1be53ce3b596d9c48b1235ababd",
+    "historical_dual_imager.py": "dfc4ee9f3d6a4515da9cb1bcd93ba78d227e978a41bc6c6f0a6279f0d0128eb3",
+    "published_dual_imager.py": "004e72862b03c5bcc70cae96259d5279b392c135f92c58d559e6dd7d98f943d5",
+    "reference-errors.json": "0f116c535c2abb85b350607b4f8e68a44f3e2b421cd1ab30bde43d925b18d40a",
+    "../../tart_replay.npz": "89331260427320e8d4a1b0e5b74f96272a78bed37b40614b28260c2634015632",
+    "../../tart_910c.npz": "c683efc434e98e404f5dfab0a6da00b1c4aa7250232b1bd56af49febf00e3861",
+    "../../tart_910c_metrics.json": "a3887c7902e01a4d31d89999936943af310d6043301cf8679728c0400ece1049",
+    "../../完整对照数据/tart/tart-comparisons.h5": "a49f0295c1bfc9e41b9f56a3cbd05ae40daf20cfea21e5ca37686641b809d91d"
+  }
+}
