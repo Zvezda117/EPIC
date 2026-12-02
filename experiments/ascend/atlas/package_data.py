@@ -1,4 +1,4 @@
-"""Build and independently verify the full six-domain experiment data ZIP (Python 3.11+)."""
+"""Build and independently verify the full experiment data ZIP (Python 3.11+)."""
 
 import argparse
 import csv
@@ -12,6 +12,13 @@ import tempfile
 import zipfile
 
 DOMAINS = ("aavs2", "tart", "rf", "rdv_archive", "performance", "validation")
+SUPPLEMENT_INDEXES = {
+    "restart": "index.md",
+    "rdv_delay": "README.md",
+    "grid_sampling": "README.md",
+    "grid_transfer": "README.md",
+    "rdv_baseline": "README.md",
+}
 # Preserve the exact relative targets used by the six packaged domain indexes.
 CROSS_REFERENCES = (
     "AAVS2.md",
@@ -29,7 +36,7 @@ BLOCK = 4 << 20
 FROZEN_RF = "d7ead813af593374e9e3367a8f8863bb086dd8cfff7eb685aee3b7e638cffbed"
 README = """# 昇腾 EPIC / FX 实验完整对照数据
 
-这是六组实验的数值归档。可按下表找到设备输出、独立参考、差值、绘图所用坐标与掩码，以及原分辨率图册。`atlas/` 附仓库内各域的数值表、精选图、分卷、原有清单与读法，保留既有目录结构。分组内的轴与单位以各自索引和数据文件为准。
+这里归档六组初始实验和 12 月 2 日新增的实机数据与分析。可按下表找到设备输出、独立参考、差值、绘图所用坐标与掩码，以及原分辨率图册。`atlas/` 附仓库内各域的数值表、精选图、分卷、原有清单与读法，保留既有目录结构。分组内的轴与单位以各自索引和数据文件为准。
 
 | 目录 | 可直接打开的内容 |
 |---|---|
@@ -39,6 +46,10 @@ README = """# 昇腾 EPIC / FX 实验完整对照数据
 | `rdv_archive/` | RDV70 六站 KK/KP/LA/NL/NY/ON 的 DiFX SWIN 参考、CPU 回放和 NPU:1 设备回放。`device1/` 是 11 个积分的设备返回；`six_station_npu_cells.csv.gz` 有 59,136 条，`six_station_npu_closure.csv.gz` 有 56,320 条。独立归档相关器、时延模型和归一化的边界见[六站索引](atlas/rdv_archive/index.md)。 |
 | `performance/` | TART、AAVS2 的阵列布局、孔径和时间分块组合及对应成像数组、原图。逐次计时与分位数在[性能索引](atlas/performance/index.md)。 |
 | `validation/` | 点源、同站自项、弱源、射频轴、布局、固定 CUDA 对照及孔径核的输入、全量输出、图和数值复核。[可浏览目录](validation/index.html) · [实验说明](atlas/validation/index.md) |
+
+## 12 月 2 日新增实测及图表
+
+TART 的[三档网格与驻留计时](atlas/grid_sampling/README.md)、[质心归因和细网双线性对照](atlas/grid_sampling/moment_control.md)与[重启回放](atlas/restart/index.md)保留了实机四平面、复协方差和按键数表。[AAVS2 迁移](atlas/grid_transfer/README.md)使用第 17 道整段已校准电压和同窗公开可见度，输入位于 `aavs2/legacy/aavs2_solar_full.npz`，发布方参考在 `aavs2/full_comparison.h5`。RDV70 的[台站时延](atlas/rdv_delay/README.md)和[KP–ON 幅相残差](atlas/rdv_baseline/README.md)复用六站原始数值。
 
 ## 离线阅读代码与历史
 
@@ -107,8 +118,10 @@ def add_reading(source, atlas):
     for domain in DOMAINS:
         if not (source / domain).is_dir():
             raise ValueError(f"Missing data domain: {domain}")
-        if not (atlas / domain / "index.md").is_file():
-            raise ValueError(f"Missing domain index: {domain}")
+    indexes = {domain: "index.md" for domain in DOMAINS}
+    for domain, index in (indexes | SUPPLEMENT_INDEXES).items():
+        if not (atlas / domain / index).is_file():
+            raise ValueError(f"Missing domain index: {domain}/{index}")
         for original in all_files(atlas / domain):
             rel = original.relative_to(atlas)
             if (

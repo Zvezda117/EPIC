@@ -4,6 +4,7 @@
 
 Run EPIC/MOFF and covariance-based three-dimensional FX on the same calibrated, channelized voltages. Both backends accept an explicit RF table in Hz. The CLI returns centred dirty images in XX, YY, real XY and imaginary XY order. Device tests cover Ascend 910C, public AAVS2 and TART station voltages, ATA X-band and DiFX S/X correlations.
 
+- [TART 网格与图像误差实测](experiments/ascend/atlas/grid_sampling/moment_control.md) · [AAVS2 固定参数迁移与公开 UVFITS 对照](experiments/ascend/atlas/grid_transfer/README.md) · [RDV70 的 KP–ON 幅相残差](experiments/ascend/atlas/rdv_baseline/README.md)
 - [12 月 2 日 RDV70 时延留出实验](experiments/ascend/atlas/rdv_delay/README.md) · [重启后 TART 同输入设备回放](experiments/ascend/atlas/restart/index.md)
 - [全量公开数据对照与逐页图册（中文）](experiments/ascend/atlas/README.md) · [全量实测 Word 报告](experiments/ascend/atlas/Full-comparison-report-zh.docx)
 - [首轮实验结论、限制与复现入口（中文）](experiments/ascend/RESULTS.md) · [Word 报告](experiments/ascend/Ascend-EPIC-FX-Report-zh.docx)

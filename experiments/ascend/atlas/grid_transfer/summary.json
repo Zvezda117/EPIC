@@ -1,0 +1,32 @@
+{
+  "input_sha256": "dadd01ecf0a994cb6e4f8f9e9a7394ad2c9110eb170eafce0b40f335e4f962ed",
+  "source_dataset": "reference/solar_R[16]",
+  "rf_hz": 159375000.0,
+  "frames": 4100,
+  "interval_s": 0.141696,
+  "utc_start_unix": 1669783659.85211,
+  "feeds_XY": [
+    239,
+    226
+  ],
+  "fully_mapped_footprint_minmax_xy": [
+    [
+      25,
+      23
+    ],
+    [
+      105,
+      104
+    ]
+  ],
+  "active_height_span_m": 0.251,
+  "sampled_longest_vertical_phase_bound_at_zenith_deg": {
+    "10": 0.72978969971975,
+    "25": 4.5006911761997195
+  },
+  "previous_exact3d_horizon_pixels": 3207,
+  "previous_exact3d_max_abs_delta": 1.5916157281026244e-11,
+  "threshold": 0.05,
+  "xx25_relative_l2": 0.017885331858059027,
+  "xx25_pass": true
+}

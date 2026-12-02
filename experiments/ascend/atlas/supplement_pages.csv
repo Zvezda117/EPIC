@@ -1,0 +1,15 @@
+global_page,section,original_file,original_page
+1254,RDV70 台站时延的时间留出检验,rdv_delay/heldout.pdf,1
+1255,TART 重启后实机图像与复协方差,restart/reboot_comparison.pdf,1
+1256,TART 重启后实机图像与复协方差,restart/reboot_comparison.pdf,2
+1257,TART 共同天空方向上的网格误差与计算时间,grid_sampling/grid_sampling.pdf,1
+1258,TART 共同天空方向上的网格误差与计算时间,grid_sampling/grid_sampling.pdf,2
+1259,TART 共同天空方向上的网格误差与计算时间,grid_sampling/grid_sampling.pdf,3
+1260,TART 共同天空方向上的网格误差与计算时间,grid_sampling/grid_sampling.pdf,4
+1261,TART 共同天空方向上的网格误差与计算时间,grid_sampling/grid_sampling.pdf,5
+1262,TART 共同天空方向上的网格误差与计算时间,grid_sampling/grid_sampling.pdf,6
+1263,天线落点、孔径足迹和功率校正,grid_sampling/centroid_terms.pdf,1
+1264,128² 双线性与 GCF 的实机对照,grid_sampling/moment_control.pdf,1
+1265,AAVS2 外部可见度上的固定网格迁移,grid_transfer/transfer.pdf,1
+1266,AAVS2 昇腾电压成图与外部可见度成图,grid_transfer/device_public.pdf,1
+1267,KP–ON 基线的幅度与相位残差,rdv_baseline/kp_on.pdf,1

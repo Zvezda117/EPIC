@@ -1,0 +1,49 @@
+{
+  "utc_after_measurement": "2026-12-02T03:53:17Z",
+  "arch": "aarch64",
+  "soc": "Ascend910_9362",
+  "logical_device": "npu:0",
+  "logical_device_count": 2,
+  "runtime": {
+    "python": "3.12.9",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "torch": "2.8.0+cpu",
+    "torch_npu": "2.8.0.post4",
+    "cann": "9.1.0",
+    "asdsip": "9.1.0",
+    "allow_hf32_matmul": false,
+    "openblas_num_threads": 1,
+    "omp_num_threads": 1
+  },
+  "engine_source_commit": "e2546b5756f148831afc8d851c829f36f82547f3",
+  "engine_source_sha256": {
+    "src/ascend/asdsip_fft.py": "0f28a4903268022a1214683a1ff9f9e6838fd34a120028e9020c7bfedf3c3c0d",
+    "src/ascend/compact_grid.py": "aa3774378b842309d2a1330badb699852ae0ee2cae1a8fec1a4944a5bda0c8ff",
+    "src/ascend/dual_imager.py": "004e72862b03c5bcc70cae96259d5279b392c135f92c58d559e6dd7d98f943d5",
+    "src/ascend/epic_aperture.py": "15ef6ead454241bcccea8a79b676bfcb10a4ecad5a043d172ed2cf47b27248f7",
+    "src/python/imaging_math.py": "8d546c40d6564cf7358b415c4356d585516161e744439792968beddb7f46d6c5"
+  },
+  "experiment_script_sha256": {
+    "run_device.py": "c0a38abf98a9042620837660a56e9d732723402b4507e17194cea9f46fe15e1c",
+    "run_bilinear_control.py": "6b65cb2598e07316c011034237e5748f1901e6beb3daa12fbc921ce71ba55517"
+  },
+  "public_input": {
+    "archive": "../restart/replay_arrays.zip",
+    "member": "input.npz",
+    "sha256": "89331260427320e8d4a1b0e5b74f96272a78bed37b40614b28260c2634015632"
+  },
+  "raw_artifact_sha256": {
+    "device-bilinear-n128-s025.npz": "14c5b9e9bdcdf33d38d9fb65da52a3b65f601c00aec44ec269e9b038ce151868",
+    "device-n128-s025.npz": "3957abf39615dcfc5e52fc2d6f030a34e53b4a91994e00b0438e46dcf04b0601",
+    "device-n32-s1.npz": "6cd86def60414d2025e6b501d6ccf79cd7d7773bf8aeb813f2ff8e55451bc183",
+    "device-n64-s05.npz": "21282b537955bf5e98f7c383248155b81538501fd38ce0346705f33d6d68bc95",
+    "oracle-bilinear-n128-s025.json": "4f545d5f6776189b7129463da1a7728c080d1463f02307301bab76c3e5ce2f3a",
+    "oracle-n128-s025.json": "bebece5cda2ee9978600acf07decf2e3986c63810981dd922f5a1be1186de457",
+    "oracle-n32-s1.json": "71dc96c80071098744daafe972cc289627eba438af9c792c3995463d8fd355a9",
+    "oracle-n64-s05.json": "fb65d2c545dd9385625617c4845bc41787bd0d03418d6a034f201125862827e6",
+    "resident-bilinear.json": "096dcbf8735d780e2001df8a0e9294711a290188d0b50790e7fd6368314d4f07",
+    "resident.json": "cbd16fdfe1f63861e24608fe6892947704a663101bdef5d09ef7d2eaa0615cf8"
+  },
+  "native_fft_runtime": "ASDSIP C2C on the current NPU stream; torch_npu emitted its base-format fallback notice on empty_like. All four device runs and FP64 checks completed."
+}

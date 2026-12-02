@@ -1,0 +1,12 @@
+{
+  "device_npz_sha256": "f261b599a073f6c081acb958b4514eb5f9be7369a184d77d4696bab640c23bb4",
+  "public_maps_npz_sha256": "19329c9c6581c7287a9a921cb3cee3116736daf4839de9ae58a6e37dc60c0799",
+  "pre_self_removal_complex_covariance_relative_l2": {
+    "XX": 1.9158918847572603e-07,
+    "YY": 1.456128439496262e-07,
+    "XY": 1.676629286985954e-07,
+    "joint": 1.6858589940175151e-07
+  },
+  "public_covariance": "reference/solar_R[16]",
+  "science_XX25_pass": true
+}

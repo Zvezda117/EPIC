@@ -1,0 +1,31 @@
+{
+  "input_sha256": {
+    "npu_all_cells.npz": "5bf5bd190f5c42c03422a8bc1c30d8351ee39d622547963b1bc7e50501dea348",
+    "all_cells.npz": "1fee7c892c5953b3c57df0276b0a40dda2ef9c5d4c59a1559ea9032e385a1cf1"
+  },
+  "closure": {
+    "target": {
+      "cells": 2560,
+      "median_abs_deg": 11.224314145941374,
+      "p90_abs_deg": 35.275993920460884
+    },
+    "other": {
+      "cells": 10240,
+      "median_abs_deg": 4.960611365157779,
+      "p90_abs_deg": 22.46592193236974
+    },
+    "modulus_matched_other": {
+      "cells": 2560,
+      "median_abs_deg": 7.928538188167135,
+      "p90_abs_deg": 25.949409540951777
+    },
+    "matched_strength_factor_median": 1.1152189162156683,
+    "matched_strength_factor_p90": 1.4365361796315108,
+    "unique_matched_control_triangle_cells": 2159
+  },
+  "target_X_fraction_of_all_X_SSE": 0.15621627301544003,
+  "largest_single_finechannel_fraction_X_SSE": 0.016169069973377775,
+  "largest_single_cell_fraction_X_SSE": 0.009658434287729981,
+  "target_modulus_factor_other14": 0.9663744258756514,
+  "fraction_target_X_amplitude_sse_removed_by_other14_modulus": 0.15404894572282524
+}

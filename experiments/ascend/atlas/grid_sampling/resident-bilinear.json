@@ -1,0 +1,96 @@
+{
+  "input_sha256": "89331260427320e8d4a1b0e5b74f96272a78bed37b40614b28260c2634015632",
+  "science_sha256": "14c5b9e9bdcdf33d38d9fb65da52a3b65f601c00aec44ec269e9b038ce151868",
+  "size": 128,
+  "spacing_lambda": 0.25,
+  "aperture": "bilinear",
+  "gridding_power_correction": "none (unity)",
+  "fft": "asdsip",
+  "compact_grid": true,
+  "time_block": 64,
+  "remove_auto": true,
+  "samples_ms": {
+    "moff": [
+      3.00021,
+      2.513983,
+      2.473291,
+      2.500732,
+      2.466641,
+      2.500112,
+      2.474562,
+      2.511502,
+      2.476281,
+      2.491382,
+      2.484321,
+      2.483952,
+      2.459281,
+      2.479271,
+      2.486061,
+      2.510463,
+      2.504832,
+      2.482562,
+      2.520623,
+      2.473701
+    ],
+    "fx_3d": [
+      1.015028,
+      0.989476,
+      1.028038,
+      1.07605,
+      1.036798,
+      1.068469,
+      1.099131,
+      0.965676,
+      0.997857,
+      1.002527,
+      0.972956,
+      1.051288,
+      1.010497,
+      1.009788,
+      1.043809,
+      1.016187,
+      0.977326,
+      0.989796,
+      0.988816,
+      0.994677
+    ]
+  },
+  "summary_ms": {
+    "moff": {
+      "p10": 2.472626,
+      "median": 2.485191,
+      "p90": 2.514647
+    },
+    "fx_3d": {
+      "p10": 0.976889,
+      "median": 1.0101425,
+      "p90": 1.0692271
+    }
+  },
+  "warmup_rounds": 3,
+  "measured_rounds": 20,
+  "rounds_separate_from_gcf": true,
+  "resident_scope": "Same full native-grid scope as run_device.py, with bilinear footprint and corresponding unity correction. MOFF includes the zero-hand mask, FX includes covariance and the full 3D projection.",
+  "native_angles": {
+    "10": {
+      "native_geometric_pixels": 97,
+      "model_l2_xx": 0.007888373136049223,
+      "matched_l2_xx": 3.5074571214189713e-07
+    },
+    "25": {
+      "native_geometric_pixels": 577,
+      "model_l2_xx": 0.045975409398043364,
+      "matched_l2_xx": 3.50143955041494e-07
+    },
+    "45": {
+      "native_geometric_pixels": 1605,
+      "model_l2_xx": 0.11781690813317178,
+      "matched_l2_xx": 3.412641200365728e-07
+    },
+    "90": {
+      "native_geometric_pixels": 3209,
+      "model_l2_xx": 0.22030615324524203,
+      "matched_l2_xx": 3.3691661842620336e-07
+    }
+  }
+}

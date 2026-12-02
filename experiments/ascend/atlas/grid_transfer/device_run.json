@@ -1,0 +1,209 @@
+{
+  "record": "https://zenodo.org/records/10039078",
+  "published_pipeline_commit": "e2546b5756f148831afc8d851c829f36f82547f3",
+  "pipeline_sha256": {
+    "src/ascend/asdsip_fft.py": "0f28a4903268022a1214683a1ff9f9e6838fd34a120028e9020c7bfedf3c3c0d",
+    "src/ascend/compact_grid.py": "aa3774378b842309d2a1330badb699852ae0ee2cae1a8fec1a4944a5bda0c8ff",
+    "src/ascend/dual_imager.py": "004e72862b03c5bcc70cae96259d5279b392c135f92c58d559e6dd7d98f943d5",
+    "src/ascend/epic_aperture.py": "15ef6ead454241bcccea8a79b676bfcb10a4ecad5a043d172ed2cf47b27248f7",
+    "src/python/imaging_math.py": "8d546c40d6564cf7358b415c4356d585516161e744439792968beddb7f46d6c5"
+  },
+  "device": "npu:0",
+  "soc": "Ascend910_9362",
+  "arch": "aarch64",
+  "runtime": {
+    "python": "3.12.9",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "torch": "2.8.0+cpu",
+    "torch_npu": "2.8.0.post4",
+    "cann": "9.1.0",
+    "asdsip": "9.1.0",
+    "allow_hf32_matmul": false,
+    "openblas_num_threads": 1,
+    "omp_num_threads": 1
+  },
+  "cpu_oracle_cli_skipped": true,
+  "command_from_repo_root": "python src/ascend/dual_imager.py --input aavs2_solar_full.npz --output device-aavs2-bilinear128.npz --device npu:0 --backend both --aperture bilinear --size 128 --spacing 0.25 --fft asdsip --compact-grid --time-block 64 --save-vis --remove-auto --skip-oracle",
+  "exit_status": 0,
+  "run_date_utc": "2026-12-02",
+  "input": {
+    "file": "aavs2_solar_full.npz",
+    "sha256": "a16763ae47e34f8adeaf7d8523c83b15ffa870cdfbc1e83c7223077e097c98d9",
+    "shape": [
+      4100,
+      1,
+      256,
+      2
+    ],
+    "dtype": "complex64",
+    "freq_hz": 159375000.0,
+    "time_block": 64,
+    "full_blocks": 64,
+    "final_block_frames": 4,
+    "preparation": "experiments/ascend/AAVS2.md, Solar-direction transfer",
+    "flagged_voltage_sha256": "2e5655491d706c826d1957c45e1262a46d6f2486bd4348e97ff6522996056e74"
+  },
+  "output": {
+    "file": "device-aavs2-bilinear128.npz",
+    "sha256": "f261b599a073f6c081acb958b4514eb5f9be7369a184d77d4696bab640c23bb4",
+    "keys": {
+      "moff": {
+        "shape": [
+          1,
+          128,
+          128,
+          4
+        ],
+        "dtype": "float32"
+      },
+      "fx_3d": {
+        "shape": [
+          1,
+          128,
+          128,
+          4
+        ],
+        "dtype": "float32"
+      },
+      "fx_matched": {
+        "shape": [
+          1,
+          128,
+          128,
+          4
+        ],
+        "dtype": "float32"
+      },
+      "R_pre_mask_XX_YY_XY": {
+        "shape": [
+          1,
+          3,
+          256,
+          256
+        ],
+        "dtype": "complex64"
+      },
+      "direction_cosine_axis": {
+        "shape": [
+          128
+        ],
+        "dtype": "float64"
+      },
+      "valid_sky": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "bool"
+      },
+      "freq_hz": {
+        "shape": [
+          1
+        ],
+        "dtype": "float64"
+      },
+      "aperture": {
+        "shape": [],
+        "dtype": "<U8"
+      },
+      "compact_grid": {
+        "shape": [],
+        "dtype": "bool"
+      },
+      "spacing_lambda": {
+        "shape": [],
+        "dtype": "float64"
+      },
+      "remove_auto": {
+        "shape": [],
+        "dtype": "bool"
+      },
+      "products": {
+        "shape": [
+          4
+        ],
+        "dtype": "<U4"
+      }
+    },
+    "allowed_sky_pixels": 3209
+  },
+  "source_alignment": {
+    "public_reference": "aavs2/full_comparison.h5:reference/solar_R[16]",
+    "uvfits_source": "chan_204_20221130T04473900.uvfits",
+    "uvfits_md5": "8fc5f766e62270b84d020121349a1542",
+    "gain_archive_md5": "0c33169de2db1daa573a591ce5ee03c1",
+    "solar_gain_jd": 2459913.699757755,
+    "same_all_256_enu_xyz_in_order": true,
+    "same_physical_and_archive_rf": true,
+    "same_mask_all_feeds": true,
+    "live_xy_feeds": [
+      239,
+      226
+    ],
+    "utc_start_unix": 1669783659.85211,
+    "fft_length": 32,
+    "frame_count": 4100,
+    "sample_interval_s": 1.08e-06,
+    "integration_s": 0.141696,
+    "calibrated_voltage_equation": "complex64(conj(publisher_flagged_voltage) * full_comparison.h5:axes/gains * exp(+2 pi i rf_hz * (up_m-mean_up_m)/c))",
+    "calibrated_voltage_values_exactly_reproduced": 2099200,
+    "calibrated_voltage_max_abs_residual": 0.0
+  },
+  "covariance": {
+    "cpu_formula": "R[p,q] = voltage[:,:,p].T @ conj(voltage[:,:,q]) / 4100, complex128; all 256x256 entries before same-antenna subtraction; XY = X conj(Y).",
+    "metrics": {
+      "cpu_voltage_minus_public_uvfits": {
+        "XX": {
+          "all_rel_l2": 1.2064870010936133e-07,
+          "all_max_abs": 3.333411962103128e-05,
+          "cross_antenna_rel_l2": 5.074578773828977e-08
+        },
+        "YY": {
+          "all_rel_l2": 1.001470834327599e-07,
+          "all_max_abs": 1.54426132894514e-05,
+          "cross_antenna_rel_l2": 5.093396962198142e-08
+        },
+        "XY": {
+          "all_rel_l2": 6.383439602143386e-08,
+          "all_max_abs": 3.175632950526847e-07,
+          "cross_antenna_rel_l2": 6.431054421951738e-08
+        }
+      },
+      "npu_minus_cpu_voltage": {
+        "XX": {
+          "all_rel_l2": 1.2999220585534562e-07,
+          "all_max_abs": 2.8760349465528634e-05,
+          "cross_antenna_rel_l2": 1.2408449017619158e-07
+        },
+        "YY": {
+          "all_rel_l2": 1.1127493647114519e-07,
+          "all_max_abs": 2.7077720631041302e-05,
+          "cross_antenna_rel_l2": 1.2478904137892915e-07
+        },
+        "XY": {
+          "all_rel_l2": 1.5515746811504814e-07,
+          "all_max_abs": 8.226274849738498e-07,
+          "cross_antenna_rel_l2": 1.556631366277519e-07
+        }
+      },
+      "npu_minus_public_uvfits": {
+        "XX": {
+          "all_rel_l2": 1.9158918847572671e-07,
+          "all_max_abs": 6.209446908655991e-05,
+          "cross_antenna_rel_l2": 1.341998787944262e-07
+        },
+        "YY": {
+          "all_rel_l2": 1.4561284394962625e-07,
+          "all_max_abs": 2.1868826380000428e-05,
+          "cross_antenna_rel_l2": 1.3480161529603995e-07
+        },
+        "XY": {
+          "all_rel_l2": 1.6766292869859557e-07,
+          "all_max_abs": 8.124288282115288e-07,
+          "cross_antenna_rel_l2": 1.6823249313271048e-07
+        }
+      }
+    }
+  }
+}
