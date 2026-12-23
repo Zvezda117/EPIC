@@ -1,0 +1,86 @@
+{
+  "fft": "ASDSIP",
+  "soc": "Ascend910_9362",
+  "torch_npu": "2.8.0.post4",
+  "hf32": false,
+  "raw": true,
+  "repeat": 8,
+  "rows": [
+    {
+      "t": 64,
+      "failures": []
+    },
+    {
+      "t": 128,
+      "failures": []
+    },
+    {
+      "t": 256,
+      "failures": []
+    },
+    {
+      "t": 384,
+      "failures": []
+    },
+    {
+      "t": 480,
+      "failures": []
+    },
+    {
+      "t": 496,
+      "failures": []
+    },
+    {
+      "t": 500,
+      "failures": []
+    },
+    {
+      "t": 504,
+      "failures": []
+    },
+    {
+      "t": 508,
+      "failures": []
+    },
+    {
+      "t": 511,
+      "failures": []
+    },
+    {
+      "t": 512,
+      "failures": []
+    },
+    {
+      "t": 513,
+      "failures": []
+    },
+    {
+      "t": 520,
+      "failures": []
+    },
+    {
+      "t": 576,
+      "failures": []
+    },
+    {
+      "t": 640,
+      "failures": []
+    },
+    {
+      "t": 768,
+      "failures": []
+    },
+    {
+      "t": 1024,
+      "failures": []
+    },
+    {
+      "t": 2048,
+      "failures": []
+    },
+    {
+      "t": 4100,
+      "failures": []
+    }
+  ]
+}

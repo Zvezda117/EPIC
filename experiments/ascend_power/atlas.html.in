@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EPIC · 910C 实测天图</title>
+<style>
+*{box-sizing:border-box}body{background:#f2f5f7;color:#172f46;font:16px/1.65 system-ui,sans-serif;margin:0}
+main{margin:auto;max-width:1280px;padding:32px 3vw}header{border-top:4px solid #007d72;padding:18px 0}
+small{letter-spacing:.08em;color:#00776a;font-weight:650}h1{font-size:clamp(26px,4vw,42px);line-height:1.25;margin:10px 0}
+p,figcaption{color:#466075;margin:.4em 0}h2{font-size:22px;margin:0 0 4px}strong{color:#00776a}
+section{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+article{background:white;border:1px solid #d4dfe4;border-radius:12px;padding:22px;min-width:0}
+article:last-child{grid-column:1/-1}article p{font-size:15px}label{display:inline-block;background:#f0f4f7;font-size:14px;font-weight:600;border-radius:6px;margin:6px 5px 4px 0;padding:6px 10px;cursor:pointer}
+label:hover{background:#d5eee9}input{position:absolute;width:1px;height:1px;opacity:0}input:checked+label{color:white;background:#00786e}input:focus-visible+label{outline:3px solid #ffa553}
+figure{display:none;margin:12px 0 0}img{display:block;margin:auto;width:100%;max-width:520px}article:last-child img{max-width:100%}figcaption{font-size:14px}
+footer{font-size:14px;padding:20px 0;color:#466075}
+@media(max-width:850px){section{display:block}article{margin-bottom:14px;padding:15px}}
+@media print{article{break-inside:avoid}input:not(:checked)+label{display:none}}
+{{styles}}
+</style>
+<main>
+<header><small>EPIC　/　ASCEND 910C　 ·　2026-12-23</small>
+<h1>从实测天空检验宽视场电场成像</h1>
+<p>选择图层可在同一坐标下比较。北向上，东向左。两站均为去同站项的脏图，未做主波束和绝对流量校正。</p></header>
+<section>
+<article><h2>南天　EDA2</h2>
+<small>2023-02-05　·　159.375 MHz　·　55°</small>
+<p>从实测平行手可见度分解出等价输入。扣太阳后最高像素距银心 <strong>0.149°</strong>，与两频巡天的相关系数为 <strong>0.889 / 0.869</strong>。</p>
+{{eda}}</article>
+<article><h2>北天　LWA1</h2>
+<small>2014-04-14　·　55.225 / 55.275 MHz　·　70°</small>
+<p>从一秒 TBN 电压成图，取两道双手均值。两峰距天鹅座 A 和仙后座 A 分别为 <strong>0.254° / 0.661°</strong>。与三维参考的相对 L2 为 <strong>0.0196%</strong>。</p>
+{{lwa}}</article>
+<article><h2>算法与设备对照</h2>{{fig}}</article>
+</section>
+<footer>数据取自 BLINK 实测模板、NASA LAMBDA 两频巡天、LWA1 LH011 第 36 场及 AAVS2 Zenodo 10039078。各图及数据均内嵌，支持离线阅读。</footer>
+</main></html>

@@ -1,5 +1,11 @@
 # LWA EPIC offline imaging on Ascend and CUDA
 
+## Multi-scale power imaging on Ascend 910C
+
+[研究入口](EPIC_WIDEFIELD.md) · [910C 实测](experiments/ascend_bank/README.md) · [EDA2 2023 观测图](experiments/ascend_power/results/eda23.pdf) · [数据恢复](RESULTS.md)
+
+One set of integrated field moments can produce four baseline weightings. On a 512² grid with 2,048 AAVS2 frames, the second-order cyclic implementation took 32.47 ms for four scales and shared exact FX took 39.41 ms. FX led for a single scale and for the four-scale 4,100-frame comparison against this second-order implementation.
+
 ## Wide-field EPIC imaging
 
 [中文项目说明与快速验证](EPIC_WIDEFIELD.md) · [主线对照及实验分析](experiments/epic_widefield/README.md) · [逐道数据](experiments/epic_widefield/results/comparison.csv)

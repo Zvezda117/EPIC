@@ -1,0 +1,203 @@
+{
+  "name": "EPIC-910C-results-20261223.zip",
+  "size": 7805201,
+  "sha256": "b1e88cf1d33feb38e2320028d2c2b2b9f49486c50c0f5c01c05941500854b321",
+  "files": {
+    "experiments/ascend_power/results/LWA1-1800.fits": {
+      "size": 2664000,
+      "sha256": "dbdb931c1dd76313d3865720c325d7c73104f8c0912a9019e229eb1748914578"
+    },
+    "experiments/ascend_power/results/accuracy.csv": {
+      "size": 375692,
+      "sha256": "eb326ac1dec0a731acacde0fbae4e2002fd841c0241ac36dbc607547d117227a"
+    },
+    "experiments/ascend_power/results/decoder_samples.csv": {
+      "size": 144609,
+      "sha256": "49aa9afe9f92b9fb5d556c287a7e52dd398a434ca000be94354e5ad95d39d3eb"
+    },
+    "experiments/ascend_power/results/eda23.fits": {
+      "size": 5333760,
+      "sha256": "7aaeaadd6a6cccd7f34f7a1558ca5cc5607f9c4a6a3cc7a98529f76f2d72f77e"
+    },
+    "experiments/ascend_power/results/eda23.png": {
+      "size": 314574,
+      "sha256": "8b6186840788d8af393bcf72d9e7a9a8cea93af855840ea4279ca31f59af7e83"
+    },
+    "experiments/ascend_power/results/hybrid.csv": {
+      "size": 30384,
+      "sha256": "dd50a4d2dfa6e7fa680ab181e62da26aec395fafd64929f53a2d8050654ad310"
+    },
+    "experiments/ascend_power/results/quality.png": {
+      "size": 353629,
+      "sha256": "54720564bb1867f6ff9bfa435d33852f4ce546e29a0c49b9a54b5677201e272f"
+    },
+    "experiments/ascend_power/results/samples.csv": {
+      "size": 231207,
+      "sha256": "67383a38cfad96b76bff21688ace0d6957a74cf13274d4cbc4c70c3cc373e7f5"
+    },
+    "experiments/ascend_power/results/tail12.npz": {
+      "size": 896230,
+      "sha256": "984116077a1aaf9ab329b344562e6d758a5e266960daedcc04f5df71f67ceca2"
+    },
+    "experiments/ascend_power/results/timing.png": {
+      "size": 283996,
+      "sha256": "a1f7ed6fe9eb6a3a48adad6cd11f580290fa17d17440f20424f158fc1c0c9b1e"
+    },
+    "experiments/ascend_rank/results/rank.png": {
+      "size": 57693,
+      "sha256": "009cc8ad9de20de062d618390e7bac1fafc6735151782741c708a0ffdaa60b80"
+    },
+    "experiments/ascend_lwa/results/lwa1.png": {
+      "size": 332175,
+      "sha256": "301955ce35fc60dde4cf37bf0a7473e4b024c335cc9b79d71384afb2d9a9c6d4"
+    },
+    "experiments/epic_compute/results/cadence.png": {
+      "size": 171814,
+      "sha256": "e7795e86a3bac0a8890bb4350d105d33543d65a964b7bbdffddc310d0d832624"
+    },
+    "experiments/epic_compute/results/samples.csv": {
+      "size": 357294,
+      "sha256": "9e863a5c325249310e7da9b3d8975e3c9b61b31860777c0f054e9067585a9444"
+    },
+    "experiments/epic_compute/results/tail_samples.csv": {
+      "size": 114721,
+      "sha256": "ddcebd861327e7e6885476f435b608b9ebb9f4519a916dd5e3022ee478e1443d"
+    },
+    "experiments/ascend_scale/results/accuracy.csv": {
+      "size": 310602,
+      "sha256": "24950304d360c2deeaaba999c6a1465acd8ac8d7a00fd9e3c191b83ee26c3f4e"
+    },
+    "experiments/ascend_scale/results/orders.png": {
+      "size": 241461,
+      "sha256": "0f0d0581fb14dff911cbe573b6722ffafbbf3d4f5b6893fe9ae3970c46da7123"
+    },
+    "experiments/ascend_scale/results/peaks.png": {
+      "size": 391150,
+      "sha256": "c56de8c5cc39d97ec02545a20a669b513cc26671a40774b3c6997f51e230a478"
+    },
+    "experiments/ascend_scale/results/tail12.npz": {
+      "size": 554124,
+      "sha256": "15f2cd10c0c2036347a3ba888dc60559cd037cca6e6b5301c8b47307e270a4e4"
+    },
+    "experiments/ascend_candidates/results/A12.npz": {
+      "size": 88449,
+      "sha256": "901378667db9e38b2102c8d19cc18184663ed4308ed79f6e6a702385a31ac3e8"
+    },
+    "experiments/ascend_candidates/results/A16.npz": {
+      "size": 89235,
+      "sha256": "48efc9194e59ce48fd8b22d8e358ad58f028a180f917af9549c6625fcf3d388f"
+    },
+    "experiments/ascend_candidates/results/A31.npz": {
+      "size": 87851,
+      "sha256": "5d8b1070c053009be7908e99e99a20a7911cfff1e5e0e6f23aa991bd71a69c93"
+    },
+    "experiments/ascend_candidates/results/EDA23.npz": {
+      "size": 47011,
+      "sha256": "919334900116fb9562436ded5074491ba2b5fc9d80cf37a8d47287f32323d4be"
+    },
+    "experiments/ascend_candidates/results/LWA1.npz": {
+      "size": 89163,
+      "sha256": "3322c116b0da9758787b27424ddcd52866b34d639030692fa286f5b15e1cd628"
+    },
+    "experiments/ascend_candidates/results/candidates.png": {
+      "size": 424325,
+      "sha256": "6b65271acc4a11f83bf47a8e45b004c29cdc9ecffe596e42438ca418478e6393"
+    },
+    "experiments/ascend_candidates/results/example.npz": {
+      "size": 186989,
+      "sha256": "7a73b883d186ea1a14c3e31c2ea9d23aa16aeae404d92b055d606025b9dab10d"
+    },
+    "experiments/ascend_candidates/results/sparse.npz": {
+      "size": 302401,
+      "sha256": "a0ee4325a2d0f2cd16cd088981ba5a3103ea6ea5604cb224c34182ab420db7b0"
+    },
+    "experiments/ascend_candidates/results/truth.csv": {
+      "size": 183198,
+      "sha256": "a48907b179b33280941c0f68ae6433c21d4e9944f5a1f42be29b3a5e441790d7"
+    },
+    "experiments/ascend_bank/results/bank.png": {
+      "size": 265459,
+      "sha256": "640838a0438f4c02ad02e67a2823cf7a1049146a44569dc7c69c3d3286c91085"
+    },
+    "experiments/ascend_bank/results/revisit_samples.csv": {
+      "size": 52160,
+      "sha256": "5e5259352f872afff66d7c3e644a12ab30d4d7d01a67bbe09c14288a338fb642"
+    },
+    "experiments/ascend_bank/results/subtract_samples.csv": {
+      "size": 24111,
+      "sha256": "6f52507496906cb80e513d1a7b8553693ab256e0110ed656cdc4259f9621c141"
+    },
+    "experiments/ascend_bank/results/times_samples.csv": {
+      "size": 229332,
+      "sha256": "85da9b36ce5b28650197d246bcb8655f876fa0898a03a53e57fc176ccf89bf9f"
+    }
+  },
+  "volumes": {
+    "EPIC-LWA1-2014.zip": {
+      "sha256": "29fd5feb8c83089113456fea1445777a768f2efdcd8075e82cbddfad60d34e51",
+      "size": 91387540,
+      "parts": {
+        "EPIC-LWA1-2014.zip.001": "0fd62ba1863d5a91869a44855f6475098e913d544531ba622dffa10485907c8d",
+        "EPIC-LWA1-2014.zip.002": "34e337156526d4b5fea6c4bfd3b149860c53ae7ee81bf4f9bef98b8039279c97",
+        "EPIC-LWA1-2014.zip.003": "6f63e466701b00bd521a0ff8459247457693ce9cc770c5fa7ab077173b1f2bf3",
+        "EPIC-LWA1-2014.zip.004": "c443fcefcec83500ffc5ec0ed9a2ebf111f61c50c58be42f96f0a4bcbab0a9d7",
+        "EPIC-LWA1-2014.zip.005": "c54a762341f72a945f5db09db5bee0b891fa4a4cea055cf05dd323e3f28baf4f",
+        "EPIC-LWA1-2014.zip.006": "6b0c51a56d9e8a8d2ce8d14f756de2be56c88f295f969b935c4bdb7c1567e349"
+      }
+    },
+    "EPIC-910C-device-2.zip": {
+      "sha256": "e8d5f4c4041c786d770bb7a3c9a5d9b02bd5f2d77b64390b519df0ef5f926b79",
+      "size": 58077556,
+      "parts": {
+        "EPIC-910C-device-2.zip.001": "eac8970e7929fafcf5de77a465eee6a8661408e643fe6cbd004d3f873be0e317",
+        "EPIC-910C-device-2.zip.002": "6907fe157d35d904a0f66781e210857741bb49f8dc2be3d16938d72052bba0dd",
+        "EPIC-910C-device-2.zip.003": "7c6c4f9e607848eded25ffd00399d8e9a20e529a0e7a49437722a0bb17a8a4a5",
+        "EPIC-910C-device-2.zip.004": "880b094e0e4c9e823a1f6676dc3fe3426a15114f98a4b9561763bc4d729b53c1"
+      }
+    },
+    "EPIC-AAVS2-2022.zip": {
+      "sha256": "febd9cbd96d7da2a1ac60d46db6cc90e3557231b1417b82a54df02d965156a7b",
+      "size": 247225610,
+      "parts": {
+        "EPIC-AAVS2-2022.zip.001": "687e4297147b0c8f33796a1fcacc286981fda22ddfa2d7e3700149728a8af27d",
+        "EPIC-AAVS2-2022.zip.002": "8d486c18c047b055b50d65900ba8d251599f4e2543e7447dc942396e81f74735",
+        "EPIC-AAVS2-2022.zip.003": "b87790f7c1f467725910806b4add041344967c0345520c218369fcc72f5a8f33",
+        "EPIC-AAVS2-2022.zip.004": "124e6e02ecf7bc68d67a31aa3633e069210f69ca0dcc8789ba42c25cc0fa2ce5",
+        "EPIC-AAVS2-2022.zip.005": "2a7c3d182f58acc51456c0cfe3a94510f00efe2fa663fcad2d13857d91e0730f",
+        "EPIC-AAVS2-2022.zip.006": "0797dc8206df47339f7a2109562522a569b14d59070aed5c0b59d90675304a99",
+        "EPIC-AAVS2-2022.zip.007": "2f771bb3bee4e4fa916f373244069ccde2ded50bf5026cf985f265d4fd7946bb",
+        "EPIC-AAVS2-2022.zip.008": "db4e4a427b44359f5c9f290502398a76f07dfde97ea0e6ce49c6cddb9ac73171",
+        "EPIC-AAVS2-2022.zip.009": "430b684d37e31501248b0cde8979febe10a2288551ccb50b47ca29a7b216963d",
+        "EPIC-AAVS2-2022.zip.010": "343e5c555206ce4aa1f75261bc09fe56f691ccaab8bf90a661b97d2919c88e0f",
+        "EPIC-AAVS2-2022.zip.011": "e098bd0210dc70a4571f46da36d10aa918d485a6503b68254f0b995218836524",
+        "EPIC-AAVS2-2022.zip.012": "784cb72e209f498d2a52924a2f8d34d2aa486a1b3629b73d61dcc86e23825dc5",
+        "EPIC-AAVS2-2022.zip.013": "33a3869ce4cfee9be1e2f028da9b3c0af66e67f4fe1a9be24bb14d71877cd4d4",
+        "EPIC-AAVS2-2022.zip.014": "a008ba30e4485d8b28d4548a561800c06adf55a4021e67083de7ad87a0a2ef89",
+        "EPIC-AAVS2-2022.zip.015": "839bc6fc8029bb894abc5f1f130aedb709df18b73bac46b553ab5bdc351b38d4",
+        "EPIC-AAVS2-2022.zip.016": "1b8b092a8c6d32e7eb1378a5128a08a659ecd9417f1502b3deb50d1bbb761887"
+      }
+    },
+    "EPIC-910C-device-1.zip": {
+      "sha256": "cc99e778d744cb2b0bc63f3eac76d519f102f9e3e3f999d1780bf7735c41cea8",
+      "size": 168490524,
+      "parts": {
+        "EPIC-910C-device-1.zip.001": "e7d57f7d7025c3534a8beda3550a458dc817cecc73f2aafaacbadfc3564a5fb9",
+        "EPIC-910C-device-1.zip.002": "0e919fb0a25fa5045526f6f9cd805ce3bd9de21dfc8e5d192fd955d58d0e53d6",
+        "EPIC-910C-device-1.zip.003": "bd6d216189e4b7cb7f68b166739405b67fd10dd607515cb7a03e27448db91e06",
+        "EPIC-910C-device-1.zip.004": "99f8f08c2dc070660c7f2c22ccf9305c8855132762d571cf320d0ba7174f6580",
+        "EPIC-910C-device-1.zip.005": "ca1d3b75b1585d3a7491d77dd1af88eca3f97e34095e1ca57aed73d064228f4b",
+        "EPIC-910C-device-1.zip.006": "3cc1e54637d27ab8ff0c8fce4f31e12352f73d0236b6d37cec193496513ae6fd",
+        "EPIC-910C-device-1.zip.007": "c62f8fc66528681eab59eecffa43f1ef02793dc308265fb1178044f910422ad2",
+        "EPIC-910C-device-1.zip.008": "38b95c0e18818b54d3de87a6c56f78388fad5bab9e9347c8c577aa091c55f4a2",
+        "EPIC-910C-device-1.zip.009": "bf45024460668fc7b236d6caced921f573c6abaaf3c37469827bbc89554579d3",
+        "EPIC-910C-device-1.zip.010": "aaf0f80e575e04286953ca50e2248e4faa70d8dc5da1a5fcbd8c854a0a4983bb",
+        "EPIC-910C-device-1.zip.011": "5c5947666150a7a41ebc6bcee07f0faf8320fa628a97843868548fb50bc334e8"
+      }
+    },
+    "EPIC-EDA2-2023.zip": {
+      "size": 10708445,
+      "sha256": "1d177d697127a7770f79d49726df716b2a4903fc20fd89af624606988b482e76",
+      "parts": {}
+    }
+  }
+}

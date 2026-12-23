@@ -1,0 +1,88 @@
+{
+  "method": "CPU complex128 after original complex64 TBN decoding",
+  "python": "3.12.9",
+  "numpy": "1.26.4",
+  "scipy": "1.15.3",
+  "astropy": "7.0.2",
+  "inputs": {
+    "SSMIF_131031.txt": {
+      "url": "https://lda10g.alliance.unm.edu/metadata/lwa1/ssmif/SSMIF_131031.txt",
+      "size": 157863,
+      "sha256": "f00c56ba6a835c61eb34285252f3e685531865706b9855f8ede56c4cac6c8b2a"
+    },
+    "LH011_140414_1100_0036_TBN.sdf": {
+      "url": "https://lda10g.alliance.unm.edu/metadata/lwa1/observation/140414_done/LH011_140414_1100_0036_TBN.sdf",
+      "size": 910,
+      "sha256": "8c913281384bf27741a7dccfb7b61d8b9de65f6d5a29b974ef8a1668d84ada0f"
+    },
+    "LH011_0036.tgz": {
+      "url": "https://lda10g.alliance.unm.edu/metadata/lwa1/observation/140414_done/LH011_0036.tgz",
+      "size": 470442,
+      "sha256": "f686bcc904c529288d0a3994952086a42613ff2f63aa7ed40194ef92c9e34113"
+    },
+    "lwa_1800.tbn": {
+      "url": "https://lda10g.alliance.unm.edu/tutorial/Meteors/056761_000099453",
+      "offset": 191587500000,
+      "size": 120000000,
+      "sha256": "49bef2cae5bca5daf8b4074567e9819af800f677b1b77a9d5bbe8f3c4dd353cc"
+    }
+  },
+  "valid_pixels": 25741,
+  "valid_feeds": [
+    242,
+    241
+  ],
+  "frames": 3125,
+  "complete_packets": 113880,
+  "edge_packets": 623,
+  "tag": 273905100000000000,
+  "utc_mid": "2014-04-14T11:30:00.499995+00:00",
+  "channels": {
+    "8": {
+      "hz": 55225002.86102295,
+      "direct_directions": 62,
+      "direct_l2_max": 9.371144124013902e-15,
+      "fit_radius_deg": 71.81559885074928,
+      "height_before_m": 0.8522071876895381,
+      "height_after_m": 0.07290826613375084,
+      "occupied_lags": 9901,
+      "square_side": 108,
+      "ordinary_distinct": 9656,
+      "sheared_distinct": 9901,
+      "cyclic_distinct": 9901
+    },
+    "24": {
+      "hz": 55275002.86102295,
+      "direct_directions": 62,
+      "direct_l2_max": 8.184091781897627e-15,
+      "fit_radius_deg": 71.81559885074928,
+      "height_before_m": 0.8522071876895381,
+      "height_after_m": 0.07290826613375084,
+      "occupied_lags": 9907,
+      "square_side": 108,
+      "ordinary_distinct": 9662,
+      "sheared_distinct": 9907,
+      "cyclic_distinct": 9907
+    }
+  },
+  "cap": 21.708085870542746,
+  "fits": {
+    "file": "LWA1-1800.fits",
+    "sha256": "fd3a7f1e1680b74e73a0d131cd3900e561a9a2702295264e604713294ba6a097",
+    "valid_pixels": 25741,
+    "layers": [
+      "BOUNDED21",
+      "TILT",
+      "EXACT",
+      "RA_ICRS",
+      "DEC_ICRS"
+    ],
+    "max_roundtrip_pix": 1.8198773652309366e-13,
+    "max_wcs_deg": 0.0058335238746818705,
+    "date_avg": "2014-04-14T11:30:00.499995",
+    "frequencies_hz": [
+      55225002.86102295,
+      55275002.86102295
+    ]
+  }
+}

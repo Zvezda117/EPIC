@@ -1,0 +1,675 @@
+{
+  "fft": "ASDSIP",
+  "soc": "Ascend910_9362",
+  "torch_npu": "2.8.0.post4",
+  "hf32": false,
+  "raw": true,
+  "rows": [
+    {
+      "t": 512,
+      "repetitions": 32,
+      "failures": [
+        {
+          "repetition": 0,
+          "count": 24,
+          "first": 1000,
+          "last": 1023,
+          "got": [
+            1.0,
+            0.5
+          ],
+          "want": [
+            1001.0,
+            500.5
+          ]
+        },
+        {
+          "repetition": 4,
+          "count": 2,
+          "first": 1018,
+          "last": 1019,
+          "got": [
+            1019.0,
+            9.5
+          ],
+          "want": [
+            1019.0,
+            509.5
+          ]
+        },
+        {
+          "repetition": 7,
+          "count": 2,
+          "first": 1014,
+          "last": 1015,
+          "got": [
+            -15.0,
+            -7.5
+          ],
+          "want": [
+            -1015.0,
+            -507.5
+          ]
+        },
+        {
+          "repetition": 9,
+          "count": 3,
+          "first": 1014,
+          "last": 1016,
+          "got": [
+            -15.0,
+            -7.5
+          ],
+          "want": [
+            -1015.0,
+            -507.5
+          ]
+        },
+        {
+          "repetition": 13,
+          "count": 2,
+          "first": 1014,
+          "last": 1015,
+          "got": [
+            -15.0,
+            -7.5
+          ],
+          "want": [
+            -1015.0,
+            -507.5
+          ]
+        },
+        {
+          "repetition": 15,
+          "count": 1,
+          "first": 1018,
+          "last": 1018,
+          "got": [
+            -19.0,
+            -9.5
+          ],
+          "want": [
+            -1019.0,
+            -509.5
+          ]
+        },
+        {
+          "repetition": 17,
+          "count": 4,
+          "first": 1010,
+          "last": 1015,
+          "got": [
+            -11.0,
+            -5.5
+          ],
+          "want": [
+            -1011.0,
+            -505.5
+          ]
+        },
+        {
+          "repetition": 19,
+          "count": 4,
+          "first": 1010,
+          "last": 1015,
+          "got": [
+            -1011.0,
+            -5.5
+          ],
+          "want": [
+            -1011.0,
+            -505.5
+          ]
+        },
+        {
+          "repetition": 21,
+          "count": 6,
+          "first": 1004,
+          "last": 1013,
+          "got": [
+            -5.0,
+            -2.5
+          ],
+          "want": [
+            -1005.0,
+            -502.5
+          ]
+        },
+        {
+          "repetition": 23,
+          "count": 2,
+          "first": 1012,
+          "last": 1013,
+          "got": [
+            -13.0,
+            -6.5
+          ],
+          "want": [
+            -1013.0,
+            -506.5
+          ]
+        },
+        {
+          "repetition": 24,
+          "count": 1,
+          "first": 1018,
+          "last": 1018,
+          "got": [
+            1019.0,
+            9.5
+          ],
+          "want": [
+            1019.0,
+            509.5
+          ]
+        },
+        {
+          "repetition": 25,
+          "count": 2,
+          "first": 1008,
+          "last": 1009,
+          "got": [
+            -9.0,
+            -504.5
+          ],
+          "want": [
+            -1009.0,
+            -504.5
+          ]
+        },
+        {
+          "repetition": 28,
+          "count": 4,
+          "first": 1012,
+          "last": 1015,
+          "got": [
+            13.0,
+            6.5
+          ],
+          "want": [
+            1013.0,
+            506.5
+          ]
+        }
+      ]
+    },
+    {
+      "t": 500,
+      "repetitions": 32,
+      "failures": []
+    },
+    {
+      "t": 501,
+      "repetitions": 32,
+      "failures": []
+    },
+    {
+      "t": 504,
+      "repetitions": 32,
+      "failures": [
+        {
+          "repetition": 3,
+          "count": 2,
+          "first": 1006,
+          "last": 1007,
+          "got": [
+            -1007.0,
+            -3.5
+          ],
+          "want": [
+            -1007.0,
+            -503.5
+          ]
+        },
+        {
+          "repetition": 6,
+          "count": 4,
+          "first": 1002,
+          "last": 1007,
+          "got": [
+            1003.0,
+            1.5
+          ],
+          "want": [
+            1003.0,
+            501.5
+          ]
+        },
+        {
+          "repetition": 10,
+          "count": 2,
+          "first": 1000,
+          "last": 1001,
+          "got": [
+            1.0,
+            0.5
+          ],
+          "want": [
+            1001.0,
+            500.5
+          ]
+        },
+        {
+          "repetition": 15,
+          "count": 3,
+          "first": 1003,
+          "last": 1005,
+          "got": [
+            -1004.0,
+            -2.0
+          ],
+          "want": [
+            -1004.0,
+            -502.0
+          ]
+        },
+        {
+          "repetition": 24,
+          "count": 1,
+          "first": 1007,
+          "last": 1007,
+          "got": [
+            1008.0,
+            4.0
+          ],
+          "want": [
+            1008.0,
+            504.0
+          ]
+        },
+        {
+          "repetition": 27,
+          "count": 1,
+          "first": 1005,
+          "last": 1005,
+          "got": [
+            -1006.0,
+            -3.0
+          ],
+          "want": [
+            -1006.0,
+            -503.0
+          ]
+        }
+      ]
+    },
+    {
+      "t": 511,
+      "repetitions": 32,
+      "failures": [
+        {
+          "repetition": 1,
+          "count": 1,
+          "first": 1003,
+          "last": 1003,
+          "got": [
+            -1004.0,
+            -2.0
+          ],
+          "want": [
+            -1004.0,
+            -502.0
+          ]
+        },
+        {
+          "repetition": 6,
+          "count": 3,
+          "first": 1006,
+          "last": 1013,
+          "got": [
+            7.0,
+            3.5
+          ],
+          "want": [
+            1007.0,
+            503.5
+          ]
+        },
+        {
+          "repetition": 7,
+          "count": 4,
+          "first": 1010,
+          "last": 1021,
+          "got": [
+            -1011.0,
+            -5.5
+          ],
+          "want": [
+            -1011.0,
+            -505.5
+          ]
+        },
+        {
+          "repetition": 8,
+          "count": 2,
+          "first": 1014,
+          "last": 1015,
+          "got": [
+            1015.0,
+            7.5
+          ],
+          "want": [
+            1015.0,
+            507.5
+          ]
+        },
+        {
+          "repetition": 9,
+          "count": 1,
+          "first": 1018,
+          "last": 1018,
+          "got": [
+            -1019.0,
+            -9.5
+          ],
+          "want": [
+            -1019.0,
+            -509.5
+          ]
+        },
+        {
+          "repetition": 12,
+          "count": 7,
+          "first": 1008,
+          "last": 1019,
+          "got": [
+            1009.0,
+            4.5
+          ],
+          "want": [
+            1009.0,
+            504.5
+          ]
+        },
+        {
+          "repetition": 15,
+          "count": 2,
+          "first": 1014,
+          "last": 1018,
+          "got": [
+            -1015.0,
+            -7.5
+          ],
+          "want": [
+            -1015.0,
+            -507.5
+          ]
+        },
+        {
+          "repetition": 16,
+          "count": 2,
+          "first": 1002,
+          "last": 1003,
+          "got": [
+            3.0,
+            1.5
+          ],
+          "want": [
+            1003.0,
+            501.5
+          ]
+        },
+        {
+          "repetition": 18,
+          "count": 4,
+          "first": 1000,
+          "last": 1011,
+          "got": [
+            1001.0,
+            0.5
+          ],
+          "want": [
+            1001.0,
+            500.5
+          ]
+        },
+        {
+          "repetition": 24,
+          "count": 2,
+          "first": 1016,
+          "last": 1017,
+          "got": [
+            17.0,
+            8.5
+          ],
+          "want": [
+            1017.0,
+            508.5
+          ]
+        },
+        {
+          "repetition": 26,
+          "count": 1,
+          "first": 1014,
+          "last": 1014,
+          "got": [
+            1015.0,
+            7.5
+          ],
+          "want": [
+            1015.0,
+            507.5
+          ]
+        },
+        {
+          "repetition": 27,
+          "count": 1,
+          "first": 1000,
+          "last": 1000,
+          "got": [
+            -1001.0,
+            -0.5
+          ],
+          "want": [
+            -1001.0,
+            -500.5
+          ]
+        }
+      ]
+    },
+    {
+      "t": 513,
+      "repetitions": 32,
+      "failures": []
+    },
+    {
+      "t": 520,
+      "repetitions": 32,
+      "failures": [
+        {
+          "repetition": 3,
+          "count": 6,
+          "first": 1012,
+          "last": 1037,
+          "got": [
+            -1013.0,
+            -6.5
+          ],
+          "want": [
+            -1013.0,
+            -506.5
+          ]
+        },
+        {
+          "repetition": 9,
+          "count": 5,
+          "first": 1014,
+          "last": 1039,
+          "got": [
+            -15.0,
+            -7.5
+          ],
+          "want": [
+            -1015.0,
+            -507.5
+          ]
+        },
+        {
+          "repetition": 18,
+          "count": 6,
+          "first": 1022,
+          "last": 1037,
+          "got": [
+            23.0,
+            511.5
+          ],
+          "want": [
+            1023.0,
+            511.5
+          ]
+        },
+        {
+          "repetition": 24,
+          "count": 7,
+          "first": 1012,
+          "last": 1039,
+          "got": [
+            1013.0,
+            6.5
+          ],
+          "want": [
+            1013.0,
+            506.5
+          ]
+        },
+        {
+          "repetition": 30,
+          "count": 4,
+          "first": 1014,
+          "last": 1035,
+          "got": [
+            1015.0,
+            7.5
+          ],
+          "want": [
+            1015.0,
+            507.5
+          ]
+        }
+      ]
+    },
+    {
+      "t": 528,
+      "repetitions": 32,
+      "failures": [
+        {
+          "repetition": 6,
+          "count": 1,
+          "first": 1028,
+          "last": 1028,
+          "got": [
+            1029.0,
+            14.5
+          ],
+          "want": [
+            1029.0,
+            514.5
+          ]
+        },
+        {
+          "repetition": 8,
+          "count": 2,
+          "first": 1030,
+          "last": 1031,
+          "got": [
+            1031.0,
+            15.5
+          ],
+          "want": [
+            1031.0,
+            515.5
+          ]
+        },
+        {
+          "repetition": 26,
+          "count": 1,
+          "first": 1028,
+          "last": 1028,
+          "got": [
+            29.0,
+            14.5
+          ],
+          "want": [
+            1029.0,
+            514.5
+          ]
+        }
+      ]
+    },
+    {
+      "t": 532,
+      "repetitions": 32,
+      "failures": []
+    },
+    {
+      "t": 550,
+      "repetitions": 32,
+      "failures": []
+    },
+    {
+      "t": 600,
+      "repetitions": 32,
+      "failures": []
+    },
+    {
+      "t": 1000,
+      "repetitions": 10,
+      "failures": []
+    },
+    {
+      "t": 1001,
+      "repetitions": 10,
+      "failures": []
+    },
+    {
+      "t": 1024,
+      "repetitions": 10,
+      "failures": []
+    },
+    {
+      "t": 2048,
+      "repetitions": 10,
+      "failures": []
+    },
+    {
+      "t": 2050,
+      "repetitions": 10,
+      "failures": []
+    },
+    {
+      "t": 4100,
+      "repetitions": 10,
+      "failures": []
+    },
+    {
+      "t": 64,
+      "repetitions": 32,
+      "failures": []
+    },
+    {
+      "t": 128,
+      "repetitions": 32,
+      "failures": []
+    },
+    {
+      "t": 256,
+      "repetitions": 32,
+      "failures": []
+    },
+    {
+      "t": 384,
+      "repetitions": 32,
+      "failures": []
+    },
+    {
+      "t": 480,
+      "repetitions": 32,
+      "failures": []
+    },
+    {
+      "t": 496,
+      "repetitions": 32,
+      "failures": []
+    }
+  ]
+}

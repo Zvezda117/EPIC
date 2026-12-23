@@ -1,0 +1,89 @@
+{
+  "fft": "ASDSIP",
+  "soc": "Ascend910_9362",
+  "torch_npu": "2.8.0.post4",
+  "hf32": false,
+  "cann": {
+    "kernel_count": 44,
+    "summed_task_us": 360.033,
+    "groups": [
+      {
+        "op": "ReduceSum",
+        "core": "MIX_AIV",
+        "count": 8,
+        "total_us": 97.259,
+        "median_us": 12.99
+      },
+      {
+        "op": "Mul",
+        "core": "AI_VECTOR_CORE",
+        "count": 17,
+        "total_us": 63.978,
+        "median_us": 2.86
+      },
+      {
+        "op": "Transpose",
+        "core": "AI_VECTOR_CORE",
+        "count": 3,
+        "total_us": 45.439,
+        "median_us": 16.4
+      },
+      {
+        "op": "BatchMatMulV2",
+        "core": "AI_CORE",
+        "count": 1,
+        "total_us": 31.9,
+        "median_us": 31.9
+      },
+      {
+        "op": "dd_0",
+        "core": "MIX_AIC",
+        "count": 1,
+        "total_us": 31.0,
+        "median_us": 31.0
+      },
+      {
+        "op": "MatMulV2",
+        "core": "AI_CORE",
+        "count": 1,
+        "total_us": 25.62,
+        "median_us": 25.62
+      },
+      {
+        "op": "Add",
+        "core": "AI_VECTOR_CORE",
+        "count": 6,
+        "total_us": 25.199,
+        "median_us": 4.4495000000000005
+      },
+      {
+        "op": "GatherV3",
+        "core": "AI_VECTOR_CORE",
+        "count": 1,
+        "total_us": 20.999,
+        "median_us": 20.999
+      },
+      {
+        "op": "Sub",
+        "core": "AI_VECTOR_CORE",
+        "count": 3,
+        "total_us": 11.44,
+        "median_us": 3.1
+      },
+      {
+        "op": "Pack",
+        "core": "AI_VECTOR_CORE",
+        "count": 2,
+        "total_us": 5.359,
+        "median_us": 2.6795
+      },
+      {
+        "op": "RealDiv",
+        "core": "AI_VECTOR_CORE",
+        "count": 1,
+        "total_us": 1.84,
+        "median_us": 1.84
+      }
+    ]
+  }
+}

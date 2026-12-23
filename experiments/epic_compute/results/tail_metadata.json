@@ -1,0 +1,71 @@
+{
+  "tail0": {
+    "fft": "ASDSIP",
+    "soc": "Ascend910_9362",
+    "torch_npu": "2.8.0.post4",
+    "hf32": false,
+    "device": "npu:0",
+    "torch": "2.8.0+cpu",
+    "rep": 0,
+    "sources": {
+      "src/python/field_compute.py": "a3b7558511b4ad4b224dfc5cce1322d325d20a26ec91208591cd93eb283511b1",
+      "src/ascend/fft_plan.py": "3dfb28c62b513af356d3e9b5764a767d1e5b9b998d6277c45deb67aa78584650",
+      "experiments/epic_compute/holdout.py": "3ac20ee81f282e632b70791f9dd6128e43df5a4c20f1cab225a31d1668d173cb",
+      "experiments/epic_compute/benchmark.py": "5b4191b4908d5b2ee13973a5f82433b29f8be663a94f38cbc3374fd432a7a8fb",
+      "experiments/epic_compute/workloads.py": "304f8616a1744867d1ea2c4431b287410373e1d85a2eb53cf4722e09a3696077"
+    }
+  },
+  "tail1": {
+    "fft": "ASDSIP",
+    "soc": "Ascend910_9362",
+    "torch_npu": "2.8.0.post4",
+    "hf32": false,
+    "device": "npu:0",
+    "torch": "2.8.0+cpu",
+    "rep": 1,
+    "sources": {
+      "src/python/field_compute.py": "a3b7558511b4ad4b224dfc5cce1322d325d20a26ec91208591cd93eb283511b1",
+      "src/ascend/fft_plan.py": "3dfb28c62b513af356d3e9b5764a767d1e5b9b998d6277c45deb67aa78584650",
+      "experiments/epic_compute/holdout.py": "3ac20ee81f282e632b70791f9dd6128e43df5a4c20f1cab225a31d1668d173cb",
+      "experiments/epic_compute/benchmark.py": "5b4191b4908d5b2ee13973a5f82433b29f8be663a94f38cbc3374fd432a7a8fb",
+      "experiments/epic_compute/workloads.py": "304f8616a1744867d1ea2c4431b287410373e1d85a2eb53cf4722e09a3696077"
+    }
+  },
+  "tail2": {
+    "fft": "ASDSIP",
+    "soc": "Ascend910_9362",
+    "torch_npu": "2.8.0.post4",
+    "hf32": false,
+    "device": "npu:0",
+    "torch": "2.8.0+cpu",
+    "rep": 2,
+    "sources": {
+      "src/python/field_compute.py": "a3b7558511b4ad4b224dfc5cce1322d325d20a26ec91208591cd93eb283511b1",
+      "src/ascend/fft_plan.py": "3dfb28c62b513af356d3e9b5764a767d1e5b9b998d6277c45deb67aa78584650",
+      "experiments/epic_compute/holdout.py": "3ac20ee81f282e632b70791f9dd6128e43df5a4c20f1cab225a31d1668d173cb",
+      "experiments/epic_compute/benchmark.py": "5b4191b4908d5b2ee13973a5f82433b29f8be663a94f38cbc3374fd432a7a8fb",
+      "experiments/epic_compute/workloads.py": "304f8616a1744867d1ea2c4431b287410373e1d85a2eb53cf4722e09a3696077"
+    }
+  },
+  "input0": {
+    "source": "be5554d497aa7bb826b447b1557f295efa82a84aad0f89b3f5138305b9d50357",
+    "hz": 158912037.03703704,
+    "channel": 0,
+    "voltage": "65a4299582dc03522a16da80ee440931e37dc12b3b4af28a4b3a07fa9ff6f7aa",
+    "enu": "026279c539718be466bfa8806d452fd470338ef912726407460cb109d6b8f247"
+  },
+  "input16": {
+    "source": "be5554d497aa7bb826b447b1557f295efa82a84aad0f89b3f5138305b9d50357",
+    "hz": 159375000.0,
+    "channel": 16,
+    "voltage": "79f292df263ba3bbc4ac0598d238617c0283e9c1b82107d9791f13f0259103d2",
+    "enu": "026279c539718be466bfa8806d452fd470338ef912726407460cb109d6b8f247"
+  },
+  "input31": {
+    "source": "be5554d497aa7bb826b447b1557f295efa82a84aad0f89b3f5138305b9d50357",
+    "hz": 159809027.7777778,
+    "channel": 31,
+    "voltage": "46c708c62cdd4d9f350f52a8c36d988bffb447018b4d95a91f0c985786638214",
+    "enu": "026279c539718be466bfa8806d452fd470338ef912726407460cb109d6b8f247"
+  }
+}

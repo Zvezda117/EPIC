@@ -1,0 +1,81 @@
+{
+  "seed": 9150731,
+  "scenes": 64,
+  "files": {
+    "inputs/aavs2-all-32.npz": "d96258dc4dd22edd7c01d8677cd01fcf145083c402a08557cccd6e2103f5169c",
+    "inputs/aavs2-tail.npz": "7829253e2d8c8b6206f83cd45fd04ab580f93ac88f44deedee0cfc769de98f98",
+    "lwa/lwa_1800.tbn": "49bef2cae5bca5daf8b4074567e9819af800f677b1b77a9d5bbe8f3c4dd353cc",
+    "lwa/SSMIF_131031.txt": "f00c56ba6a835c61eb34285252f3e685531865706b9855f8ede56c4cac6c8b2a",
+    "eda23.npz": "3fc90326770cd24e755d3cf38f05b86614c80d2e506a84bce7e0529bd36e78f3"
+  },
+  "protocol": "4f3858c6a0d3f6aa447c69be318ac74acdd4fb8610ea3c11312874b2b58d98ac",
+  "machine": "aarch64",
+  "python": "3.12.9",
+  "numpy": "1.26.4",
+  "backgrounds": {
+    "A16": {
+      "scale": 0.003163811309594872,
+      "directions": 24610,
+      "bands": 1,
+      "stands": 256,
+      "modes": [
+        "static",
+        "diff"
+      ],
+      "sha256": "48efc9194e59ce48fd8b22d8e358ad58f028a180f917af9549c6625fcf3d388f",
+      "center_over_peak": 2.843431365975813e-15,
+      "stack_relative_max": 9.726764112688677e-16
+    },
+    "A12": {
+      "scale": 0.0029203019801988545,
+      "directions": 24610,
+      "bands": 1,
+      "stands": 256,
+      "modes": [
+        "static",
+        "diff"
+      ],
+      "sha256": "901378667db9e38b2102c8d19cc18184663ed4308ed79f6e6a702385a31ac3e8",
+      "center_over_peak": 3.0404278292224817e-15,
+      "stack_relative_max": 9.92569833801256e-16
+    },
+    "A31": {
+      "scale": 0.0014799610026208086,
+      "directions": 24610,
+      "bands": 1,
+      "stands": 256,
+      "modes": [
+        "static",
+        "diff"
+      ],
+      "sha256": "5d8b1070c053009be7908e99e99a20a7911cfff1e5e0e6f23aa991bd71a69c93",
+      "center_over_peak": 7.506077961289144e-15,
+      "stack_relative_max": 9.336006176354722e-16
+    },
+    "LWA1": {
+      "scale": 0.0998606751191351,
+      "directions": 24498,
+      "bands": 2,
+      "stands": 255,
+      "modes": [
+        "static",
+        "diff"
+      ],
+      "sha256": "3322c116b0da9758787b27424ddcd52866b34d639030692fa286f5b15e1cd628",
+      "center_over_peak": 1.4943531683851551e-15,
+      "stack_relative_max": 1.1743248376935695e-15
+    },
+    "EDA23": {
+      "scale": 0.00015406770273539857,
+      "directions": 24616,
+      "bands": 1,
+      "stands": 256,
+      "modes": [
+        "static"
+      ],
+      "sha256": "919334900116fb9562436ded5074491ba2b5fc9d80cf37a8d47287f32323d4be",
+      "center_over_peak": 1.51048150400367e-15,
+      "stack_relative_max": 1.0361979467608122e-15
+    }
+  }
+}

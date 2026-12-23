@@ -1,0 +1,103 @@
+{
+  "fft": "ASDSIP",
+  "soc": "Ascend910_9362",
+  "torch_npu": "2.8.0.post4",
+  "hf32": false,
+  "cann": {
+    "kernel_count": 60,
+    "summed_task_us": 898.661,
+    "groups": [
+      {
+        "op": "GatherV3",
+        "core": "AI_VECTOR_CORE",
+        "count": 2,
+        "total_us": 324.014,
+        "median_us": 162.007
+      },
+      {
+        "op": "ReduceSum",
+        "core": "MIX_AIV",
+        "count": 10,
+        "total_us": 134.016,
+        "median_us": 13.77
+      },
+      {
+        "op": "Mul",
+        "core": "AI_VECTOR_CORE",
+        "count": 21,
+        "total_us": 115.499,
+        "median_us": 3.18
+      },
+      {
+        "op": "ScatterUpdate",
+        "core": "AI_VECTOR_CORE",
+        "count": 1,
+        "total_us": 77.558,
+        "median_us": 77.558
+      },
+      {
+        "op": "Transpose",
+        "core": "AI_VECTOR_CORE",
+        "count": 4,
+        "total_us": 61.738,
+        "median_us": 16.3095
+      },
+      {
+        "op": "Slice",
+        "core": "AI_VECTOR_CORE",
+        "count": 4,
+        "total_us": 42.68,
+        "median_us": 8.95
+      },
+      {
+        "op": "Add",
+        "core": "AI_VECTOR_CORE",
+        "count": 7,
+        "total_us": 35.478,
+        "median_us": 5.559
+      },
+      {
+        "op": "BatchMatMulV2",
+        "core": "AI_CORE",
+        "count": 1,
+        "total_us": 33.859,
+        "median_us": 33.859
+      },
+      {
+        "op": "dd_0",
+        "core": "MIX_AIC",
+        "count": 1,
+        "total_us": 31.719,
+        "median_us": 31.719
+      },
+      {
+        "op": "Sub",
+        "core": "AI_VECTOR_CORE",
+        "count": 4,
+        "total_us": 22.06,
+        "median_us": 5.15
+      },
+      {
+        "op": "Pack",
+        "core": "AI_VECTOR_CORE",
+        "count": 3,
+        "total_us": 10.0,
+        "median_us": 3.12
+      },
+      {
+        "op": "ZerosLike",
+        "core": "AI_VECTOR_CORE",
+        "count": 1,
+        "total_us": 8.32,
+        "median_us": 8.32
+      },
+      {
+        "op": "RealDiv",
+        "core": "AI_VECTOR_CORE",
+        "count": 1,
+        "total_us": 1.72,
+        "median_us": 1.72
+      }
+    ]
+  }
+}

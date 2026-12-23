@@ -1,0 +1,233 @@
+{
+  "fft": "ASDSIP",
+  "soc": "Ascend910_9362",
+  "torch_npu": "2.8.0.post4",
+  "hf32": false,
+  "slots": [
+    1566,
+    9,
+    1
+  ],
+  "rows": 1566,
+  "samples": [
+    {
+      "validate_upload": 0.228609,
+      "gather": 4.187316,
+      "weight_fill": 2.181812,
+      "sip_including_pack_plan": 4.863401,
+      "pick": 0.864022,
+      "products": 1.273568,
+      "auto_download": 1.031038
+    },
+    {
+      "validate_upload": 0.229708,
+      "gather": 4.182726,
+      "weight_fill": 2.175161,
+      "sip_including_pack_plan": 4.880352,
+      "pick": 0.855762,
+      "products": 1.269917,
+      "auto_download": 1.025009
+    },
+    {
+      "validate_upload": 0.227679,
+      "gather": 4.192716,
+      "weight_fill": 2.174591,
+      "sip_including_pack_plan": 4.867372,
+      "pick": 0.875772,
+      "products": 1.278808,
+      "auto_download": 1.012108
+    },
+    {
+      "validate_upload": 0.238699,
+      "gather": 4.175426,
+      "weight_fill": 2.178021,
+      "sip_including_pack_plan": 4.862491,
+      "pick": 0.874513,
+      "products": 1.249817,
+      "auto_download": 1.031578
+    },
+    {
+      "validate_upload": 0.226959,
+      "gather": 4.189516,
+      "weight_fill": 2.177871,
+      "sip_including_pack_plan": 4.858542,
+      "pick": 0.861972,
+      "products": 1.259037,
+      "auto_download": 1.028808
+    },
+    {
+      "validate_upload": 0.232118,
+      "gather": 4.182776,
+      "weight_fill": 2.199092,
+      "sip_including_pack_plan": 4.878282,
+      "pick": 0.862682,
+      "products": 1.280598,
+      "auto_download": 1.007438
+    },
+    {
+      "validate_upload": 0.25924,
+      "gather": 4.101293,
+      "weight_fill": 2.194152,
+      "sip_including_pack_plan": 4.898282,
+      "pick": 0.848792,
+      "products": 1.279098,
+      "auto_download": 1.037978
+    },
+    {
+      "validate_upload": 0.256319,
+      "gather": 4.117534,
+      "weight_fill": 2.176621,
+      "sip_including_pack_plan": 4.885552,
+      "pick": 0.843652,
+      "products": 1.256546,
+      "auto_download": 1.0499
+    },
+    {
+      "validate_upload": 0.254459,
+      "gather": 4.099893,
+      "weight_fill": 2.175841,
+      "sip_including_pack_plan": 4.886332,
+      "pick": 0.848882,
+      "products": 1.262367,
+      "auto_download": 1.050479
+    },
+    {
+      "validate_upload": 0.25312,
+      "gather": 4.123404,
+      "weight_fill": 2.175231,
+      "sip_including_pack_plan": 4.880272,
+      "pick": 0.858942,
+      "products": 1.300878,
+      "auto_download": 1.046189
+    },
+    {
+      "validate_upload": 0.25373,
+      "gather": 4.130284,
+      "weight_fill": 2.175551,
+      "sip_including_pack_plan": 4.908553,
+      "pick": 0.853932,
+      "products": 1.254937,
+      "auto_download": 1.049019
+    },
+    {
+      "validate_upload": 0.253169,
+      "gather": 4.131854,
+      "weight_fill": 2.177192,
+      "sip_including_pack_plan": 4.883952,
+      "pick": 0.838211,
+      "products": 1.260197,
+      "auto_download": 1.043329
+    }
+  ],
+  "cann": {
+    "kernel_count": 92,
+    "summed_task_us": 5371.713,
+    "groups": [
+      {
+        "op": "GatherV3",
+        "core": "AI_VECTOR_CORE",
+        "count": 4,
+        "total_us": 3791.824,
+        "median_us": 948.9704999999999
+      },
+      {
+        "op": "ReduceSum",
+        "core": "MIX_AIV",
+        "count": 4,
+        "total_us": 586.268,
+        "median_us": 148.197
+      },
+      {
+        "op": "Mul",
+        "core": "AI_VECTOR_CORE",
+        "count": 21,
+        "total_us": 330.214,
+        "median_us": 2.64
+      },
+      {
+        "op": "StridedSlice",
+        "core": "AI_VECTOR_CORE",
+        "count": 18,
+        "total_us": 162.258,
+        "median_us": 8.1
+      },
+      {
+        "op": "TransposeV2",
+        "core": "AI_VECTOR_CORE",
+        "count": 6,
+        "total_us": 136.256,
+        "median_us": 26.779
+      },
+      {
+        "op": "ScatterUpdate",
+        "core": "AI_VECTOR_CORE",
+        "count": 2,
+        "total_us": 111.438,
+        "median_us": 55.718999999999994
+      },
+      {
+        "op": "Slice",
+        "core": "AI_VECTOR_CORE",
+        "count": 16,
+        "total_us": 75.338,
+        "median_us": 4.64
+      },
+      {
+        "op": "dd_0",
+        "core": "MIX_AIC",
+        "count": 1,
+        "total_us": 32.719,
+        "median_us": 32.719
+      },
+      {
+        "op": "MatMulV2",
+        "core": "AI_CORE",
+        "count": 1,
+        "total_us": 30.5,
+        "median_us": 30.5
+      },
+      {
+        "op": "Add",
+        "core": "AI_VECTOR_CORE",
+        "count": 7,
+        "total_us": 29.42,
+        "median_us": 2.66
+      },
+      {
+        "op": "Transpose",
+        "core": "AI_VECTOR_CORE",
+        "count": 2,
+        "total_us": 24.32,
+        "median_us": 12.16
+      },
+      {
+        "op": "Pack",
+        "core": "AI_VECTOR_CORE",
+        "count": 3,
+        "total_us": 22.779,
+        "median_us": 7.86
+      },
+      {
+        "op": "Sub",
+        "core": "AI_VECTOR_CORE",
+        "count": 4,
+        "total_us": 21.239,
+        "median_us": 5.03
+      },
+      {
+        "op": "ZerosLike",
+        "core": "AI_VECTOR_CORE",
+        "count": 2,
+        "total_us": 15.18,
+        "median_us": 7.59
+      },
+      {
+        "op": "RealDiv",
+        "core": "AI_VECTOR_CORE",
+        "count": 1,
+        "total_us": 1.96,
+        "median_us": 1.96
+      }
+    ]
+  }
+}
