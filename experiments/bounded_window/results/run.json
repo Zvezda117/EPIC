@@ -1,0 +1,157 @@
+{
+  "fft": "cuFFT",
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "cuda": "12.8",
+  "device": "cuda:0",
+  "methods": [
+    "square",
+    "edge",
+    "edge24"
+  ],
+  "python": "3.12.13",
+  "torch": "2.9.1+cu128",
+  "numpy": "2.4.4",
+  "scipy": "1.17.1",
+  "beta": 9.757834558384085,
+  "beta6": 16.624705886815498,
+  "inputs": {
+    "Ghana-Aug": {
+      "input_sha256": "2cd4d0e9820415b2bb8eae2afbd14362a5279838d1f1a89fa2f0a634228012a8",
+      "baseline_sha256": "58dccee2029436bd2c0357a883f0946e10dc0f78c2af32885b51130c06e85e7e",
+      "images_sha256": "4321806c5b6922287c248483a8faf76f521a806c27a81849374e41cfcb62300a",
+      "shape": [
+        1024,
+        513,
+        24,
+        2
+      ],
+      "reference_sha256": null
+    },
+    "AAVS2": {
+      "input_sha256": "60c4a744fa88edfe26b9fd1395b466384d29ce2fe6e87f614f7c6a096c63c24e",
+      "baseline_sha256": "1c3017e84fb0948639dc64959ae63f89f9326c7bae140f2fc1cff2d731bfb0a0",
+      "images_sha256": "5a0949e966a61a231ba3efbe2721acfa19d53f4a34e0becec24f170abe6bcbf8",
+      "shape": [
+        4100,
+        32,
+        256,
+        2
+      ],
+      "reference_sha256": "80cf1cf52cc58f5cba4d8483566ae3d8272b8c76d2d012080adab2e9ed227068"
+    },
+    "AAVS2-tail": {
+      "input_sha256": "bddeddd7b1fcb1a4e0897cfa4908e667c3b7827a4b6e585ae42328301be91f4d",
+      "baseline_sha256": "bc713f633d727888258f20df9e30fb5ed09b11fb169200005b30df3af1219851",
+      "images_sha256": "cda180dbeeaa3a3aefeb49057172fc4b5ce15b810f3e87ede64617e687d9571b",
+      "shape": [
+        4092,
+        32,
+        256,
+        2
+      ],
+      "reference_sha256": null
+    },
+    "Ghana-May": {
+      "input_sha256": "c690d4a9b35aad5f18e2a4ef9f8f6aee39924f6ba1d92f043903452703500e97",
+      "baseline_sha256": "b03ac4949130fed7dc6963a94bc656ce206bf00b93e01c2f50bee8ce0cd1c278",
+      "images_sha256": "d6e8f43dd2586ad41df5cead0580268024aa4475ba5b76c709fc9baa8253dbfa",
+      "shape": [
+        1024,
+        513,
+        24,
+        2
+      ],
+      "reference_sha256": null
+    },
+    "Bangladesh": {
+      "input_sha256": "c3aa0263381644aa4f433c6ccaa5e40bd4d1ab0b04ac0e087bae7f15395795fb",
+      "baseline_sha256": "18a4bef0cec08d388c5f1179f59540e0cb291f021526ac947f001b4a7258e1de",
+      "images_sha256": "86bf5f8a2f057986b82df950e97be65e4c74543f78b97ef53ee69225293075c7",
+      "shape": [
+        1024,
+        513,
+        24,
+        2
+      ],
+      "reference_sha256": null
+    },
+    "Mauritius": {
+      "input_sha256": "1b78d4cb371785227127415ecff3a0a39d3f4c5fa72c1166151ca3d12106487c",
+      "baseline_sha256": "4b22b1d1c64733fc3274881357e23b88393df90ae61194b3563d88b68b7bdde3",
+      "images_sha256": "800a5f868d6650abc4db47c787fdc27d9cc423f22103c6e1a3814cf0630d0d25",
+      "shape": [
+        4096,
+        513,
+        24,
+        2
+      ],
+      "reference_sha256": null
+    }
+  },
+  "sources": {
+    "experiments/epic_widefield/replay.py": "28ffa991c36ae4eb5120d2f0f8d0c25d4e19c09576893eee15d6d88792263f8a",
+    "src/python/field_kernel.py": "7f0438bbe6b387c29b7e620a6a06104a84b9b3855661b897965f3b400cf0db1b",
+    "src/python/field_imager.py": "2d2e29d7c0c2e9ef01b94a691d039f5adaa6f56e3062c05d6c2abfec4624e61f",
+    "src/python/lband_fx.py": "d07fcd87cd333cb0e7c17ca69bfd84cf3b4bb6c794e018e24447e6f7f62031f4",
+    "src/fx/lband_fx.cu": "dbee38b57ed3c3e47b83ddaa8418d5e09ed4613c6aea4acdc5a40ba2587dbe61",
+    "experiments/bounded_window/study.py": "0e4dabb196f06bc65a17aa9c88a49ef944956f0e98c524bfdc4455e51e6367bf",
+    "experiments/bounded_window/tart.py": "188703ba98047524795fc175976383e83d70e21be2e89000184926d4fa2677aa",
+    "experiments/bounded_window/prepare.py": "5a0839ccac349af77e497f23c8ab612523944da44a734d4704a2ed68e09a6b24",
+    "src/python/bounded_window.py": "7424cba179a795f9bb6181ca649b3924633a6ca7e367ff988ff8cc7e90b61241",
+    "experiments/ascend/field_study/models.py": "cf8896d56a4712958035535401d318178d661fcef298d6ec48b2d079eba3e789",
+    "experiments/bounded_window/tart_sources.json": "5323e0b7c54380468a428855c2b80e1baa1a1dc675650c33e544dfc765852110"
+  },
+  "cuda_library_sha256": "9e2ef3af891505fc56d570348717b9d3b8fc0f729cf5d3c6eab2d5213247a449",
+  "windows": {
+    "radial": [
+      1.0,
+      0.8683961017032298,
+      0.7290611484257251,
+      0.6056758038227077,
+      0.49783808158144116,
+      0.408248290463863
+    ],
+    "square": [
+      1.0,
+      0.872913535588364,
+      0.7336403105203483,
+      0.7154889969480185,
+      0.609582062184354,
+      0.5973539773369376,
+      0.49891883454359087,
+      0.495788153509045,
+      0.48766023101934614,
+      0.408248290463863,
+      0.408248290463863,
+      0.408248290463863
+    ],
+    "edge": [
+      1.0,
+      0.8771444472009761,
+      0.7385429953557419,
+      0.7192363718850622,
+      0.6121513238366522,
+      0.5993670396922707,
+      0.5011892027049136,
+      0.4972571072332971,
+      0.49100083899363,
+      0.408248290463863,
+      0.40961906371931966,
+      0.408248290463863
+    ],
+    "edge24": [
+      1.0,
+      0.706612446132569,
+      0.5103447349301141,
+      0.5253404923677986,
+      0.3727955105467161,
+      0.39138217668913566,
+      0.2749098332298072,
+      0.2937391350328956,
+      0.30045900304049306,
+      0.2041241452319315,
+      0.22152510026140596,
+      0.23091643337252787
+    ]
+  }
+}

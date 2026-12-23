@@ -1,0 +1,20 @@
+{
+  "ghana": [
+    "https://api.elec.ac.nz/tart/ghana/raw/2026/5/26/data_2026-05-26_22_39_08.909095.hdf",
+    "c7438db34fb51c83facfadedcb43f1be022972b9269bc83f12701108a4ad648e",
+    "https://tart.s3.us-west-2.amazonaws.com/ghana/vis/2026/5/26/vis_2026-05-26_22_40_13.947844.hdf",
+    "e65775086163ed8f5f893419373c576a4a2a835c92ec1e5094281f85c6865c09"
+  ],
+  "bd-iub": [
+    "https://api.elec.ac.nz/tart/bd-iub/raw/2026/4/15/data_2026-04-15_10_02_24.306884.hdf",
+    "df08d5d1c3b7eaafdba0b03f681f5b0eee9a12c823f87b7e368f0d00cc245291",
+    "https://tart.s3.us-west-2.amazonaws.com/bd-iub/vis/2026/4/15/vis_2026-04-15_10_03_29.374480.hdf",
+    "f957eb23373bcf2a070011b3c62b1a13119940f309bd680b7f83c743ecf8e013"
+  ],
+  "mu-udm": [
+    "https://api.elec.ac.nz/tart/mu-udm/raw/2026/3/9/data_2026-03-09_04_25_10.145497.hdf",
+    "a5264434c7b581f212a04546ff757dc17038adfb4a60276b69aaed32fd9849d2",
+    "https://tart.s3.us-west-2.amazonaws.com/mu-udm/vis/2026/3/9/vis_2026-03-09_04_26_33.843438.hdf",
+    "c3eca1e744b43bf490d12b4ab523dcbe572ec8315b5c3249c428003a9ff9c787"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "fft": "cuFFT",
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "cuda": "12.8",
+  "Ghana-Aug": "2cd4d0e9820415b2bb8eae2afbd14362a5279838d1f1a89fa2f0a634228012a8",
+  "AAVS2": "60c4a744fa88edfe26b9fd1395b466384d29ce2fe6e87f614f7c6a096c63c24e",
+  "triton": "3.5.1",
+  "torch": "2.9.1+cu128",
+  "sources": {
+    "experiments/bounded_window/measure.py": "8f26801de3ec10a359a26abf45a08a6a75dcaf901a82ae4e59da9d3b9786b2ba",
+    "src/python/bounded_cuda.py": "b8d8df8674b841ec1873b224a1c3f2a399252ca8ef9dea0998cdc0ded6c3529f",
+    "src/fx/libepic_fx.so": "9e2ef3af891505fc56d570348717b9d3b8fc0f729cf5d3c6eab2d5213247a449",
+    "src/python/field_imager.py": "2d2e29d7c0c2e9ef01b94a691d039f5adaa6f56e3062c05d6c2abfec4624e61f",
+    "src/python/bounded_window.py": "935ab86a5e1bbabbcedeb97add19cf48f6d293cf7994b8148156ed29f95387a3"
+  }
+}

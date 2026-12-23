@@ -1,0 +1,116 @@
+{
+  "seed": 20261223,
+  "directions_per_station": 256,
+  "fractions": [
+    0.0,
+    0.005,
+    0.01,
+    0.015,
+    0.02,
+    0.03,
+    0.04,
+    0.05,
+    0.06,
+    0.08
+  ],
+  "numpy": "2.4.4",
+  "aperture_spacing": 0.4316089950067222,
+  "inputs": {
+    "eda2/data_ch_191/channel_cont_20191123_43184_0.hdf5": "88d1f96e42a9644dc0ee9fd241963c538334a31c0bd1e4f6f34df4d4cb4b1053",
+    "eda.npz": "c810bd4d7fc5c2a3ad800799410663437db1430390c64d01b6fbd58c7575f9f8",
+    "../inputs/aavs2-all-32.npz": "60c4a744fa88edfe26b9fd1395b466384d29ce2fe6e87f614f7c6a096c63c24e",
+    "../inputs/published.npy": "80cf1cf52cc58f5cba4d8483566ae3d8272b8c76d2d012080adab2e9ed227068"
+  },
+  "sources": {
+    "INJECTION.md": "60960ea6423b5e4e606187ddedea8feb354d9a3b0bab3499bade9078d0b0b838",
+    "injection.py": "7035db9d16cbd44b35f26b4a5218d2ccfbdcc95644433903fef4cfed17d0cf94"
+  },
+  "sky_sources": {
+    "sky.py": "ff6535857b70294bb365de1c4281a4ea294bca0e8a605aa0e412b8657d0cfba3",
+    "eda.py": "3321dd19cf56afcaf8b0c77ece11e0df68f32ce6afaf73806b2f1b83cdf59112",
+    "wide.py": "b711c13d7d01a105a4cd1cc2283d34621b4b69f1152406528b4a5738f28a7026",
+    "survey.py": "cdfd0f61556352a2a270c0141a24bf11e4cf153c861d54c858d4067a1e7f7ff4"
+  },
+  "stations": {
+    "EDA2": {
+      "time_unix": 1574481585.1157792,
+      "shape": [
+        262144,
+        256,
+        2
+      ],
+      "feeds": [
+        243,
+        243
+      ],
+      "quadrant_feeds": [
+        [
+          62,
+          62,
+          58,
+          61
+        ],
+        [
+          62,
+          62,
+          58,
+          61
+        ]
+      ],
+      "directions": 17182,
+      "alpha": [
+        13.268810973185472,
+        24.326453252885525
+      ],
+      "p0": 18.797632113035498,
+      "peak_denominator": 1105413.5540391654,
+      "covariance_relative_l2": [
+        1.4007418791957372e-09,
+        1.1554990790657862e-09
+      ],
+      "eligible": 256
+    },
+    "AAVS2": {
+      "time_unix": 1669783659.9229574,
+      "shape": [
+        4100,
+        256,
+        2
+      ],
+      "feeds": [
+        239,
+        226
+      ],
+      "quadrant_feeds": [
+        [
+          58,
+          61,
+          58,
+          62
+        ],
+        [
+          57,
+          57,
+          54,
+          58
+        ]
+      ],
+      "directions": 16599,
+      "alpha": [
+        2.119632231064099,
+        2.1323522861719253
+      ],
+      "p0": 2.1259922586180124,
+      "peak_denominator": 114518.69900271785,
+      "covariance_relative_l2": [
+        1.206487000758119e-07,
+        1.001470834289583e-07
+      ],
+      "eligible": 252
+    }
+  },
+  "outputs": {
+    "injection.csv": "eb98044d3a41ec8f428b228ba307e3e3f96565abe7b5e588294802929e41f1e4",
+    "injection_summary.csv": "4ecae86dbbf7e8b747be1718fcd8be554aa00bd310d3d853a570d8f492b46817"
+  }
+}

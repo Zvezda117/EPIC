@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from source_functions import ROOT
+from source_functions import ROOT, cuda_include
 
 
 class BufferSizeTests(unittest.TestCase):
@@ -29,7 +29,7 @@ int main() {
         with tempfile.TemporaryDirectory() as tmp:
             cpp, exe = Path(tmp)/'size.cpp', Path(tmp)/'size'
             cpp.write_text(source)
-            build = subprocess.run(['g++','-std=c++17','-I/usr/local/cuda-12.1/include',
+            build = subprocess.run(['g++','-std=c++17','-I'+str(cuda_include()),
                                     '-I'+str(ROOT/'src/ex'),str(cpp),'-o',str(exe)],capture_output=True,text=True)
             self.assertEqual(build.returncode,0,build.stderr)
             run = subprocess.run([str(exe)],capture_output=True,text=True)

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EPIC · 从银河平面到弱点源</title>
+<style>
+:root{--bg:#f3f7f8;--ink:#102f43;--muted:#486578;--teal:#00796e;--line:#d7e4e7;--rust:#b73e20}
+*{box-sizing:border-box} body{margin:0;font:16px/1.76 system-ui,"Noto Sans CJK SC","Microsoft Yahei",sans-serif;color:var(--ink);background:var(--bg);font-variant-numeric:tabular-nums}main,nav div{width:min(1140px,94%);margin:auto}nav{background:#0e2c40;color:white}nav div{display:flex;gap:26px;align-items:center;padding:14px 0;font-size:14px;flex-wrap:wrap}nav strong{margin-right:auto;letter-spacing:.15em}a{color:inherit;text-decoration:none}a:hover{color:#40bfae}header{padding:37px 0 29px;display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:end}
+h1,h2,p{margin:0}h1{font-size:clamp(27px,3.45vw,43px);line-height:1.35;margin:9px 0 14px;letter-spacing:-.025em}
+h2{font-size:26px;margin:0 0 6px;line-height:1.4}p{color:var(--muted);max-width:62em}small{color:var(--teal);font-size:13px;font-weight:700;letter-spacing:.08em}.kpis{display:grid;grid-template-columns:1fr 1fr;gap:20px;border-left:2px solid var(--teal);padding:6px 0 6px 26px;color:var(--muted);font-size:14px}
+.kpis b{font-weight:700;color:var(--ink);display:block;font-size:29px;line-height:1.5}
+figure{border:1px solid var(--line);background:white;margin:18px 0;border-radius:12px;overflow:hidden}img{width:100%;display:block;cursor:zoom-in}img:focus{outline:3px solid var(--teal);outline-offset:-3px}figcaption,.note{font-size:14px;color:var(--muted);padding:15px 25px;background:#e8f1f3}
+section{padding-top:35px;margin-top:18px;border-top:1px solid #cfdee4}section small{display:block;margin-bottom:9px}
+.control{border-radius:12px;background:#fff;padding:24px 30px;display:grid;gap:14px 40px;grid-template-columns:1fr 1fr;border:1px solid var(--line)}h3{margin:0 0 9px;font-size:18px}
+label{display:inline-flex;align-items:center;gap:6px;color:var(--muted);font-size:14px;margin:3px 12px 6px 0}select{background:#f7fafb;padding:6px 9px;color:var(--ink);font:inherit;border:1px solid #b1c8ce;border-radius:7px}
+input{accent-color:var(--teal);width:100%}output{font-weight:bold;color:var(--teal)} .row{display:grid;grid-template-columns:6.5em 1fr 6em;align-items:center;font-size:14px;gap:13px;margin:7px 0}.row b{text-align:right}.row i{height:10px;background:#e7eff2;border-radius:3px;overflow:hidden}.row span{display:block;height:100%;background:var(--teal)}
+.note{font-size:13px;padding:9px 0;background:transparent}.control p{font-size:14px}
+details{margin:20px 0}summary{cursor:pointer;font-weight:bold;color:var(--teal)}footer{margin:42px 0 55px;font-size:14px;color:var(--muted)}footer a{color:var(--teal);border-bottom:1px solid}dialog{border:0;padding:0;border-radius:9px;width:97vw;max-width:1800px;max-height:94vh}dialog::backdrop{background:#0c2638df}dialog img{cursor:zoom-out}dialog button{position:fixed;right:3%;top:5%;background:#143851;color:white;font-size:17px;border:none;padding:4px 12px;cursor:pointer}
+@media(max-width:800px){header,.control{grid-template-columns:1fr;gap:14px}nav div{gap:13px}nav strong{width:100%}header{padding:24px 0 14px}.kpis{padding-left:14px}.kpis b{font-size:23px}figcaption,.control{padding:13px}.row{font-size:13px}h2{font-size:21px}dialog img{width:1000px}}
+</style></head><body>
+<nav><div><strong>EPIC　 /　 宽视场成像</strong><a href="#field">重建</a><a href="#recover">点源恢复</a><a href="#speed">计算开销</a><a href="#source">观测来源</a></div></nav>
+<main>
+<header><div><small>低频射电阵列　 /　 2026.12.23</small><h1>从银河平面到弱点源</h1>
+<p>一次电场积分能保留多少成像选择？从 EDA2 的真实银河天图出发，在三个阵列上比较基线加权、候选排序与 GPU 开销。点击任一图版可放大。</p></div>
+<div class="kpis"><div><b>0.889</b>新快照与 159 MHz<br>巡天图的环内相关</div><div><b>542 → 848</b>1555 个多源注入中<br>前五名找回的源数</div></div></header>
+<figure><img src="data:image/png;base64,@eda23@" alt="2023 年实测天空与外部巡天"><figcaption>独立日期的 10 秒相关快照，太阳用于相位自校准。银心与银河平面提供方向检验。与其他天线系统得到的 150 MHz 全天图相关为 0.869。</figcaption></figure>
+<section id="field"><small>01　/　 从物理基线到图像</small><h2>先消除公共窗，再调节角尺度</h2>
+<p>网格化把一条物理基线的响应分散到多个格点。直接按格点距离施加高通会把窗的变化一起滤掉。先用阵元平均响应校正整张周期图，再平滑并相减，主峰位置与物理参考更接近。</p>
+<figure><img src="data:image/png;base64,@window@" alt="AAVS2 实测半人马座 A 及同一观测的注入实验"></figure>
+<figure><img src="data:image/png;base64,@height@" alt="两个接近等高的候选和高度一阶校正"><figcaption>相邻方向的高度相位存在差别。额外积分一阶高度导数，可以把这个变化补入卷积。新注入中物理参考命中 291 个，校正后逐个判断相符，最高像素有 1 个不同。</figcaption></figure></section>
+<section id="recover"><small>02　/　 从单源到多源</small><h2>改变源强，观察各方法的恢复率</h2>
+<p>三幅南天快照分别以本次观测的全阵太阳交叉功率为标尺。每个位置增加一个点源的平均协方差，重新估计太阳贡献。右边给出同一批位置的实际命中数。标尺随观测变化。</p>
+<div class="control" style="margin-top:18px"><div><h3>离开银道与太阳的单源搜索</h3>
+<label>快照<select id="station"><option>EDA2-19</option><option>AAVS2-22</option><option selected>EDA2-23</option></select></label>
+<label>相对源强 <output id="power"></output></label>
+<input id="slider" type="range" min="1" max="81" value="33" aria-label="注入强度索引"><p id="remark"></p></div><div id="rates"></div></div>
+<figure><img src="data:image/png;base64,@recovery@" alt="单源恢复曲线及五个多源背景的命中数量"></figure>
+<details><summary>查看五源电压叠加场景和局部标准化示例</summary><figure><img src="data:image/png;base64,@catalog@" alt="多源候选位置与局部标准化"><figcaption>原实验只比较等权与跨象限，排除 38 个已有峰重合位置。上方扩展表同时比较五种权重，统一排除 45 个。源与候选一一匹配。</figcaption></figure></details></section>
+<section id="speed"><small>03　/　 CUDA 实测</small><h2>在同一台 RTX 3080 上选择成像路径</h2>
+<p>短积分可直接对每帧电压求和。中等积分且出图密集时，可先积累功率再重采样。长积分时，先求天线相关矩阵的 FX 通常更快。</p>
+<div class="control" style="margin-top:18px"><div><h3>单幅等权图的主机往返时间</h3>
+<label>阵列<select id="array"><option>EDA2</option><option>AAVS2</option><option>LWA1</option></select></label>
+<label>网格<select id="grid"><option>64</option><option>128</option><option>256</option><option selected>512</option></select></label>
+<label>帧数<select id="frames"></select></label><p id="winner"></p></div><div id="cost"></div></div>
+<figure><img src="data:image/png;base64,@compute@" alt="三条成像路径在不同输出和帧长下的计算开销"></figure>
+<details><summary>查看四条电场计算路径的比较与单次积分复用</summary><figure><img src="data:image/png;base64,@density@" alt="积分后出图密度与插值对照"></figure></details></section>
+<footer id="source">数据来自 <a href="https://github.com/PaCER-BLINK-Project/imager/blob/e3987ed92c507133a299f18578d49424054c10d6/scripts/simul/eda2/20230205/templates/README.txt">BLINK 真实 EDA2 快照</a>、<a href="https://doi.org/10.25917/5f35032844ed8">Curtin EDA2</a>、<a href="https://zenodo.org/records/10039078">Zenodo AAVS2</a> 和 <a href="https://lda10g.alliance.unm.edu/tutorial/Meteors/">LWA1</a>。复算见 EPIC 仓库 experiments/power_domain 和 experiments/catalog_search。图表与交互数据已嵌入本页，可离线使用。</footer>
+</main>
+<dialog id="zoom"><button aria-label="关闭">×</button><img alt="放大图版"></dialog>
+<script>
+const $=s=>document.getElementById(s),trials=@timings@,curves=@curves@;
+const row=(s,a,label,c)=>'<div class="row"><div>'+s+'</div><i><span style="width:'+a+'%;background:'+c+'"></span></i><b>'+label+'</b></div>';
+const labels=['等权','跨象限','5λ 全秩','5λ 四场','5λ 八场'],colors=['#3466b4','#9669a1','#00796e','#c64924','#ad7a15'];
+function shift(){let q=curves.filter(t=>t.station===$('station').value&&t.mode==='uniform'),i=Number($('slider').value);
+let f=q[i]; $('power').textContent=(100*Number(f.level)).toPrecision(3)+'%';
+$('rates').innerHTML=['uniform','quadrants','gauss5','gauss5_z4','gauss5_z8'].map((k,j)=>{const t=curves.find(a=>a.station===f.station&&a.mode===k&&a.level===f.level);return row(labels[j],100*t.rate,t.hits+' / '+t.valid,colors[j])}).join('');
+$('remark').textContent='从 81 档实测曲线中读数。命中半径 3°，每个位置只取全域最高峰。'}
+function change(){let target=({ 'EDA2-19':.045,'AAVS2-22':.006,'EDA2-23':.0016})[$('station').value];$('slider').value=1+Math.round(80*Math.log(target/.0001)/Math.log(1200));shift()}
+function costs(){const t=trials.find(a=>a.station===$('array').value&&a.size===$('grid').value&&a.n===$('frames').value&&a.job==='one');
+let a=[+t.dft_ms,+t.fx_ms,+t.lag_ms],l=['逐帧 DFT','先相关 FX','积分后出图'];const best=Math.min(...a);
+$('winner').textContent=l[a.indexOf(best)]+' 最快。计时含输入检查、设备传输、计算与回传。';
+$('cost').innerHTML=a.map((v,i)=>row(l[i],100*v/Math.max(...a),v.toFixed(2)+' ms',v===best?'#00796e':'#87a5ba')).join('')}
+function lengths(){let old=$('frames').value||'2048';let ns=trials.filter(t=>t.station===$('array').value&&t.job==='one'&&t.size==='64').map(t=>t.n);
+$('frames').innerHTML=ns.map(n=>'<option>'+n+'</option>').join('');$('frames').value=ns.includes(old)?old:'2048';costs()}
+$('station').onchange=change;$('slider').oninput=shift;$('array').onchange=lengths;$('grid').onchange=costs;$('frames').onchange=costs;change();lengths();
+const zoom=$('zoom'); document.querySelectorAll('figure img').forEach(e=>{e.tabIndex=0;e.onclick=()=>{zoom.querySelector('img').src=e.src;zoom.showModal();zoom.scrollTop=0};e.onkeydown=k=>{if(k.key==='Enter')e.click()}});zoom.onclick=()=>zoom.close();
+</script></body></html>

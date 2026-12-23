@@ -37,7 +37,7 @@ class SkyRunnerTests(unittest.TestCase):
 
     @unittest.skipUnless(os.environ.get('EPIC_FX_TEST_GPU') == '1', 'explicit GPU test required')
     def test_raw_nonzenith_source_recovers_through_cli_with_updated_windows(self):
-        self.check_sky_run('1')
+        self.check_sky_run(os.environ.get('EPIC_FX_TEST_DEVICE', '1'))
 
     @unittest.skipUnless(os.environ.get('EPIC_FX_TEST_TWO_GPU') == '1', 'explicit two-GPU test required')
     def test_two_gpu_sky_tracking(self):

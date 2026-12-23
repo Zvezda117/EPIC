@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EPIC · 从阵元电压追踪天空</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7f8;color:#133147;font:16px/1.75 "Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+article,nav{width:min(1080px,94%);margin:auto}nav{display:flex;align-items:center;flex-wrap:wrap;gap:10px 25px;padding:21px 0;border-bottom:1px solid #cfdde2;font-size:14px}strong{font-weight:700}
+nav b{margin-right:auto;letter-spacing:2px}a{color:#00685e;text-decoration-thickness:1px;text-underline-offset:4px}nav a{text-decoration:none}header{padding:32px 0 21px}h1,h2{letter-spacing:.01em;line-height:1.32;margin:7px 0 14px}h1{font-size:clamp(26px,3.4vw,40px)}h2{font-size:clamp(22px,2.4vw,29px)}p{max-width:860px;margin:10px 0}header p,section p{color:#395369}small,.tag{font-size:13px;font-weight:bold;letter-spacing:.08em;color:#00796e}
+section{padding:40px 0 12px;border-bottom:1px solid #cddce3}figure{background:white;padding:6px;margin:22px 0;border-radius:12px;border:1px solid #dce7e9;overflow:hidden}
+img{display:block;width:100%}.scope{background:#071d32;border-radius:16px;color:#dceef6;display:grid;grid-template-columns:40% 60%;padding:24px;align-items:center}
+#frame{width:100%;max-height:370px;aspect-ratio:1;object-fit:contain}.control{padding:12px 27px 14px 20px}#clock{font:600 clamp(20px,3vw,29px)/1.7 monospace;letter-spacing:-.01em}.control small{color:#70dcd2}#trace{display:block;width:100%;height:auto;margin-top:9px;cursor:crosshair;touch-action:none}
+input{width:100%;accent-color:#61d4bf;margin:9px 0 13px}.controls{display:flex;gap:8px;flex-wrap:wrap}button{font:inherit;font-size:14px;background:#0f3954;border:1px solid #4a7084;color:white;border-radius:6px;padding:5px 14px;cursor:pointer}button:hover{border-color:white}#play{background:#96ede0;color:#10293e;font-weight:bold}
+.control p{font-size:13px;color:#b4cbdc;line-height:1.7;margin:12px 0 0}.note{padding:12px 0;color:#506c7c;font-size:14px}footer{padding:34px 0 65px;font-size:14px}footer a{margin-right:14px}#readout{color:#ffce7d;font:600 17px/1.4 monospace}
+@media(max-width:700px){.scope{grid-template-columns:1fr;padding:12px}#frame{max-height:285px}.control{padding:10px 8px}nav b{width:100%}nav{padding:10px 0}figure{padding:0}header{padding:15px 0}section{padding:26px 0}p{font-size:15px}}
+@media print{.scope,nav{display:none}figure{break-inside:avoid}body{background:white}section{break-before:page}}
+</style>
+<nav><b>EPIC  /  观测手记</b><a href="#radio">电视回波</a><a href="#drift">北天双源</a><a href="#slope">地形与成像</a><a href="#south">南天弱源</a></nav>
+<article>
+<header><small>LWA1　·　新墨西哥州　/　2014 年 4 月 14 日</small>
+<h1>从阵元电压追踪一次短时回波</h1>
+<p>55.25 MHz 附近，南偏东的天空在几十毫秒内突然变亮。拖动时间轴，可以在同一个方向看到信号升起、达到峰值，随后衰减。此处展示实测电压逐帧成像，白圈标出候选方向。</p></header>
+<div class="scope"><canvas width="530" height="530" id="frame" aria-label="北朝上东朝左的天空图"></canvas>
+<div class="control"><small>单帧积分 5.12 ms　·　UTC</small>
+<div id="clock"></div><span id="readout"></span>
+<canvas width="920" height="220" id="trace" aria-label="定向波束功率变化"></canvas>
+<input type="range" id="slider" aria-label="观测时刻" min="0" step="1">
+<div class="controls"><button id="play">慢放</button><button id="back">前一帧</button><button id="ahead">后一帧</button><button id="peak">回到峰值</button></div>
+<p>天空图为 64² 原生网格，北朝上，东朝左，天顶距上限 70°。色阶在全段固定。曲线为白圈方向的定向波束功率，基准是 11:02:10 至 11:02:11 的中位数。</p></div></div>
+<section id="radio"><div class="tag">01　时频证据</div><h2>九条谱线落在同一像素</h2>
+<p>将阵元按编号奇偶拆分，两组在峰值帧都找到方位 153.43°、仰角 69.62° 的信号。中心道波束峰值约为背景的 1,414 倍。下图使用 256² 零填充细化像素采样。</p>
+<figure><img src="@pulse@" alt="峰前和峰后的三张天空图及动态谱"></figure>
+<p>在半秒原始电压中，视频载波两侧同时出现约 60 Hz、15.734 kHz 和二、三次行频谐波。每条谱线独立搜索全场，位置一致。结合峰前的扫频和峰后约 0.33 秒的振幅衰减时间，最合理的解释是模拟电视信号经流星余迹散射形成的回波。单站资料不能唯一确定散射体。</p>
+<figure><img src="@lines@" alt="九张谱线图和场频、行频谐波"></figure></section>
+<section id="drift"><div class="tag">02　天球坐标核验</div><h2>同一小时，两颗亮源沿不同轨迹移动</h2>
+<p>把频率移到载波两边各 25 kHz。三次全场搜索找到的前两个峰都对应天鹅座 A 和仙后座 A，与目录预期相距 0.25° 至 0.66°。第一帧的仙后座 A 更亮。</p>
+<figure><img src="@north@" alt="三幅夜空图"></figure></section>
+<section id="slope"><div class="tag">03　直接成像算法</div><h2>先对齐阵面，再校正剩余高度</h2>
+<p>阵地倾角约 1.82°。坐标旋转后，阵元高度标准差从 85 厘米降到 7 厘米。保留这部分起伏，用 5×5 电场核成图，再把积分后的功率精确重采样至水平坐标。六个样本的双手均图相对误差均在 0.021% 以内。</p>
+<figure><img src="@tilt@" alt="三种高度处理下的残差图"></figure>
+<p>同一张 25,741 像素图，在 RTX 3080 上，3,125 帧积分的中位耗时从直接 DFT 的 23.74 ms 降到 9.72 ms。短至 32 帧时，直接 DFT 用时 0.48 ms，新方法用时 1.01 ms。两项计时都包含主机和显卡间的传输。</p>
+<figure><img src="@paths@" alt="三阵列积分长度与 GPU 耗时"></figure>
+<p>空心点是两次标定，实心点为验证数据。三站都在 128 和 192 帧之间改变排序。这一结果依赖阵列规模和显卡。重采样的几何准备约需 0.49 秒，连续生成多帧图像时才容易摊平。</p></section>
+<section id="south"><div class="tag">04　南天亮源与注入实验</div><h2>把阵列分成四块，只合成不同区域间的信号</h2>
+<p>AAVS2 的 XX 图在扣太阳后仍有八道误选视场边缘。保留跨象限阵元对，减少短基线的弥散背景影响。半人马座 A 附近成为 32 道的第一峰，理论白噪声标准差随之增加约 15%。双手均图原本已全部命中。</p>
+<figure><img src="@centrala@" alt="AAVS2 半人马座 A 的搜索对照"></figure>
+<p>把单个假想点源的随机信号加入真实电压，检验全场第一峰能否落在 3° 以内。AAVS2 首窗在太阳标尺 1% 时，扣太阳为 126/252，跨象限为 252/252。EDA2 在 4% 档则以电压零陷表现较好。右图使用后窗各道未注入图的亮度分布预测恢复比例，再与新波形的注入结果比较。</p>
+<figure><img src="@recovery@" alt="点源注入曲线与新波形验证"></figure></section>
+<footer>公开资料　<a href="https://lda10g.alliance.unm.edu/tutorial/Meteors/">LWA1 录波</a><a href="https://doi.org/10.1002/2013RS005220">流星余迹成像</a><a href="https://www.govinfo.gov/content/pkg/CFR-2013-title47-vol4/pdf/CFR-2013-title47-vol4-sec73-682.pdf">电视标准</a><a href="https://zenodo.org/records/10039078">AAVS2</a><a href="https://doi.org/10.25917/5f35032844ed8">EDA2</a><a href="https://arxiv.org/abs/1207.5861">W snapshots</a></footer>
+</article>
+<script>
+const D=@MOVIE@,get=id=>document.getElementById(id),bytes=atob(D.images),c=get('frame').getContext('2d'),g=get('trace').getContext('2d');
+const s=get('slider'),last=D.times.length-1,M=D.mask.length,f=document.createElement('canvas');f.width=f.height=64;
+const a=f.getContext('2d'),im=a.createImageData(64,64),R=223,sc=R/Math.sin(70*Math.PI/180),pixel=R/(64*Math.sqrt(.125));
+let current=D.peak,handle=0;s.max=last;
+function plot(i){
+ current=Math.max(0,Math.min(last,i));s.value=current;
+ for(let k=0;k<M;k++){let z=D.mask[k],row=64-(z>>6),col=64-(z%64);im.data.set(D.lut[bytes.charCodeAt(current*M+k)],4*(row*64+col))}
+ a.putImageData(im,0,0);c.clearRect(0,0,530,530);c.imageSmoothingEnabled=false;
+ c.save();c.beginPath();c.arc(265,265,R,0,2*Math.PI);c.clip();c.drawImage(f,265-32.5*pixel,265-32.5*pixel,64*pixel,64*pixel);c.restore();
+ c.strokeStyle='#6a91a8';c.lineWidth=1.8;c.beginPath();c.arc(265,265,R,0,2*Math.PI);c.stroke();
+ c.fillStyle='#a8c7d9';c.textAlign='center';c.font='18px sans-serif';c.fillText('北',265,29);c.fillText('东',21,272);c.fillText('西',509,272);c.fillText('南',265,519);
+ c.beginPath();c.arc(265-D.candidate[0]*sc,265-D.candidate[1]*sc,22,0,2*Math.PI);c.strokeStyle='white';c.stroke();
+ get('clock').textContent='11:02:'+D.times[current].toFixed(3);
+ get('readout').textContent=D.db[current].toFixed(1)+' dB';
+ g.clearRect(0,0,920,220);g.font='19px sans-serif';
+ let y=v=>177-v*4.35;for(let v of [0,10,20,30]){g.fillStyle='#a0c0d5';g.fillText(v,6,y(v)+5);g.fillStyle='#28425b';g.fillRect(44,y(v),876,1)}
+ let x=j=>44+870*j/last;g.beginPath();D.db.forEach((v,j)=>j?g.lineTo(x(j),y(v)):g.moveTo(x(j),y(v)));g.strokeStyle='#5dd7bf';g.lineWidth=3;g.stroke();
+ g.fillStyle='#ffce7d';g.fillRect(x(current)-1,10,2,195);g.beginPath();g.arc(x(current),y(D.db[current]),6,0,7);g.fill();
+}
+function pause(){clearInterval(handle);handle=0;get('play').textContent='慢放'}
+s.oninput=()=>{pause();plot(+s.value)};
+get('play').onclick=()=>{if(handle)return pause();plot(0);get('play').textContent='暂停';handle=setInterval(()=>{if(current>=last)return pause();plot(current+1)},38)};
+get('peak').onclick=()=>{pause();plot(D.peak)};
+get('back').onclick=()=>{pause();plot(current-1)};
+get('ahead').onclick=()=>{pause();plot(current+1)};
+get('trace').onclick=e=>{pause();plot(Math.round((920*e.offsetX/e.target.clientWidth-44)*last/870))};
+plot(D.peak)
+</script></html>

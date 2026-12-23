@@ -10,13 +10,13 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from source_functions import ROOT
+from source_functions import ROOT, cuda_include
 
 
 class CudaHostMathTests(unittest.TestCase):
     def test_linear_products_and_common_phase_invariance(self):
         compiler = shutil.which('g++')
-        include = Path('/usr/local/cuda-12.1/include')
+        include = cuda_include()
         if not compiler or not (include / 'cuda_fp16.h').exists():
             self.skipTest('C++ compiler and CUDA half headers required')
         source = (ROOT / 'src/ex/cu_helpers.cuh').read_text()

@@ -24,10 +24,10 @@ class CLIContractTests(unittest.TestCase):
             self.assertIn(option, result.stdout)
 
 
-@unittest.skipUnless(os.environ.get('EPIC_FX_TEST_GPU') == '1', 'explicit GPU1 test required')
+@unittest.skipUnless(os.environ.get('EPIC_FX_TEST_GPU') == '1', 'explicit GPU test required')
 class CLIIntegrationTests(unittest.TestCase):
     def test_partial_window_and_channel_tiles_preserve_mean_and_do_not_overwrite(self):
-        self.check_tiled_run('1')
+        self.check_tiled_run(os.environ.get('EPIC_FX_TEST_DEVICE', '1'))
 
     @unittest.skipUnless(os.environ.get('EPIC_FX_TEST_TWO_GPU') == '1', 'explicit two-GPU test required')
     def test_parallel_two_gpu_workers_preserve_channel_and_time_ranges(self):

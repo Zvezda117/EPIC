@@ -1,8 +1,38 @@
 # EPIC 宽视场直接成像与跨平台验证
 
+> [实验数据与恢复步骤](RESULTS.md)　仓库保留代码、汇总表和论文 PDF。完整明细、FITS、PNG 与中间数组按版本单独分发。
+
 本项目研究非规则射电阵列的电场直接成像。在 **64×64 网格、天顶半径 45°** 的实验中，我们用每根天线 5×5 个网格点，同时校正天线落在格点之间产生的插值误差和天线高度不同引起的相位误差。在 TART 与 AAVS2 公开观测上，相对三维精确 FX 参考图的最差相对 L2 均低于 1%。
 
 [研究分支](https://github.com/Zvezda117/EPIC/tree/ascend/dual-imaging-public-benchmarks) · [实验报告](experiments/epic_widefield/README.md) · [逐道结果](experiments/epic_widefield/results/channels.csv) · [复现说明](experiments/epic_widefield/REPRODUCE.md)
+
+## 积分后加权、独立天图和多源搜索
+
+[最新研究报告](experiments/power_domain/README.md) · [推导与论文稿](experiments/power_domain/THESIS.md) · [2023 EDA2 实测天图](experiments/power_domain/results/eda23.pdf) · [多源场景](experiments/catalog_search/GAUSSIAN.md) · [CUDA 三路径比较](experiments/power_domain/results/compute.pdf) · [复算](experiments/power_domain/REPRODUCE.md)
+
+将积分功率的自项压缩到 9×9 个网格差值，先校正阵元公共窗，再改变基线权重。以 5λ 逐对物理高通图为参考，AAVS2 后窗 32 道均图相对同核参考的误差中位数从 10.915% 降到 0.137%，增加一阶高度导数后降至 **0.0269%**。[一次最高峰位置的翻转](experiments/power_domain/results/height.pdf)说明这个修正如何影响近乎等强的点源。
+
+在 EDA2、AAVS2 和 LWA1 的五个实测背景中，每图叠加五个随机电压源，按局部得分复核五名。在共同可评价的 1555 个源中，等权、跨象限、5λ 逐对和零对角八场分别找回 542、745、832 和 848 个。增加 CUDA FX 对照后，256² 单图在三站均呈现逐帧直接求和、积分后出图、先相关 FX 随积分长度依次领先的区间。
+
+## 70° 北天成像与南天点源恢复
+
+[论文主线与实验取舍](experiments/lwa_sky/THESIS.md) · [LWA1 观测和算法](experiments/lwa_sky/README.md) · [强太阳背景下的点源恢复](experiments/sunbeam/README.md) · [下载、FITS 与复算](experiments/lwa_sky/REPRODUCE.md)
+
+同一份 LWA1 夜间电压同时给出两条恒星时轨迹和一次带电视行频指纹的回波。将成像坐标旋转到拟合阵面，再用原 5×5 足迹校正剩余高度，积分后还原到当地水平像素。70° 视场六个样本中，双手均图最大相对 L2 从 0.427% 降到 **0.0207%**。RTX 3080 上输出 25,741 个方向，3125 帧时中位耗时为 9.72 ms，32 帧时直接电压 DFT 更快。三个阵列的[交点实验](experiments/lwa_sky/results/paths.pdf)显示，在本次硬件和输出尺寸下，实测排序在 128 与 192 帧之间改变。
+
+AAVS2 后窗 XX 的八次离带搜索失误主要与短基线上的边缘结构有关。分四个地理象限、仅合成不同象限间的互相关后，命中从 24/32 提高到 **32/32**。固定白噪声假设下的标准差增加约 15%。两站的电压注入表明，优劣随源强和背景改变。后窗 32 道新波形验证支持从背景图估计不同源强下的恢复比例。
+
+## 双阵列实测天空图与太阳旁瓣
+
+[实测成图报告](experiments/sky_validation/README.md) · [实验方案](experiments/sky_validation/PROTOCOL.md) · [FITS 与复现](experiments/sky_validation/REPRODUCE.md)
+
+从 Curtin EDA2 和 Zenodo AAVS2 两次双极化录波恢复太阳和银河平面。将视场从 45° 扩展到 55°，重求站高响应，并用半人马座 A 的目录方向检验强源旁瓣影响。AAVS2 首次全场离带搜索未达到预期。在事后加入太阳模板扣除后，双手均图在相邻后窗的 32 道都通过了原 3° 门槛。单手仍有失败，完整正反例见报告。
+
+## 续研进展 · RTX 3080 与有界补偿窗
+
+[新实验报告](experiments/bounded_window/README.md) · [复现与核验](experiments/bounded_window/REPRODUCE.md) · [逐组数据](experiments/bounded_window/results/summary.csv)
+
+在原有 5×5 足迹上，把固定高斯窗改为有功率补偿上限的公共电场窗。6 倍上限下，TART 加纳 8 月与 AAVS2 首窗的最差整图相对 L2 分别降至 **0.239% 和 0.296%**。另以加纳 5 月、孟加拉国及毛里求斯录波检查迁移。补偿上限放宽到约 21.7 倍，AAVS2 上新窗与三维 Kaiser–Bessel 拟合的最差误差均约 0.053%。[混合精度对照](experiments/bounded_window/results/mixed_summary.csv)表明，半精度 FFT 下放宽上限仍能减小总图差。短积分还应比较精确电压 DFT。下文保留 427f822 的原始 910C 结果，新增单卡实验单独列出。
 
 ## 研究问题
 

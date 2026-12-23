@@ -1,0 +1,47 @@
+{
+  "SSMIF_131031.txt": {
+    "url": "https://lda10g.alliance.unm.edu/metadata/lwa1/ssmif/SSMIF_131031.txt",
+    "size": 157863,
+    "sha256": "f00c56ba6a835c61eb34285252f3e685531865706b9855f8ede56c4cac6c8b2a"
+  },
+  "LH011_140414_1100_0036_TBN.sdf": {
+    "url": "https://lda10g.alliance.unm.edu/metadata/lwa1/observation/140414_done/LH011_140414_1100_0036_TBN.sdf",
+    "size": 910,
+    "sha256": "8c913281384bf27741a7dccfb7b61d8b9de65f6d5a29b974ef8a1668d84ada0f"
+  },
+  "LH011_0036.tgz": {
+    "url": "https://lda10g.alliance.unm.edu/metadata/lwa1/observation/140414_done/LH011_0036.tgz",
+    "size": 470442,
+    "sha256": "f686bcc904c529288d0a3994952086a42613ff2f63aa7ed40194ef92c9e34113"
+  },
+  "lwa_120.tbn": {
+    "url": "https://lda10g.alliance.unm.edu/tutorial/Meteors/056761_000099453",
+    "offset": 12772500000,
+    "size": 120000000,
+    "sha256": "04c29a2a9d052efaae9a6684ea45e7968edf80426f7dce7874d67d929a085345"
+  },
+  "lwa_1800.tbn": {
+    "url": "https://lda10g.alliance.unm.edu/tutorial/Meteors/056761_000099453",
+    "offset": 191587500000,
+    "size": 120000000,
+    "sha256": "49bef2cae5bca5daf8b4074567e9819af800f677b1b77a9d5bbe8f3c4dd353cc"
+  },
+  "lwa_3540.tbn": {
+    "url": "https://lda10g.alliance.unm.edu/tutorial/Meteors/056761_000099453",
+    "offset": 376788750000,
+    "size": 120000000,
+    "sha256": "17157c257d0268e7fafb796d0211798c6a9b15592401f68c7d29aa396ebed5bf"
+  },
+  "lwa_continuous.tbn": {
+    "url": "https://lda10g.alliance.unm.edu/tutorial/Meteors/056761_000099453",
+    "offset": 12666062500,
+    "size": 1490125000,
+    "sha256": "44449a6aba6e4aee42fc818ad3c483f66827213756800a21c1bd99409e677662"
+  },
+  "lwa_follow.tbn": {
+    "url": "https://lda10g.alliance.unm.edu/tutorial/Meteors/056761_000099453",
+    "offset": 13943312500,
+    "size": 984546875,
+    "sha256": "1c3d479a3c8713cc2fe62a57efc7901759846b41c2aa0d115218ed949690435c"
+  }
+}

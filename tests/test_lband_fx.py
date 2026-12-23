@@ -85,13 +85,13 @@ class CPUContractTests(unittest.TestCase):
 
 
 @unittest.skipUnless(os.environ.get('EPIC_FX_TEST_GPU') == '1',
-                     'GPU tests require explicit EPIC_FX_TEST_GPU=1; GPU1 only')
+                     'GPU tests require explicit EPIC_FX_TEST_GPU=1; EPIC_FX_TEST_DEVICE defaults to 1')
 class GPUOracleTests(unittest.TestCase):
     def check_case(self, v, pos, freq, dirs, center, gains=None, remove=False):
         fx = backend().FXImager
         expected = direct_oracle(v, pos, freq, dirs, center, gains, remove)
         with fx(pos, freq, dirs, center, gains=gains, ntime=len(v),
-                device=1, remove_autocorr=remove) as imager:
+                device=int(os.environ.get("EPIC_FX_TEST_DEVICE", "1")), remove_autocorr=remove) as imager:
             actual = imager.image(v)
             self.assertEqual(actual.dtype, np.float32)
             self.assertEqual(actual.shape, expected.shape)
@@ -143,7 +143,7 @@ class GPUOracleTests(unittest.TestCase):
     def test_shape_finite_and_invalid_device_errors(self):
         fx = backend().FXImager
         args = ([[0., 0., 0.]], [1e9], [[0., 0., 1.]], [0., 0., 1.])
-        with fx(*args, ntime=2, device=1) as imager:
+        with fx(*args, ntime=2, device=int(os.environ.get("EPIC_FX_TEST_DEVICE", "1"))) as imager:
             with self.assertRaises(ValueError):
                 imager.image(np.zeros((1, 1, 1, 2), np.complex64))
             with self.assertRaises(ValueError):

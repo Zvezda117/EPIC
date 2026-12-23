@@ -1,0 +1,87 @@
+{
+  "README.txt": {
+    "url": "https://raw.githubusercontent.com/PaCER-BLINK-Project/imager/e3987ed92c507133a299f18578d49424054c10d6/scripts/simul/eda2/20230205/templates/README.txt",
+    "size": 1434,
+    "sha256": "9c875565c410cc4047239cbd023f00db469f0820b370bed741ba4845d62c1ab3"
+  },
+  "antenna_locations.txt": {
+    "url": "https://raw.githubusercontent.com/PaCER-BLINK-Project/imager/e3987ed92c507133a299f18578d49424054c10d6/scripts/simul/eda2/20230205/templates/antenna_locations.txt",
+    "size": 7259,
+    "sha256": "8d0690375b1f1bc827a6f406ac2fc90e62ade02b2bf73b6c1c18618a9ecb63ec"
+  },
+  "chan_204_20230205T034618.uv/flags": {
+    "url": "https://raw.githubusercontent.com/PaCER-BLINK-Project/imager/e3987ed92c507133a299f18578d49424054c10d6/scripts/simul/eda2/20230205/templates/chan_204_20230205T034618.uv/flags",
+    "size": 16984,
+    "sha256": "2d4a72118f9b3c0d7fd9d4eddfe81ed876f2ea78726a43d111934d4ebd096853"
+  },
+  "chan_204_20230205T034618.uv/header": {
+    "url": "https://raw.githubusercontent.com/PaCER-BLINK-Project/imager/e3987ed92c507133a299f18578d49424054c10d6/scripts/simul/eda2/20230205/templates/chan_204_20230205T034618.uv/header",
+    "size": 264,
+    "sha256": "69091d0c957dec0e17a628b3e57ce2bd4136f571e6b3c70a6b4dcc200d3d7990"
+  },
+  "chan_204_20230205T034618.uv/history": {
+    "url": "https://raw.githubusercontent.com/PaCER-BLINK-Project/imager/e3987ed92c507133a299f18578d49424054c10d6/scripts/simul/eda2/20230205/templates/chan_204_20230205T034618.uv/history",
+    "size": 879,
+    "sha256": "c233dd08a28253139752db7bf917a9beaed87090c8b76d7a1cc869a0f56b0de9"
+  },
+  "chan_204_20230205T034618.uv/vartable": {
+    "url": "https://raw.githubusercontent.com/PaCER-BLINK-Project/imager/e3987ed92c507133a299f18578d49424054c10d6/scripts/simul/eda2/20230205/templates/chan_204_20230205T034618.uv/vartable",
+    "size": 310,
+    "sha256": "14bc62f4d0549894f0c038a45ba57ee54d442c0f4ae628183c790df24a032a0c"
+  },
+  "chan_204_20230205T034618.uv/visdata": {
+    "url": "https://raw.githubusercontent.com/PaCER-BLINK-Project/imager/e3987ed92c507133a299f18578d49424054c10d6/scripts/simul/eda2/20230205/templates/chan_204_20230205T034618.uv/visdata",
+    "size": 5533308,
+    "sha256": "223331041d4198d6d66886881916005c9fbf8f07146b53c6494a8d1d735a4252"
+  },
+  "chan_204_20230205T034618_XX.uv/flags": {
+    "url": "https://raw.githubusercontent.com/PaCER-BLINK-Project/imager/e3987ed92c507133a299f18578d49424054c10d6/scripts/simul/eda2/20230205/templates/chan_204_20230205T034618_XX.uv/flags",
+    "size": 4252,
+    "sha256": "da71681ef0cb9f4aba74cb346fe221acfd9511de02b8ee42cc0acaf9dd61a01a"
+  },
+  "chan_204_20230205T034618_XX.uv/header": {
+    "url": "https://raw.githubusercontent.com/PaCER-BLINK-Project/imager/e3987ed92c507133a299f18578d49424054c10d6/scripts/simul/eda2/20230205/templates/chan_204_20230205T034618_XX.uv/header",
+    "size": 168,
+    "sha256": "9ff9eabd865a08196785db6392a74b5796ec5579c36a103d3182b9e7396b19d6"
+  },
+  "chan_204_20230205T034618_XX.uv/history": {
+    "url": "https://raw.githubusercontent.com/PaCER-BLINK-Project/imager/e3987ed92c507133a299f18578d49424054c10d6/scripts/simul/eda2/20230205/templates/chan_204_20230205T034618_XX.uv/history",
+    "size": 1101,
+    "sha256": "9613ab818da30bfc98d855d85bd9ff7e08df6cd38b4d059da69cdd7c01034519"
+  },
+  "chan_204_20230205T034618_XX.uv/vartable": {
+    "url": "https://raw.githubusercontent.com/PaCER-BLINK-Project/imager/e3987ed92c507133a299f18578d49424054c10d6/scripts/simul/eda2/20230205/templates/chan_204_20230205T034618_XX.uv/vartable",
+    "size": 279,
+    "sha256": "5913afd5ae01562a17c16377817565279ae9bde5cfc2d33856c7f009b1396f9b"
+  },
+  "chan_204_20230205T034618_XX.uv/visdata": {
+    "url": "https://raw.githubusercontent.com/PaCER-BLINK-Project/imager/e3987ed92c507133a299f18578d49424054c10d6/scripts/simul/eda2/20230205/templates/chan_204_20230205T034618_XX.uv/visdata",
+    "size": 1848940,
+    "sha256": "2936c9b4d21bea0afcdb72c461a857812f515a3de649b80fdf92151cbd164c3e"
+  },
+  "chan_204_20230205T034618_YY.uv/flags": {
+    "url": "https://raw.githubusercontent.com/PaCER-BLINK-Project/imager/e3987ed92c507133a299f18578d49424054c10d6/scripts/simul/eda2/20230205/templates/chan_204_20230205T034618_YY.uv/flags",
+    "size": 4252,
+    "sha256": "56050ca9c603c8d0a72b33fa46eb405eeb1c477757df5bd919fd24ff5442ced3"
+  },
+  "chan_204_20230205T034618_YY.uv/header": {
+    "url": "https://raw.githubusercontent.com/PaCER-BLINK-Project/imager/e3987ed92c507133a299f18578d49424054c10d6/scripts/simul/eda2/20230205/templates/chan_204_20230205T034618_YY.uv/header",
+    "size": 168,
+    "sha256": "63e9f2961373baffe002da42d07c5860b9db425f759a4722fb80a449e0375dae"
+  },
+  "chan_204_20230205T034618_YY.uv/history": {
+    "url": "https://raw.githubusercontent.com/PaCER-BLINK-Project/imager/e3987ed92c507133a299f18578d49424054c10d6/scripts/simul/eda2/20230205/templates/chan_204_20230205T034618_YY.uv/history",
+    "size": 1101,
+    "sha256": "575519d430e05304ac28bb345fc13c8511d1521151cc75fa161910e8cedee250"
+  },
+  "chan_204_20230205T034618_YY.uv/vartable": {
+    "url": "https://raw.githubusercontent.com/PaCER-BLINK-Project/imager/e3987ed92c507133a299f18578d49424054c10d6/scripts/simul/eda2/20230205/templates/chan_204_20230205T034618_YY.uv/vartable",
+    "size": 279,
+    "sha256": "5913afd5ae01562a17c16377817565279ae9bde5cfc2d33856c7f009b1396f9b"
+  },
+  "chan_204_20230205T034618_YY.uv/visdata": {
+    "url": "https://raw.githubusercontent.com/PaCER-BLINK-Project/imager/e3987ed92c507133a299f18578d49424054c10d6/scripts/simul/eda2/20230205/templates/chan_204_20230205T034618_YY.uv/visdata",
+    "size": 1848940,
+    "sha256": "16d45807aa74972d92fbe3c80d975c4f8171d23e9296e247c94b312abe8fa7e9"
+  }
+}

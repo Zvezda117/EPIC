@@ -3,6 +3,7 @@ import ast
 import csv
 import datetime
 import os
+import shutil
 import sys
 from pathlib import Path
 
@@ -10,6 +11,13 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'src/python'))
+
+
+def cuda_include():
+    """Resolve headers using the chosen toolkit instead of a fixed version."""
+    nvcc = shutil.which('nvcc')
+    default = Path(nvcc).resolve().parents[1] if nvcc else Path('/usr/local/cuda')
+    return Path(os.environ.get('CUDA_HOME', default)) / 'include'
 
 
 def epic_functions(*names):

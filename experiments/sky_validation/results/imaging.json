@@ -1,0 +1,65 @@
+{
+  "fft": "cuFFT",
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "cuda": "12.8",
+  "torch": "2.9.1+cu128",
+  "triton": "3.5.1",
+  "sources": {
+    "experiments/sky_validation/imaging.py": "91b41297a638a4da61b0654e1603dd8d7fcf3c39acc7c958a0ec35cfbc2f9aef",
+    "experiments/sky_validation/sky.py": "ff6535857b70294bb365de1c4281a4ea294bca0e8a605aa0e412b8657d0cfba3",
+    "experiments/sky_validation/eda.py": "3321dd19cf56afcaf8b0c77ece11e0df68f32ce6afaf73806b2f1b83cdf59112",
+    "experiments/sky_validation/acquire.py": "14cf8e6a33e81636ef81aceb6b2d4bde64d155c7a28a6257d965ac887132fba6",
+    "src/python/bounded_cuda.py": "9bd11d4e73038af4c9feb5f49338e41e6285c4b393f6e6a1b3cf821205db1828",
+    "src/python/bounded_window.py": "7424cba179a795f9bb6181ca649b3924633a6ca7e367ff988ff8cc7e90b61241",
+    "src/python/field_imager.py": "2d2e29d7c0c2e9ef01b94a691d039f5adaa6f56e3062c05d6c2abfec4624e61f",
+    "src/python/field_kernel.py": "7f0438bbe6b387c29b7e620a6a06104a84b9b3855661b897965f3b400cf0db1b",
+    "experiments/sky_validation/sources.json": "244b984c7b40043d2bd95f2a8009caf8ca98148f4a255a40c13d59943d86e942",
+    "experiments/ascend/field_study/models.py": "cf8896d56a4712958035535401d318178d661fcef298d6ec48b2d079eba3e789"
+  },
+  "inputs": {
+    "EDA2": {
+      "mid_unix": 1574481585.1157792,
+      "hz": 149218750.0,
+      "shape": [
+        262144,
+        256,
+        2
+      ],
+      "raw_to_reference": [
+        1.856355968078479e-05,
+        2.4680821191561224e-05,
+        1.4958854308111586e-05
+      ],
+      "relative_covariance": [
+        1.4007418791957372e-09,
+        1.1554990790657856e-09,
+        1.5237324335751453e-08
+      ]
+    },
+    "AAVS2": {
+      "mid_unix": 1669783659.9229574,
+      "hz": 159375000.0,
+      "shape": [
+        4100,
+        256,
+        2
+      ],
+      "raw_to_reference": [
+        7.726318078175813e-05,
+        6.868214190616377e-05,
+        6.157355314384332e-06
+      ],
+      "relative_covariance": [
+        1.206487000758119e-07,
+        1.0014708342895838e-07,
+        6.383439602094462e-08
+      ]
+    }
+  },
+  "outputs": {
+    "EDA2-64.npz": "6500570295f40e9a2807ba7aa68d6667295fc6de46dd6c6b1729b36d34e5d5a4",
+    "EDA2-256.npz": "c523ae8befbf5d7ec4a9b6e6dd6296600a1417a9831395877737104a26e1891e",
+    "AAVS2-64.npz": "4afe7c26f1a2fe5bce2d788bd58428be9092302979f84991285ba101b304be2e",
+    "AAVS2-256.npz": "d063f6d20a6ce6bacd294908c4dc68c0a6490fa3f8379bef6150398cd8512a38"
+  }
+}

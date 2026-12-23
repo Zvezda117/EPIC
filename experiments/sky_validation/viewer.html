@@ -1,0 +1,68 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EPIC 实测天空图 · EDA2 与 AAVS2</title>
+<style>
+*{box-sizing:border-box}
+html{background:#edf3f4;color:#1b354a;font:17px/1.85 system-ui,'Noto Sans CJK SC',sans-serif}
+main{max-width:1080px;margin:auto;padding:4vw min(5vw,62px) 6vw;background:white;border-top:7px solid #107669}
+body{margin:0}small{color:#226c69;letter-spacing:.08em}h1,h2,h3{line-height:1.5;letter-spacing:-.015em}
+h1{font-size:clamp(24px,3.3vw,35px)}h2{margin:2.2em 0 .7em;border-bottom:1px solid #c2d3dc;padding-bottom:.5em;font-size:1.35em}
+a,strong{color:#036c61}a{text-underline-offset:4px}p,li{margin:1em auto}img{max-width:100%;height:auto;display:block;margin:auto}
+pre{padding:1em;background:#f0f4f6;overflow:auto;font-size:.83em}code{overflow-wrap:anywhere}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:.91em}
+td,th{padding:.52em .8em;border-bottom:1px solid #d9e3e8;min-width:95px}th{color:white;background:#183749}th:first-child{min-width:152px}tbody tr:nth-child(even){background:#f4f8fa}
+article{border-top:3px solid #183749;margin-top:3em;padding-top:1.4em}
+figure{margin:2em auto 1em;background:#eff4f4;padding:20px 25px;border-radius:12px}
+.demo{display:grid;grid-template-columns:minmax(190px,1fr) 1.2fr;gap:5%;align-items:center}
+canvas{width:100%;max-width:380px;display:block;margin:auto}
+.demo h3{font-size:1.25em;margin:.2em 0 .7em}select,button,.zip{font:inherit;font-size:.92em;border:1px solid #aabcc4;border-radius:6px;padding:.3em .7em;background:white;color:#14546a;cursor:pointer}
+input{display:block;accent-color:#087568;width:100%;margin:12px 0 16px}
+.demo output{display:block;font-size:2em;color:#05655a;font-weight:700;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.demo p{font-size:.9em;line-height:1.65;margin:.55em 0}
+.zip{color:white;background:#026e62;text-decoration:none;display:inline-block}
+@media(max-width:660px){.demo{display:block}figure{padding:16px}canvas{max-width:280px}main{padding:5vw}table{min-width:600px}html{font-size:16px}}
+@media print{html{background:white;font-size:10.5pt}main{padding:0}figure,table,tr,img{break-inside:avoid}h1,h2{break-after:avoid}article{break-before:page}pre{white-space:pre-wrap;overflow-wrap:anywhere}}
+</style></head><body><main><small>EPIC　/　射电干涉成像　　2026.12.23</small>
+<!-- ARTICLE -->
+<figure><div class="demo">
+<canvas width="724" height="724" id="sky" aria-label="55 度天顶视场中的剩余功率和最亮点"></canvas>
+<div><h3>调节太阳扣除量，观察最高峰的位置</h3>
+<select id="array" aria-label="台站"><option>AAVS2</option><option>EDA2</option></select>
+<p>搜索区最高峰距半人马座 A 目录中心</p><output id="distance"></output>
+<label for="dose">太阳模板强度　<b id="percent"></b></label>
+<input type="range" id="dose" value="100" min="0" max="120" step="1">
+<button id="none">不扣除</button> <button id="full">使用拟合值</button>
+<p>白圈为目录位置，青色十字为最高峰。灰区排除太阳周围 10° 和银河平面两侧各 12°。显示范围为原图峰值的 −1.5% 至 2.5%，超出色标的数值仍用于搜索。</p>
+<p>本图使用 55° 的双手均图，范围比上图更大。切换台站或拖动滑块，按实际 FITS 像素重新搜索。</p>
+</div></div></figure>
+<script>
+const recorded=@@DATA@@, lut=@@LUT@@;
+for(const item of Object.values(recorded))item.pixels=new Float32Array(Uint8Array.from(atob(item.pixels),c=>c.charCodeAt(0)).buffer);
+const byId=id=>document.getElementById(id);
+function measure(name,dose,paint){
+ const d=recorded[name], p=d.pixels;
+ let high=-Infinity,pos=-1;
+ for(let i=0;i<p.length;i+=6){
+   const v=(p[i+2]-dose*p[i+3])/d.mag;
+   if(p[i+5] && v>high){high=v;pos=i}
+   if(paint)paint(p[i],p[i+1],v,p[i+5]);
+ }
+ return {x:p[pos],y:p[pos+1],deg:p[pos+4],target:d.target};
+}
+function draw(){
+ const ctx=byId('sky').getContext('2d'), dose=Number(byId('dose').value)/100;
+ ctx.clearRect(0,0,724,724);
+ const result=measure(byId('array').value,dose,(x,y,v,ok)=>{
+    const rgb=lut[Math.max(0,Math.min(255,Math.round((v+.015)/.04*255)))];
+    ctx.fillStyle=ok?'rgb('+rgb.join(',')+')':'#d4e0e4';
+    ctx.fillRect(4*x,4*y,4,4);
+ });
+ ctx.lineWidth=3;ctx.strokeStyle='white';ctx.beginPath();ctx.arc(4*result.target[0]+2,4*result.target[1]+2,24,0,2*Math.PI);ctx.stroke();
+ const x=4*result.x+2,y=4*result.y+2;
+ ctx.strokeStyle='#1fffe5';ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(x-15,y);ctx.lineTo(x+15,y);ctx.moveTo(x,y-15);ctx.lineTo(x,y+15);ctx.stroke();
+ byId('distance').textContent=result.deg.toFixed(3)+'°';
+ byId('percent').textContent=byId('dose').value+'%';
+}
+byId('array').onchange=byId('dose').oninput=draw;
+byId('none').onclick=()=>{byId('dose').value=0;draw()};
+byId('full').onclick=()=>{byId('dose').value=100;draw()};
+draw();
+</script>

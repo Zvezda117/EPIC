@@ -1,0 +1,5 @@
+{
+  "fft": "cuFFT",
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "cuda": "12.8"
+}

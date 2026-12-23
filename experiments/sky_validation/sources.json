@@ -1,0 +1,127 @@
+{
+  "eda2/EDA2_parameters/antenna_locations_eda2.txt": {
+    "url": "https://ddfe.curtin.edu.au/5f35032844ed8/Holography_for_publication/EDA2_parameters/antenna_locations_eda2.txt",
+    "sha256": "8d0690375b1f1bc827a6f406ac2fc90e62ade02b2bf73b6c1c18618a9ecb63ec",
+    "bytes": 7259
+  },
+  "eda2/EDA2_parameters/chan_191_selfcal_pha_XX.txt": {
+    "url": "https://ddfe.curtin.edu.au/5f35032844ed8/Holography_for_publication/EDA2_parameters/chan_191_selfcal_pha_XX.txt",
+    "sha256": "021669eb6905b13439684d63c1e309b92d40c4bee0897c9a20fa3e864d334e89",
+    "bytes": 3698
+  },
+  "eda2/EDA2_parameters/chan_191_selfcal_pha_YY.txt": {
+    "url": "https://ddfe.curtin.edu.au/5f35032844ed8/Holography_for_publication/EDA2_parameters/chan_191_selfcal_pha_YY.txt",
+    "sha256": "a7959531be48d1d16906249f6f5fec12f5f33794b5ced8ce134a4ba424e29624",
+    "bytes": 3660
+  },
+  "eda2/EDA2_parameters/instr_config_eda2.txt": {
+    "url": "https://ddfe.curtin.edu.au/5f35032844ed8/Holography_for_publication/EDA2_parameters/instr_config_eda2.txt",
+    "sha256": "4eb86b3a295ad235f6bbd95a41cb7a370e9ee463ddfdce35b0dde41ff071667c",
+    "bytes": 10716
+  },
+  "eda2/data_ch_191/beam_correlation_M_50.mat": {
+    "url": "https://ddfe.curtin.edu.au/5f35032844ed8/Holography_for_publication/data_ch_191/beam_correlation_M_50.mat",
+    "sha256": "62513ede95f115726d911b6e777297d0b5b893b998fb274ec4663926276d1638",
+    "bytes": 2095319
+  },
+  "eda2/data_ch_191/beam_correlation_M_80.mat": {
+    "url": "https://ddfe.curtin.edu.au/5f35032844ed8/Holography_for_publication/data_ch_191/beam_correlation_M_80.mat",
+    "sha256": "fdca04ef68d0b1c968adc5bd0f86a7f186872a998543c5b2d73ce3564c097e63",
+    "bytes": 2221082
+  },
+  "eda2/data_ch_191/channel_cont_20191123_43184_0.hdf5": {
+    "url": "https://ddfe.curtin.edu.au/5f35032844ed8/Holography_for_publication/data_ch_191/channel_cont_20191123_43184_0.hdf5",
+    "sha256": "88d1f96e42a9644dc0ee9fd241963c538334a31c0bd1e4f6f34df4d4cb4b1053",
+    "bytes": 287325784
+  },
+  "eda2/data_ch_191/params.mat": {
+    "url": "https://ddfe.curtin.edu.au/5f35032844ed8/Holography_for_publication/data_ch_191/params.mat",
+    "sha256": "bde0a9d1cf3e85d303b5f4af30bde505b40a227486c869e7693840e5607c4892",
+    "bytes": 375
+  },
+  "eda2/functions/beam_steering_lm.m": {
+    "url": "https://ddfe.curtin.edu.au/5f35032844ed8/Holography_for_publication/functions/beam_steering_lm.m",
+    "sha256": "f3429517a405c1b4aac9bbed63651193d159e9d7977ffc5ee15e3ab2cd1c2f05",
+    "bytes": 629
+  },
+  "eda2/functions/get_antenna_values.m": {
+    "url": "https://ddfe.curtin.edu.au/5f35032844ed8/Holography_for_publication/functions/get_antenna_values.m",
+    "sha256": "ee99c225515179f968885bf9e03e05bd1926999dba55ef236a5ec2bee78bdbfa",
+    "bytes": 734
+  },
+  "eda2/functions/plot_aperture_distr.m": {
+    "url": "https://ddfe.curtin.edu.au/5f35032844ed8/Holography_for_publication/functions/plot_aperture_distr.m",
+    "sha256": "d54b81cacde89a61d6281044a5e4c3246c508bd4f91f36549fb52f9d621f413b",
+    "bytes": 624
+  },
+  "eda2/functions/plot_aperture_phase.m": {
+    "url": "https://ddfe.curtin.edu.au/5f35032844ed8/Holography_for_publication/functions/plot_aperture_phase.m",
+    "sha256": "e9c55d8b2f362972ecd8dc3759faf2753a9e346d887225d761911f89982ee047",
+    "bytes": 727
+  },
+  "eda2/functions/plot_beam_corr.m": {
+    "url": "https://ddfe.curtin.edu.au/5f35032844ed8/Holography_for_publication/functions/plot_beam_corr.m",
+    "sha256": "892a0ebfca3516b59880c97146df57c755d49346341c91ce2e9899f5dd6cc14c",
+    "bytes": 347
+  },
+  "eda2/functions/plot_calibration_offset.m": {
+    "url": "https://ddfe.curtin.edu.au/5f35032844ed8/Holography_for_publication/functions/plot_calibration_offset.m",
+    "sha256": "c4a3eea3d869ee0545679d5a47b150d91a26e38b06edc436f4c2be505cf7be17",
+    "bytes": 869
+  },
+  "eda2/functions/read_calibration_phase.m": {
+    "url": "https://ddfe.curtin.edu.au/5f35032844ed8/Holography_for_publication/functions/read_calibration_phase.m",
+    "sha256": "03e3e5f35c8bd7bf48da1ffa6c60ee697234449164aaba4a9531511fee93f97c",
+    "bytes": 604
+  },
+  "eda2/functions/read_eda2_flags.m": {
+    "url": "https://ddfe.curtin.edu.au/5f35032844ed8/Holography_for_publication/functions/read_eda2_flags.m",
+    "sha256": "fe9d4cfd550e918334a070cf66bb81fcd6014df509f01a98e90b7f840aaa7606",
+    "bytes": 431
+  },
+  "eda2/functions/read_eda2_positions.m": {
+    "url": "https://ddfe.curtin.edu.au/5f35032844ed8/Holography_for_publication/functions/read_eda2_positions.m",
+    "sha256": "d35c8a12a0f64dc952441365fe34f403868a2d0191c824718f6789ebe400aca9",
+    "bytes": 422
+  },
+  "eda2/functions/read_hd5_samples.m": {
+    "url": "https://ddfe.curtin.edu.au/5f35032844ed8/Holography_for_publication/functions/read_hd5_samples.m",
+    "sha256": "725c24f85ddbae08b1f8f007e8aed01411a4ec6a408c79ec0750a83b2a7d4a5f",
+    "bytes": 369
+  },
+  "eda2/functions/timestamp.m": {
+    "url": "https://ddfe.curtin.edu.au/5f35032844ed8/Holography_for_publication/functions/timestamp.m",
+    "sha256": "c2899e307bb9e52240b7af8d2a5b609e991fa3e1bda307e265e0957ff5766195",
+    "bytes": 342
+  },
+  "eda2/functions/zero_pad_2d.m": {
+    "url": "https://ddfe.curtin.edu.au/5f35032844ed8/Holography_for_publication/functions/zero_pad_2d.m",
+    "sha256": "16db6704cf64dc1e45786b56f02fe630fd4108062ff68761d37789c3652af2bf",
+    "bytes": 658
+  },
+  "eda2/holography.m": {
+    "url": "https://ddfe.curtin.edu.au/5f35032844ed8/Holography_for_publication/holography.m",
+    "sha256": "80bd17d315ad176e94db5ceffa8f545dcd47aa291be94c14668cac9f3041d61c",
+    "bytes": 5206
+  },
+  "eda2/readme.txt": {
+    "url": "https://ddfe.curtin.edu.au/5f35032844ed8/readme.txt",
+    "sha256": "ae2cccfa0bbd1da725e55457a6a26df9514bd8df6f508abec429281da2929f6f",
+    "bytes": 1887
+  },
+  "maps/EDA2_159MHz_I_noPrior_HPXbin.fits": {
+    "url": "https://lambda.gsfc.nasa.gov/data/foregrounds/EDA2/EDA2_159MHz_I_noPrior_HPXbin.fits",
+    "sha256": "316786fd500793177f638a5e5306eb748989919b5401975ee2380dc534df7dd1",
+    "bytes": 204480
+  },
+  "maps/EDA2_159MHz_I_wPrior_HPXbin.fits": {
+    "url": "https://lambda.gsfc.nasa.gov/data/foregrounds/EDA2/EDA2_159MHz_I_wPrior_HPXbin.fits",
+    "sha256": "80bbd79e1dcfc24a38c7ddf3b9a241a695579609a5e26d922fc171946e6405bb",
+    "bytes": 204480
+  },
+  "maps/lambda_landecker_wielebinski_150MHz_hpx_r8.fits": {
+    "url": "https://lambda.gsfc.nasa.gov/data/foregrounds/landecker_150/lambda_landecker_wielebinski_150MHz_hpx_r8.fits",
+    "sha256": "636f7f59a09a71b92e97d44fc9755b57e969598fe215c560561753955833478a",
+    "bytes": 6298560
+  }
+}

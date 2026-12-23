@@ -1,0 +1,108 @@
+{
+  "inputs": {
+    "drift.npz": "804cc4aef037854f3d2bc4e2922944184fd555b7fa3480029d7515c47175152b",
+    "tilt.npz": "23c74ffceacdc709677c3a14ecd849c58a6852644ba06cfd470cb6c8a07ab26b",
+    "follow.npz": "10a35663444f7ed52f0194ecc56963fa149bda719591c552b5874ffd70c9d6db",
+    "signature.npz": "c90ea84973d5c5f7fc159d3c2649542f0fb70256a4f7d28074a955efde66b915",
+    "lines.csv": "76bc3304fd49c93f8947b16d4a505f8b97185d5f28206d836bc3ccded279db50"
+  },
+  "numpy": "2.4.4",
+  "astropy": "8.0.3",
+  "script_sha256": "1eb48b385abb3e0f3d06b37810ecc39cebc5a194d8384b3ef3e04353e3671c73",
+  "products": [
+    {
+      "file": "LWA1-120.fits",
+      "sha256": "7d775f9efc368f09648cda62fbe577545f7844e07dee1fad269282dd172840cf",
+      "valid_pixels": 25741,
+      "layers": [
+        "BOUNDED21",
+        "TILT",
+        "EXACT",
+        "RA_ICRS",
+        "DEC_ICRS"
+      ],
+      "max_roundtrip_pix": 2.0691316789454157e-13,
+      "max_wcs_deg": 0.005671675486762434,
+      "date_avg": "2014-04-14T11:02:00.499995",
+      "frequencies_hz": [
+        55225002.86102295,
+        55275002.86102295
+      ]
+    },
+    {
+      "file": "LWA1-1800.fits",
+      "sha256": "0d7831117b9979942017f0c245c195d825a0bae2239e8de0823e4b5d7ca28ebb",
+      "valid_pixels": 25741,
+      "layers": [
+        "BOUNDED21",
+        "TILT",
+        "EXACT",
+        "RA_ICRS",
+        "DEC_ICRS"
+      ],
+      "max_roundtrip_pix": 2.3437142008433856e-13,
+      "max_wcs_deg": 0.00583352387471867,
+      "date_avg": "2014-04-14T11:30:00.499995",
+      "frequencies_hz": [
+        55225002.86102295,
+        55275002.86102295
+      ]
+    },
+    {
+      "file": "LWA1-3540.fits",
+      "sha256": "2780d0292f888eb6a416c4977f79fbfa7f646cfa42d8a33156e73e5e4b0f7236",
+      "valid_pixels": 25741,
+      "layers": [
+        "BOUNDED21",
+        "TILT",
+        "EXACT",
+        "RA_ICRS",
+        "DEC_ICRS"
+      ],
+      "max_roundtrip_pix": 2.0097183471152322e-13,
+      "max_wcs_deg": 0.005964421519995349,
+      "date_avg": "2014-04-14T11:59:00.499995",
+      "frequencies_hz": [
+        55225002.86102295,
+        55275002.86102295
+      ]
+    },
+    {
+      "file": "LWA1-event.fits",
+      "sha256": "6291b5c6b9d51c32acc52793bb9bf3e8d2d2e722031d8070a758d4aec1542810",
+      "valid_pixels": 25741,
+      "layers": [
+        "PEAK_ARRAY",
+        "PEAK_ODD",
+        "PEAK_EVEN",
+        "LINE0",
+        "LINE1",
+        "LINE2",
+        "LINE3",
+        "LINE4",
+        "LINE5",
+        "LINE6",
+        "LINE7",
+        "LINE8",
+        "DIRECTIONS",
+        "LINES"
+      ],
+      "max_roundtrip_pix": 0.0,
+      "max_lm_error": 3.6637359812630166e-15,
+      "peak_utc": "2014-04-14T11:02:11.856000",
+      "line_begin": "2014-04-14T11:02:11.860000",
+      "line_end": "2014-04-14T11:02:12.360000",
+      "baseband_hz": [
+        1.75,
+        -58.3,
+        61.75,
+        -15732.45,
+        15735.9,
+        -31466.55,
+        31470.0,
+        -47200.9,
+        47204.25
+      ]
+    }
+  ]
+}

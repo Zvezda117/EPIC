@@ -1,0 +1,22 @@
+{
+  "fft": "cuFFT",
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "cuda": "12.8",
+  "sources": {
+    "wide.py": "b711c13d7d01a105a4cd1cc2283d34621b4b69f1152406528b4a5738f28a7026",
+    "eda.py": "3321dd19cf56afcaf8b0c77ece11e0df68f32ce6afaf73806b2f1b83cdf59112",
+    "sky.py": "ff6535857b70294bb365de1c4281a4ea294bca0e8a605aa0e412b8657d0cfba3",
+    "survey.py": "cdfd0f61556352a2a270c0141a24bf11e4cf153c861d54c858d4067a1e7f7ff4",
+    "wide_study.py": "19c7139511241f70d732e2e165f6e8e17ffc98955f03954b97daa2533ad38919",
+    "imaging.py": "91b41297a638a4da61b0654e1603dd8d7fcf3c39acc7c958a0ec35cfbc2f9aef"
+  },
+  "outputs": {
+    "AAVS2-55-64.npz": "b6976d5a2ba13fbc7c6fc88e52e4c3839e709b5e5129bb1801ea726e6be65571",
+    "AAVS2-55-256.npz": "2a7710954f3c55472fce4e5640cc4e29eb8e087fd4bbf3dcba07279695862de5",
+    "EDA2-55-64.npz": "9ff0d5b4654ca59db60dc7918c1a51dd2ce0afcf413ab5ccd9f0a51a26a06c7a",
+    "EDA2-55-256.npz": "7fd87825a6eb605fe331759c6a2f1588db7356a1644a557938b42a311cccbd83",
+    "tail-55.npy": "700f4c729282c09874152873920b55e194a699ecaad7218c26ba3c4e94b49125"
+  },
+  "budget": 21.708085870542746,
+  "spacing": 0.4316089950067222
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "input": "9178.npz",
+    "sha256": "05df21ec5e5f0eb30794a7e11075fd40b22fc64a70fa9644b6a4f52558b7c3f8",
+    "device": "cuda:0",
+    "matched_l2": 2.5034532076986055e-07,
+    "total_l2": 9.956932046480014e-05,
+    "native_fx_l2": 1.2712377052707973e-07
+  },
+  {
+    "input": "LWAPlane.npz",
+    "sha256": "3649e04a9f4f4883e2b4f6f6c89d34ae5147aed281f0b5b217e90e687616ccf2",
+    "device": "cuda:0",
+    "matched_l2": 3.098587021209343e-07,
+    "total_l2": 0.0005874197466405714,
+    "native_fx_l2": 2.8310761328289246e-07
+  },
+  {
+    "input": "LWAZenith.npz",
+    "sha256": "65e8ebb4b5890df293d12822e4398b6aee805e16ccc077fbc2f80c845db801dc",
+    "device": "cuda:0",
+    "matched_l2": 2.852105571385033e-07,
+    "total_l2": 0.0008750712956143898,
+    "native_fx_l2": 2.789494468428566e-07
+  }
+]

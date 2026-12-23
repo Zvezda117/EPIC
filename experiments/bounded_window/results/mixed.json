@@ -1,0 +1,19 @@
+{
+  "fft": "cuFFT",
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "cuda": "12.8",
+  "torch": "2.9.1+cu128",
+  "sources": {
+    "experiments/bounded_window/mixed.py": "98180934419172ef2ac4e921de5637b8889ec207f9980a4192b8dc3c5c7ffd51",
+    "experiments/bounded_window/study.py": "0e4dabb196f06bc65a17aa9c88a49ef944956f0e98c524bfdc4455e51e6367bf",
+    "src/python/bounded_cuda.py": "9bd11d4e73038af4c9feb5f49338e41e6285c4b393f6e6a1b3cf821205db1828",
+    "src/python/bounded_window.py": "7424cba179a795f9bb6181ca649b3924633a6ca7e367ff988ff8cc7e90b61241",
+    "src/python/field_kernel.py": "7f0438bbe6b387c29b7e620a6a06104a84b9b3855661b897965f3b400cf0db1b",
+    "experiments/ascend/field_study/models.py": "cf8896d56a4712958035535401d318178d661fcef298d6ec48b2d079eba3e789"
+  },
+  "inputs": {
+    "AAVS2": "60c4a744fa88edfe26b9fd1395b466384d29ce2fe6e87f614f7c6a096c63c24e",
+    "published": "80cf1cf52cc58f5cba4d8483566ae3d8272b8c76d2d012080adab2e9ed227068",
+    "AAVS2-tail": "bddeddd7b1fcb1a4e0897cfa4908e667c3b7827a4b6e585ae42328301be91f4d"
+  }
+}
