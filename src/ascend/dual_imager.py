@@ -12,33 +12,52 @@ import numpy as np
 import torch
 
 
-def grid_response(enu, freq, size, spacing, l, m):
+def _axis_taps(f, aperture):
+    """Interpolate a voltage at fractional cell f, with no edge renormalization."""
+    if aperture == "bilinear":
+        return ((0, 1 - f), (1, f))
+    if aperture == "cubic":
+        # Lagrange polynomials on -1, 0, 1, 2. The outer lobes are negative.
+        return (
+            (-1, -f * (1 - f) * (2 - f) / 6),
+            (0, (1 + f) * (1 - f) * (2 - f) / 2),
+            (1, (1 + f) * f * (2 - f) / 2),
+            (2, -(1 + f) * f * (1 - f) / 6),
+        )
+    raise ValueError(f"unsupported interpolation: {aperture}")
+
+
+def grid_response(enu, freq, size, spacing, l, m, *, aperture="bilinear"):
     xy = (enu[:, :2] - enu[:, :2].mean(axis=0)) * (freq / 299792458.0) / spacing
     xy += size // 2
     base = np.floor(xy).astype(np.int64)
     frac = xy - base
     cells = [[] for _ in range(size * size)]
-    response = np.zeros((size, size, len(enu)), complex)
-    for dy in (0, 1):
-        for dx in (0, 1):
-            w = (frac[:, 0] if dx else 1 - frac[:, 0]) * (
-                frac[:, 1] if dy else 1 - frac[:, 1]
-            )
+    xtaps, ytaps = [_axis_taps(f, aperture) for f in frac.T]
+    for dy, wy in ytaps:
+        for dx, wx in xtaps:
+            w = wx * wy
             gx, gy = base[:, 0] + dx, base[:, 1] + dy
-            if np.any((w > 0) & ((gx < 0) | (gx >= size) | (gy < 0) | (gy >= size))):
+            if np.any((w != 0) & ((gx < 0) | (gx >= size) | (gy < 0) | (gy >= size))):
                 raise ValueError("array footprint exceeds the aperture grid")
             for ant in np.flatnonzero(w):
                 cells[gy[ant] * size + gx[ant]].append((ant, w[ant]))
-            response += w * np.exp(
-                2j * np.pi * spacing * (l[..., None] * gx + m[..., None] * gy)
-            )
+
+    # Separability lets us evaluate each distinct direction cosine once.
+    def field(direction, origin, taps):
+        values, inv = np.unique(direction.ravel(), return_inverse=True)
+        phase = 2j * np.pi * spacing * values[:, None]
+        result = sum(w * np.exp(phase * (origin + d)) for d, w in taps)
+        return result[inv]
+
+    response = field(l, base[:, 0], xtaps) * field(m, base[:, 1], ytaps)
     occupancy = max(map(len, cells))
     indices = np.zeros((size * size, occupancy), dtype=np.int64)
     weights = np.zeros(indices.shape, np.float32)
     for cell, entries in enumerate(cells):
         for slot, (ant, weight) in enumerate(entries):
             indices[cell, slot], weights[cell, slot] = ant, weight
-    return indices, weights, response.reshape(-1, len(enu))
+    return indices, weights, response
 
 
 def exact_response(enu, freq, l, m):
@@ -217,7 +236,14 @@ def main():
         type=Path,
         help="save each plane absolute and peak-scaled errors vs FP64",
     )
-    parser.add_argument("--aperture", choices=("bilinear", "epic"), default="bilinear")
+    parser.add_argument(
+        "--aperture", choices=("bilinear", "cubic", "epic"), default="bilinear"
+    )
+    parser.add_argument(
+        "--correct-interpolation",
+        action="store_true",
+        help="divide by the power response averaged over uniform subcell positions",
+    )
     parser.add_argument("--support", type=int, default=2)
     parser.add_argument("--oversample", type=int, default=2)
     parser.add_argument(
@@ -233,6 +259,8 @@ def main():
         help="grid only occupied aperture cells before the full MOFF FFT",
     )
     args = parser.parse_args()
+    if args.correct_interpolation and (args.aperture == "epic" or args.backend == "fx"):
+        parser.error("--correct-interpolation requires bilinear or cubic MOFF")
     if args.compact_grid and args.backend == "fx":
         parser.error("--compact-grid requires a MOFF backend")
     if args.metrics and args.skip_oracle:
@@ -327,7 +355,14 @@ def main():
                 )
                 corrections.append(corr)
             else:
-                ix, w, a = grid_response(enu, hz, args.size, args.spacing, l, m)
+                ix, w, a = grid_response(
+                    enu, hz, args.size, args.spacing, l, m, aperture=args.aperture
+                )
+                if args.correct_interpolation:
+                    from interpolation import power_correction
+
+                    corr = power_correction(l, m, args.spacing, args.aperture)
+                    corrections.append(corr)
             if args.compact_grid:
                 from compact_grid import CompactGrid
 
@@ -386,7 +421,7 @@ def main():
                 responses["fx_matched"] = responses["moff"]
                 result["fx_matched"] = fx_image(cov, pairs["moff"], args.remove_auto)
         for name, value in result.items():
-            if args.aperture == "epic" and name != "fx_3d":
+            if corrections and name != "fx_3d":
                 value = value * tensor(corr.reshape(-1, 1))
             measured = value.cpu().numpy()
             if not np.isfinite(measured).all():
@@ -399,7 +434,7 @@ def main():
             gold = oracle(v[:, ch], responses[name], args.remove_auto, args.time_block)
             if args.remove_auto and name in ("moff", "fx_matched"):
                 gold[:, ~channel_cross] = 0
-            if args.aperture == "epic" and name != "fx_3d":
+            if corrections and name != "fx_3d":
                 gold *= corr.reshape(-1, 1)
             diff = abs(measured - gold)
             peak = np.max(abs(gold), axis=0)
@@ -433,6 +468,7 @@ def main():
                     spacing_lambda=args.spacing,
                     aperture=args.aperture,
                     fft=args.fft,
+                    correct_interpolation=args.correct_interpolation,
                     compact_grid=args.compact_grid,
                 ),
                 report,

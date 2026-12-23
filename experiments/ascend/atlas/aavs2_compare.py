@@ -10,16 +10,13 @@ import tempfile
 import h5py
 import numpy as np
 from astropy.io import fits
-from astropy import units as u
-from astropy.coordinates import AltAz, EarthLocation, get_sun
 from astropy.time import Time
-from astropy.utils import iers
 
 HERE = Path(__file__).resolve()
 sys.path[:0] = [str(HERE.parents[1]), str(HERE.parents[3] / "src/ascend")]
 from prepare_aavs2 import RAW, UVFITS, checked, uv_reference, POLS  # noqa: E402
 from compare_aavs2 import image_reference  # noqa: E402
-from solar_aavs2 import read_gains, refine_peak, sky_position  # noqa: E402
+from solar_aavs2 import read_gains, refine_peak, sky_position, solar_direction  # noqa: E402
 from epic_aperture import epic_grid_response, epic_texture_dim  # noqa: E402
 
 PLANES = ("XX", "YY", "ReXY", "ImXY")
@@ -124,16 +121,7 @@ def main():
         h5py.File(tmp, "w") as h,
     ):
         t = source["sample_timestamps/data"][0].item() + 0.141696 / 2
-        iers.conf.auto_download = False
-        now = Time(t, format="unix")
-        loc = EarthLocation(
-            lat=-26.70312 * u.deg, lon=116.670575 * u.deg, height=0 * u.north
-        )
-        suncoord = get_sun(now).transform_to(
-            AltAz(obstime=now, location=loc, pressure=0 * u.hPa)
-        )
-        az, el = suncoord.az.rad, suncoord.alt.rad
-        sun = np.array([np.cos(el) * np.sin(az), np.cos(el) * np.cos(az), np.sin(el)])
+        _, sun = solar_direction(Time(t, format="unix"))
         rows = fit[0].data
         for name, value in dict(
             physical_hz=hz,

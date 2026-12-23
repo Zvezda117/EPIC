@@ -42,6 +42,20 @@ def read_gains(directory):
     return np.where(valid, g, 0), jd
 
 
+def solar_direction(t):
+    """Unrefracted solar position and its ENU unit vector at AAVS2."""
+    location = EarthLocation(
+        lat=-26.70312 * u.deg, lon=116.670575 * u.deg, height=0 * u.m
+    )
+    with iers.conf.set_temp("auto_download", False):
+        coord = get_sun(t).transform_to(
+            AltAz(obstime=t, location=location, pressure=0 * u.hPa)
+        )
+    az, el = coord.az.rad, coord.alt.rad
+    sun = np.array([np.cos(el) * np.sin(az), np.cos(el) * np.cos(az), np.sin(el)])
+    return coord, sun
+
+
 def direction(lm):
     return np.append(lm, np.sqrt(max(0, 1 - lm @ lm)))
 
@@ -233,15 +247,7 @@ def main():
     if not args.report:
         return
     t = Time(start + frames * 32 * 1.08e-6 / 2, format="unix")
-    iers.conf.auto_download = False
-    location = EarthLocation(
-        lat=-26.70312 * u.deg, lon=116.670575 * u.deg, height=0 * u.m
-    )
-    coord = get_sun(t).transform_to(
-        AltAz(obstime=t, location=location, pressure=0 * u.hPa)
-    )
-    az, el = coord.az.rad, coord.alt.rad
-    sun = np.array([np.cos(el) * np.sin(az), np.cos(el) * np.cos(az), np.sin(el)])
+    coord, sun = solar_direction(t)
     axis = np.fft.fftshift(np.fft.fftfreq(64, 0.5))
     l, m = np.meshgrid(axis, axis)
     mask = l * l + m * m <= 1

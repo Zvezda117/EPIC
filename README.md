@@ -1,5 +1,11 @@
 # LWA EPIC offline imaging on Ascend and CUDA
 
+## Wide-field EPIC imaging
+
+[中文项目说明与快速验证](EPIC_WIDEFIELD.md) · [主线对照及实验分析](experiments/epic_widefield/README.md) · [逐道数据](experiments/epic_widefield/results/comparison.csv)
+
+The 5×5 complex voltage kernel jointly models fractional antenna positions and residual heights within a specified field of view. The CPU and Ascend 910C paths have been tested on TART and AAVS2 voltages. A synthetic 9178 example runs from this checkout. The CUDA replay includes a native FX reference check and awaits GPU validation.
+
 ## Ascend dual imaging
 
 Run EPIC/MOFF and covariance-based three-dimensional FX on the same calibrated, channelized voltages. Both backends accept an explicit RF table in Hz. The CLI returns centred dirty images in XX, YY, real XY and imaginary XY order. Device tests cover Ascend 910C, public AAVS2 and TART station voltages, ATA X-band and DiFX S/X correlations.
@@ -23,8 +29,11 @@ This development branch preserves the local L-band adaptation of
 path, and adds a native FP32 CUDA/cuBLAS FX imager for small arrays.
 
 The starting point is `aiyuan/offline` at
-`93aab8c88a756e0c0a3c145ff9e8980611e4d400`. The upstream default CUDA branch is
-`phoenix` (`44bb9b43cf8a13a39e572e1a721b5e9473faf63f`); historical `main` is
+`93aab8c88a756e0c0a3c145ff9e8980611e4d400`. The original CUDA comparison used the local
+`phoenix` snapshot at `44bb9b43cf8a13a39e572e1a721b5e9473faf63f`. The new
+[wide-field study](experiments/epic_widefield/README.md) also evaluates the
+upstream `phoenix` model at `670d6da986a271fa13b07c2e6da3e9b266a729da`.
+Historical `main` is
 `0158349f246bd03d78df2f731a3acd21777b9a7a`. This branch does not merge those
 different implementations or modify the upstream baselines.
 

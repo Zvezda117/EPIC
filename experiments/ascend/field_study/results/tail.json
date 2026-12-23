@@ -1,0 +1,12 @@
+{
+  "start_unix": 1669783659.993806,
+  "samples": 130944,
+  "frames": 4092,
+  "max_time_error_s": 1.1926635741510427e-07,
+  "active_feeds": [
+    239,
+    226
+  ],
+  "empty_active_feed_frames": 0,
+  "protocol_sha256": "9b30e976e2f7009b049dea480c9f9b64c94389357e00c94fa1f8edcf2586276d"
+}

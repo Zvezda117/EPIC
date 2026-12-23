@@ -1,0 +1,31 @@
+{
+  "sha256": {
+    "tart/tart-comparisons.h5": "a49f0295c1bfc9e41b9f56a3cbd05ae40daf20cfea21e5ca37686641b809d91d",
+    "aavs2/full_comparison.h5": "dadd01ecf0a994cb6e4f8f9e9a7394ad2c9110eb170eafce0b40f335e4f962ed"
+  },
+  "protocol_sha256": "a88c2aad2bc885ba8d6ab511c3475bcb28adb3ffd1cc44cc492ac7cbba270caf",
+  "TART": {
+    "ideal_max_abs": 7.105427357601002e-13,
+    "archived_moff_matched_max_l2": 2.4257464530884173e-06
+  },
+  "TART64": {
+    "ideal_max_abs": 5.897504706808832e-13,
+    "archived_moff_matched_max_l2": 4.6838051310734705e-07,
+    "historical_center_25deg": {
+      "model_xx_l2": 0.045975413426401296,
+      "matched_max_l2": 3.396431765966371e-07
+    }
+  },
+  "visibility": {
+    "positive_cross": 3595072,
+    "max_per_channel_hand_l2": 4.45955452770684e-07
+  },
+  "AAVS2": {
+    "ideal_max_abs": 7.275957614183426e-11,
+    "archived_moff_matched_max_l2": 5.529992298727907e-07,
+    "historical_center_25deg": {
+      "model_xx_l2": 0.017885416252759266,
+      "matched_max_l2": 2.0983756668161272e-07
+    }
+  }
+}
