@@ -1,14 +1,24 @@
 # EPIC 宽视场直接成像与跨平台验证
 
-> [实验数据与恢复步骤](RESULTS.md)　仓库保留代码、汇总表和论文 PDF。完整明细、FITS、PNG 与中间数组按版本单独分发。
+> [实验数据与恢复步骤](RESULTS.md)　本次代码与研究文档保留在仓库，实验表格、图版和回放材料从 Google Drive 恢复。
 
-本项目研究非规则射电阵列的电场直接成像。在 **64×64 网格、天顶半径 45°** 的实验中，我们用每根天线 5×5 个网格点，同时校正天线落在格点之间产生的插值误差和天线高度不同引起的相位误差。在 TART 与 AAVS2 公开观测上，相对三维精确 FX 参考图的最差相对 L2 均低于 1%。
+本项目研究非规则射电阵列的电场直接成像。在 **64×64 网格、天顶半径 45°** 的实验中，我们用每根天线 5×5 个网格点，同时校正天线落在格点之间产生的插值误差和天线高度不同引起的相位误差。在原有 TART 与 AAVS2 全时段积分实验中，相对三维精确 FX 参考图的最差相对 L2 均低于 1%。短曝光与不同视场的结果分别列在下文。
 
 [研究分支](https://github.com/Zvezda117/EPIC/tree/ascend/dual-imaging-public-benchmarks) · [实验报告](experiments/epic_widefield/README.md) · [逐道结果](experiments/epic_widefield/results/channels.csv) · [复现说明](experiments/epic_widefield/REPRODUCE.md)
 
+## 从短曝光图到实时候选　2026-12-24
+
+[本轮数据、六页图集及交互天图的获取与恢复](RESULTS.md#cuda-20261224)
+
+[研究报告](experiments/cuda_cadence/README.md) · [论文段落](experiments/cuda_cadence/THESIS.md) · [910C 归档复核](experiments/cuda_cadence/ascend/AUDIT.md) · 计算与时延（`experiments/cuda_cadence/results/delivery.pdf`） · 脉冲检出（`experiments/cuda_cadence/results/recovery.pdf`） · LWA1 实测三道天图（`experiments/cuda_cadence/results/event.pdf`） · [复算](experiments/cuda_cadence/REPRODUCE.md)
+
+同一批电压，短曝光时精确电场投影在两个平台上均快于所测显式 FX。RTX 3080 按 AAVS2 采样节奏回放 32 道，每道每批 32 帧返回一个候选，从批内首帧结束至结果回到主机的 P95 为 **2.319 ms**。在 3,360 次真实背景离格注入中，逐帧搜索加窗宽校准使有效命中从 1,925 增至 2,551。LWA1 实测还显示，[频谱泄漏会让同一窄带信号在相邻频道同时起亮](experiments/cuda_cadence/early_lwa/README.md)。
+
+两组延伸实验解释了使用条件。[前窗起亮与参考图时效](experiments/transient_search/README.md)检验了差分何时会损失目标。[三场高度与核支撑](experiments/height_support/README.md)在 32 道、四尺度上改善全场和离带精度。[长积分四幅高通均图](experiments/height_support/CUDA.md)在同一 GPU 上以显式 FX 最快。
+
 ## 积分后加权、独立天图和多源搜索
 
-[最新研究报告](experiments/power_domain/README.md) · [推导与论文稿](experiments/power_domain/THESIS.md) · [2023 EDA2 实测天图](experiments/power_domain/results/eda23.pdf) · [多源场景](experiments/catalog_search/GAUSSIAN.md) · [CUDA 三路径比较](experiments/power_domain/results/compute.pdf) · [复算](experiments/power_domain/REPRODUCE.md)
+[积分功率研究](experiments/power_domain/README.md) · [推导与论文稿](experiments/power_domain/THESIS.md) · [2023 EDA2 实测天图](experiments/power_domain/results/eda23.pdf) · [多源场景](experiments/catalog_search/GAUSSIAN.md) · [CUDA 三路径比较](experiments/power_domain/results/compute.pdf) · [复算](experiments/power_domain/REPRODUCE.md)
 
 将积分功率的自项压缩到 9×9 个网格差值，先校正阵元公共窗，再改变基线权重。以 5λ 逐对物理高通图为参考，AAVS2 后窗 32 道均图相对同核参考的误差中位数从 10.915% 降到 0.137%，增加一阶高度导数后降至 **0.0269%**。[一次最高峰位置的翻转](experiments/power_domain/results/height.pdf)说明这个修正如何影响近乎等强的点源。
 

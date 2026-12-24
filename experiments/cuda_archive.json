@@ -1,0 +1,250 @@
+{
+  "source": "bf9332a33c8cdd503b4f102a0306f41f6aaebbd9",
+  "package": "EPIC-results-bf9332a.zip",
+  "files": {
+    "experiments/cuda_cadence/ascend/audit.json": {
+      "size": 78449,
+      "sha256": "58b2de0d00955f24bdb31160f31c3bb57f1c0ff794ad1bc65e3cbd5b76dc4a75"
+    },
+    "experiments/cuda_cadence/ascend/cadence.csv": {
+      "size": 8384,
+      "sha256": "dea0ffcfc9c40f45ce10133097f87616684aa167045db171939cf07efd69ddfc"
+    },
+    "experiments/cuda_cadence/early_lwa/early.pdf": {
+      "size": 110862,
+      "sha256": "baa0034c7170046ec139c2e3586c8f4aae1622ea0bedc6ccf29797542f57480a"
+    },
+    "experiments/cuda_cadence/early_lwa/early.png": {
+      "size": 246450,
+      "sha256": "bba9cf0cc27d0007e885129dfc312e6648e42d5830d0bea740f463b2362ba519"
+    },
+    "experiments/cuda_cadence/early_lwa/lines.csv": {
+      "size": 3387,
+      "sha256": "e5678e669fd825e8854007ce0731b16efb8f52681c099051709506dc4ea1ee76"
+    },
+    "experiments/cuda_cadence/early_lwa/summary.json": {
+      "size": 638,
+      "sha256": "70f997a25b0182b7c5504d65062d5cce935dab5353f0eebab58c16982940186c"
+    },
+    "experiments/cuda_cadence/results/archive.json": {
+      "size": 2411,
+      "sha256": "283160265ff12dcab9bc5d515ff3de38b29b939e63b772efd166a51775b84ca0"
+    },
+    "experiments/cuda_cadence/results/background_widths.csv": {
+      "size": 179,
+      "sha256": "1f8f94463fe25a2ead3805fcb56e2f36a907e4c5c4797b61e0eec36a8cf2d9ad"
+    },
+    "experiments/cuda_cadence/results/cuda.csv": {
+      "size": 4169,
+      "sha256": "c142841c4aad0b8bc3a7e6c8f5ea13e68387ae61e3a8bfa2049b6db84c369a68"
+    },
+    "experiments/cuda_cadence/results/delivery.csv": {
+      "size": 15662,
+      "sha256": "e40608004578fe3867f13b72687595ac8590724ad6345200a01f7aeff10236dd"
+    },
+    "experiments/cuda_cadence/results/delivery.pdf": {
+      "size": 72859,
+      "sha256": "1e06001f21928891ebe97383211b6594556dcb9669ee5f375e6d1379d34ef741"
+    },
+    "experiments/cuda_cadence/results/delivery.png": {
+      "size": 272740,
+      "sha256": "f99b74e973df020e499d7eadd0ec41bdec6c5453028ca59c295066ff7e7aa258"
+    },
+    "experiments/cuda_cadence/results/equal_counts.csv": {
+      "size": 2109,
+      "sha256": "ab613792657d3e98ac0844cddc31c9fbc1ca64ed14ca3ae11742711d409027e9"
+    },
+    "experiments/cuda_cadence/results/event.csv": {
+      "size": 2031,
+      "sha256": "4bffc0075b9efbee1e3fbd8e0df03fb9da5c1c047320b1d7be29ef1c4c656191"
+    },
+    "experiments/cuda_cadence/results/event.npz": {
+      "size": 151768,
+      "sha256": "33501c51388dbbb1311907ceac4cf4be8ba8a8f7febe582151bc818f61bd7bdd"
+    },
+    "experiments/cuda_cadence/results/event.pdf": {
+      "size": 152608,
+      "sha256": "4b9b39235fbbe8d1df7ac03cdc76d769cfceeb7e26c7e33714ad86330cfbb8aa"
+    },
+    "experiments/cuda_cadence/results/event.png": {
+      "size": 328299,
+      "sha256": "5f6dd3cf6a950d1bafff9c00ad4878c0daac7538eb754df5fd27d4ad7add7fcd"
+    },
+    "experiments/cuda_cadence/results/online.csv": {
+      "size": 606,
+      "sha256": "b581dd0c280eee63baf4f7e2a28fbf313791cdd70b13118b4b6d007c2eed6fbe"
+    },
+    "experiments/cuda_cadence/results/pace.csv": {
+      "size": 762,
+      "sha256": "5c3309cb568c4b5141b330b2027e4cb96d8f66072786d2a29b65e9b617b33231"
+    },
+    "experiments/cuda_cadence/results/paired.csv": {
+      "size": 5107,
+      "sha256": "70e3aae39962f53f60c40a209c23d79218fc5c6ea420cec8bf63c2d17fc2d5c6"
+    },
+    "experiments/cuda_cadence/results/pulse.csv": {
+      "size": 6906,
+      "sha256": "733b2d643fc733b5d5318145116415d46cb5132505fe382968d42ab499b82ce2"
+    },
+    "experiments/cuda_cadence/results/quiet.csv": {
+      "size": 46,
+      "sha256": "243b7f938880241a950091c23cb9bc1f5832fd2e9935409dbc9ec3f464601517"
+    },
+    "experiments/cuda_cadence/results/recovery.pdf": {
+      "size": 75231,
+      "sha256": "59740f5178c052b5fbeec35d7c8e2231c0c4c68fa2ed4d4b4dc68430dafc1653"
+    },
+    "experiments/cuda_cadence/results/recovery.png": {
+      "size": 295912,
+      "sha256": "12253523be44c7717835cac001f4f6aa4693ac3fef426836ff23a4e8fcd918a2"
+    },
+    "experiments/cuda_cadence/results/rolling.csv": {
+      "size": 5012,
+      "sha256": "82b7091c912684d997a0eaa9fb2ac3bcdbf4880d90ef61daaa8abfd0ecf959bf"
+    },
+    "experiments/cuda_cadence/results/stream.csv": {
+      "size": 5119,
+      "sha256": "c6e37ff60916c23edc9f95fbe2924d21ccabe205b1384021d1ca3fc4b4beef4d"
+    },
+    "experiments/cuda_cadence/results/sustain.csv": {
+      "size": 411,
+      "sha256": "a8b5b77d179a8e9c7069a7fec0eee307cc3f1f5c1e9c09c4b2870e63027ddd3e"
+    },
+    "experiments/cuda_cadence/results/thresholds.csv": {
+      "size": 652,
+      "sha256": "3f6538ab465ea5f0e4b3317ae53e8768d23ecb9724f5c29316cae9e2227dea99"
+    },
+    "experiments/height_support/results/ablation.csv": {
+      "size": 23391,
+      "sha256": "1963163d253e9d564b1bf9754c1edbc2f7c37cdc9fd9165ee640c91a3a159d22"
+    },
+    "experiments/height_support/results/band.csv": {
+      "size": 73334,
+      "sha256": "a65609f49c70d5b5707ed015ae9745abf416364a1f7d724cc8be76fe707b81e0"
+    },
+    "experiments/height_support/results/cuda_accuracy.csv": {
+      "size": 1204,
+      "sha256": "24a8945eae6f0ba94378157a58be49e2b80be37e43a0558747f3e69e1c01400a"
+    },
+    "experiments/height_support/results/cuda_times0.csv": {
+      "size": 931,
+      "sha256": "9198266c1d9236d93192c426f02f4b7ddab7331e7942d398cf67e06e884714e9"
+    },
+    "experiments/height_support/results/cuda_times1.csv": {
+      "size": 934,
+      "sha256": "ed7e528c35b07358c2335e59ea5b06cb26e3f1cb135905b56fa0b8542f0fc4db"
+    },
+    "experiments/height_support/results/cuda_times2.csv": {
+      "size": 935,
+      "sha256": "d1e6e25e6029e4379580f9f6460af8a0c9759cfb1cf415af90a9e5704c3d589d"
+    },
+    "experiments/height_support/results/extended.csv": {
+      "size": 47075,
+      "sha256": "00c4b267761ecfd73d929409acd76204c78c95987138cc0e19008080f1196bc7"
+    },
+    "experiments/height_support/results/order.csv": {
+      "size": 4403,
+      "sha256": "5f55e35a094658c12c1d377ae259b97f4003affb77e75bdad8f21595c5b015f8"
+    },
+    "experiments/height_support/results/split.csv": {
+      "size": 18299,
+      "sha256": "58861516fea4e1ed8c0a3dd48d4ced5495b5964b7be56a0e86f9bd667cfcc7e3"
+    },
+    "experiments/height_support/results/support.csv": {
+      "size": 57881,
+      "sha256": "be77d8cbca80f3a4ee311592e58c962b9fe86d1d940b101ac47e3091dee9a038"
+    },
+    "experiments/height_support/results/support.pdf": {
+      "size": 111335,
+      "sha256": "2afb99833c3e0f983b914815f1788e7fc2b5fa19bf5cfe8bf0e66a765b81f83b"
+    },
+    "experiments/height_support/results/support.png": {
+      "size": 433034,
+      "sha256": "332f89c2a1e06e2ae02fd17f214b76382f23211728d812b2eeda39c3edefe723"
+    },
+    "experiments/transient_search/results/A12.npz": {
+      "size": 248822,
+      "sha256": "9c20b051b9f8eb7224a1881166f13623eb06e872be540e034650cc7b4eb2b528"
+    },
+    "experiments/transient_search/results/A16.npz": {
+      "size": 248912,
+      "sha256": "279d6d0ddd409912ba1c28058d5870e37a32c2ff009c0740f1dc55e62a742e2b"
+    },
+    "experiments/transient_search/results/A31.npz": {
+      "size": 248199,
+      "sha256": "3341df3aabcae1e6cd93a48c347412b7b759b865c9f59107e757b425ca55cd0e"
+    },
+    "experiments/transient_search/results/LWA1.npz": {
+      "size": 249871,
+      "sha256": "9ad2d245a1e5222c30c222da3cfcc6fa58fa7e0304b0002c674a46177b6e75a9"
+    },
+    "experiments/transient_search/results/calibration.csv": {
+      "size": 24936,
+      "sha256": "349014d898d37408e2b4df7130181798b6b9c7be4a074340bc5c1469ebb6eeae"
+    },
+    "experiments/transient_search/results/lag_paired.csv": {
+      "size": 3341,
+      "sha256": "6f53243206532107cfb1a3392e019ebf5fd9a46276bd39601335ec0183e7d769"
+    },
+    "experiments/transient_search/results/lag_scenes.csv": {
+      "size": 34316,
+      "sha256": "5857de1592eca494fc0cb3604071d9f186c339db28e40ef42e03ffd941fdb307"
+    },
+    "experiments/transient_search/results/lags.csv": {
+      "size": 1330,
+      "sha256": "fca77d2e19fb955d35618375bf85aef6f64698acf0ab0242bc4447e92cf3f6da"
+    },
+    "experiments/transient_search/results/levels.csv": {
+      "size": 42147,
+      "sha256": "96ab6e8fc228b60801b50d35e72d04673919036cbd3b5ed24b8d0e9dd6173f29"
+    },
+    "experiments/transient_search/results/paired.csv": {
+      "size": 30610,
+      "sha256": "4e5c5c0d19c5cfacaac9f2605709a1c0df1e21f94dbdc6cc4c2c9974d239c5a7"
+    },
+    "experiments/transient_search/results/ranks.csv": {
+      "size": 257577,
+      "sha256": "465f1338d126a24febdd8c66f16819e3b6658b64ee3ec938a5cee430ebf46463"
+    },
+    "experiments/transient_search/results/replay.csv": {
+      "size": 1722,
+      "sha256": "7e143fc4c9c85ffafdf1a3aca27f0ef07642b31278ddaa32b1452fece7169470"
+    },
+    "experiments/transient_search/results/scale.csv": {
+      "size": 4104,
+      "sha256": "d4cdea498d6c80a3b6f09cb0324f7c08780338de410cfe417ac6ccb4685e78e5"
+    },
+    "experiments/transient_search/results/summary.csv": {
+      "size": 17445,
+      "sha256": "ae4baf3e2c8a566898e69eb99076f45184502488d3bd8b836cb68f3648f8c7de"
+    },
+    "experiments/transient_search/results/transients.pdf": {
+      "size": 87726,
+      "sha256": "8a4d98791d766f41f87de61792ed82e7b8a3f14411c58ba1322bdfb2cdbdb435"
+    },
+    "experiments/transient_search/results/transients.png": {
+      "size": 359885,
+      "sha256": "d1f3fdd0684f20919b2769b9aeafb11f1afc7245975b3fb67328e7d62ebda5de"
+    }
+  },
+  "bytes": 3434902,
+  "sha256": "c500da2a228c7127290d7b0663e30eb47c826357ce86fab3463a52e9931a07cc",
+  "distribution": {
+    "EPIC-results-bf9332a.zip": {
+      "size": 3434902,
+      "sha256": "c500da2a228c7127290d7b0663e30eb47c826357ce86fab3463a52e9931a07cc"
+    },
+    "EPIC-LWA1-20261224.html": {
+      "size": 2556131,
+      "sha256": "669fe3bee0dbcbf26575bc7fafc20d9e7838c3e5d52fefb34cf4550f6f577be9"
+    },
+    "EPIC-20261224.pdf": {
+      "size": 616813,
+      "sha256": "7746bd83ac39c0467b760f22a751c0ccb6a2384066ebef397b12cab274fb2854"
+    },
+    "EPIC-CUDA-cadence-20261224.zip": {
+      "size": 2228189,
+      "sha256": "8fa4ad0e6dcb2258962fc43358f7de34cd69f80bf8dfdb64d5ae6218660eb2e9"
+    }
+  }
+}

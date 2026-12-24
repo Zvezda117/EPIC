@@ -1,10 +1,35 @@
 # EPIC 研究结果与数据同步
 
-[论文与实验入口](EPIC_WIDEFIELD.md) · [本轮研究报告](experiments/power_domain/README.md) · [逐文件校验清单](experiments/result_archive.json)
+[论文与实验入口](EPIC_WIDEFIELD.md) · [积分功率报告](experiments/power_domain/README.md) · [逐文件校验清单](experiments/result_archive.json)
 
-本研究分支在 GitHub 保存源码、测试、论文材料、关键结果表与 PDF 图版。FITS、绘图数组、原尺寸 PNG 和较大的逐次实验记录用版本化 ZIP 单独分发。以下说明针对从 `427f822` 以来新增的实验，早期分支的文件和历史保持原样。
+本页按研究快照列出各版归档。GitHub 上已有的早期实验材料和提交历史保持原样。
 
-## 补齐实验数据
+## CUDA 20261224
+
+[研究报告](experiments/cuda_cadence/README.md) · [复现实验](experiments/cuda_cadence/REPRODUCE.md) · [文件与 SHA-256 清单](experiments/cuda_archive.json)
+
+本轮对应研究快照 `bf9332a`。GitHub 保存代码、测试、研究文档与校验清单。Google Drive 的「EPIC 研究数据 / EPIC-CUDA-20261224」保存以下文件。沿用项目现有访问权限。原始观测沿用公开数据源。
+
+| 文件 | 用途 |
+|---|---|
+| `EPIC-results-bf9332a.zip` | 56 个文件，包含汇总表、逐例排名、PDF、PNG、绘图数组及设备归档复核信息 |
+| `EPIC-CUDA-cadence-20261224.zip` | 26 项记录，包含逐轮计时和逐脉冲结果，供独立复算 |
+| `EPIC-20261224.pdf` | 六页图集，可直接浏览 |
+| `EPIC-LWA1-20261224.html` | 三道同步天图，下载后在浏览器离线打开 |
+
+在项目根目录执行下列命令。先补齐图表与校验数据，再按需验证计时包。恢复工具保留已有文件，若内容不同则报告冲突。
+
+```bash
+python experiments/restore_cuda.py ~/Downloads/EPIC-results-bf9332a.zip
+python experiments/restore_cuda.py --check
+python experiments/cuda_cadence/verify.py
+python experiments/transient_search/audit.py experiments/transient_search/results
+python experiments/cuda_cadence/verify.py --check ~/Downloads/EPIC-CUDA-cadence-20261224.zip
+```
+
+前一版的 47 项归档与本轮独立。要复算早期完整实验，请继续执行下节步骤。昇腾原始归档使用单独的 [910C 复核流程](experiments/cuda_cadence/REPRODUCE.md#昇腾归档)。
+
+## 补齐前一版实验数据
 
 在项目的 Google Drive 文件夹「EPIC 研究数据」中下载 `EPIC-results-e57afb8.zip`。归档名对应研究快照，文件夹默认不公开。协作者可向项目维护者索取该版本或按各实验的复算说明从公开观测重新生成。只需阅读报告和关键图表时无需下载。
 
